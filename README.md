@@ -1,4 +1,4 @@
-# Heat Chart
+# Sohlex
 
 Chart, indicators, backtest and paper trading in one page. Open the page in Safari on an iPhone, tap Share, then Add to Home Screen.
 
