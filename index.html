@@ -356,18 +356,21 @@ window.hcDue=()=>{const t=Date.now();for(const o of[...dueS])if(o.at<=t)o.go()};
 let okNet=0,cutAt=0;const cutNet=from=>{const n=Date.now();if(okNet>=from||n-cutAt<8e3)return;cutAt=n;try{window.HC?.cut?.()}catch(e){}};
 /* SPOT MARKET AS THE SECOND WAY, only for the web page: many networks in India do not let a browser reach Binance futures. Binance
    gives its public spot prices on another address. The page uses it by itself when futures do not answer, and says so. */
-let SPT=false,spP=null;const SPR='https://data-api.binance.vision/api/v3/',SPW='wss://data-stream.binance.vision/',
+let SPT=false,spP=null,spL=null;const SPR='https://data-api.binance.vision/api/v3/',SPW='wss://data-stream.binance.vision/',
 spRaw=async(u,lim)=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),lim);try{const r=await fetch(u,{signal:c.signal});if(!r.ok){const e=new Error('HTTP '+r.status);e.code=r.status;throw e}return await r.json()}finally{clearTimeout(t)}},
 wsU=p=>SPT?SPW+'stream?streams='+p.split('streams=')[1].split('/').filter(x=>!/@forceOrder/.test(x)).map(x=>x.replace('@depth@500ms','@depth')).join('/'):WS+p;
+/* the same coin on spot: gold is PAXG there, 1000PEPE is PEPE, else Bitcoin */
+async function spSym(s){const a=[s,s.replace(/^(1000000|1000|1M)(?=[A-Z])/,''),/^XAU/.test(s)?'PAXGUSDT':'BTCUSDT'];if(spL)return a.find(x=>spL.has(x))||'BTCUSDT';for(const x of a)if(await spRaw(SPR+`klines?symbol=${encodeURIComponent(x)}&interval=1d&limit=1`,6000).then(()=>true,()=>false))return x;return'BTCUSDT'}
 function spTry(){return spP??=(async()=>{if(!WEBV||SPT)return SPT;/* once more with patience: a slow futures answer is better than spot */
  let mem=0;try{mem=Date.now()-+localStorage.hcspt<216e5}catch(e){}/* blocked a short while ago: no waiting this time */
  const t0=Date.now(),s=spRaw(SPR+'ping',9000).then(()=>true,()=>false),f=mem?0:spRaw(REST+'ping',9000).then(()=>true,()=>false);
  if(mem){if(!await s)return false}else{/* futures get three times as long as spot needed, at least 2 seconds */
   const q=await Promise.race([f.then(x=>x||s.then(()=>false)),s.then(x=>x?new Promise(r=>setTimeout(r,Math.max(2e3-(Date.now()-t0),2*(Date.now()-t0)),false)):f)]);if(q||!await s)return false}
  try{localStorage.hcspt=mem?localStorage.hcspt:Date.now()}catch(e){}
- if(!isY(st.sym))await spRaw(SPR+`klines?symbol=${encodeURIComponent(st.sym)}&interval=1d&limit=1`,9000).catch(e=>{if(e.code===400){st.sym='BTCUSDT'}});
+ /* the list of spot coins: Binance's answer for an unknown coin has no permission for browsers and would look like a broken connection */
+ spL=await spRaw(SPR+'ticker/price',9000).then(r=>new Set(r.map(x=>x.symbol)),()=>null);if(spL&&!spL.has('BTCUSDT'))spL=null;if(!isY(st.sym))st.sym=await spSym(st.sym);
  SPT=true;document.body.classList.add('spt');okNet=Date.now();mk=[];setTimeout(()=>{start();if(!$('p-markets').hidden)markets();status('Your network blocks Binance futures. These are Binance spot prices.')},0);return true})().finally(()=>{if(!SPT)setTimeout(()=>{spP=null},15e3)})}
-async function spGet(path,lim){const[n,qs]=path.split('?'),q=new URLSearchParams(qs||'');if(n==='fundingRate')return[];
+async function spGet(path,lim){const[n,qs]=path.split('?'),q=new URLSearchParams(qs||'');if(n==='fundingRate')return[];{const c=q.get('symbol');if(c&&spL&&!spL.has(c)){const e=new Error('not on spot');e.code=400;throw e}}
  if(n==='exchangeInfo'&&!q.get('symbol'))q.set('symbol',isY(st.sym)?'BTCUSDT':st.sym);
  if(n==='ticker/24hr'&&!q.get('symbol'))return(await spRaw(SPR+n,lim)).filter(x=>/USD[TC]$/.test(x.symbol)&&+x.quoteVolume>1e5&&!/^(USDC|FDUSD|TUSD|USDP|DAI|EUR|USD1|BFUSD|XUSD|USDE)USD/.test(x.symbol));
  const L=+q.get('limit');if(n!=='klines'||!(L>1000))return spRaw(SPR+n+(q.size?'?'+q:''),lim);
