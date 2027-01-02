@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://getsohlex.github.io/sitemap.xml
