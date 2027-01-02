@@ -360,7 +360,11 @@ let SPT=false,spP=null;const SPR='https://data-api.binance.vision/api/v3/',SPW='
 spRaw=async(u,lim)=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),lim);try{const r=await fetch(u,{signal:c.signal});if(!r.ok){const e=new Error('HTTP '+r.status);e.code=r.status;throw e}return await r.json()}finally{clearTimeout(t)}},
 wsU=p=>SPT?SPW+'stream?streams='+p.split('streams=')[1].split('/').filter(x=>!/@forceOrder/.test(x)).map(x=>x.replace('@depth@500ms','@depth')).join('/'):WS+p;
 function spTry(){return spP??=(async()=>{if(!WEBV||SPT)return SPT;/* once more with patience: a slow futures answer is better than spot */
- const f=spRaw(REST+'ping',6000).then(()=>true,()=>false),s=spRaw(SPR+'ping',9000).then(()=>true,()=>false);if(await f||!await s)return false;
+ let mem=0;try{mem=Date.now()-+localStorage.hcspt<216e5}catch(e){}/* blocked a short while ago: no waiting this time */
+ const t0=Date.now(),s=spRaw(SPR+'ping',9000).then(()=>true,()=>false),f=mem?0:spRaw(REST+'ping',9000).then(()=>true,()=>false);
+ if(mem){if(!await s)return false}else{/* futures get three times as long as spot needed, at least 2 seconds */
+  const q=await Promise.race([f.then(x=>x||s.then(()=>false)),s.then(x=>x?new Promise(r=>setTimeout(r,Math.max(2e3-(Date.now()-t0),2*(Date.now()-t0)),false)):f)]);if(q||!await s)return false}
+ try{localStorage.hcspt=mem?localStorage.hcspt:Date.now()}catch(e){}
  if(!isY(st.sym))await spRaw(SPR+`klines?symbol=${encodeURIComponent(st.sym)}&interval=1d&limit=1`,9000).catch(e=>{if(e.code===400){st.sym='BTCUSDT'}});
  SPT=true;document.body.classList.add('spt');okNet=Date.now();mk=[];setTimeout(()=>{start();if(!$('p-markets').hidden)markets();status('Your network blocks Binance futures. These are Binance spot prices.')},0);return true})().finally(()=>{if(!SPT)setTimeout(()=>{spP=null},15e3)})}
 async function spGet(path,lim){const[n,qs]=path.split('?'),q=new URLSearchParams(qs||'');if(n==='fundingRate')return[];
