@@ -199,6 +199,37 @@ button:not(:disabled):hover{filter:none}button:not(:disabled):not([aria-pressed=
 #p-markets :is(.chips button,.seg button,.ib,input),#p-news :is(.chips button,.seg button,#nw-q,.ib,input){background:var(--s1)}:is(#p-markets,#p-news) :is(.chips,.seg) button[aria-pressed=true]{background:var(--ac);color:var(--onac);border-color:transparent}
 
 .lnk a{color:inherit;display:inline-block;padding:10px 8px}
+#acc{position:fixed;inset:0;z-index:90;background:var(--bg);overflow:auto;padding:max(18px,env(safe-area-inset-top)) 16px max(18px,env(safe-area-inset-bottom));display:grid;place-items:center}#acc[hidden]{display:none}
+.acb{position:relative;width:100%;max-width:420px;background:var(--s1);border-radius:20px;padding:26px 22px}.acb.w{max-width:760px}.acb h2{font-size:25px;line-height:1.2;letter-spacing:-.02em;margin:0 0 8px;text-transform:none;color:var(--tx);padding-right:34px;text-wrap:balance}.acb p{margin:0 0 14px;line-height:1.5}.acb label{display:block;margin-bottom:12px}.acb input{width:100%;min-height:48px;margin-top:5px;font-size:16px}
+.acb .wide{min-height:50px;border-radius:13px;font-size:15.500px}.ach{display:flex;align-items:center;gap:10px;margin-bottom:22px;font-size:17px}.aclg{width:30px;height:30px;border-radius:8px;background:#5638e0;display:grid;place-items:center}.aclg:before{content:"";width:14px;height:12px;background:linear-gradient(#fff 0 3px,transparent 3px 4.500px,#fff 4.500px 7.500px,transparent 7.500px 9px,#fff 9px)}
+.acx{position:absolute;top:14px;right:14px;width:42px;height:42px;padding:0;border-radius:12px;font-size:23px;line-height:1;z-index:1}.aclk{display:block;width:100%;background:none!important;border:0;color:var(--tx);text-decoration:underline;text-underline-offset:3px;min-height:44px;margin-top:6px}.acb .m{margin:12px 0 0}.acb a,#acard a{color:inherit}
+.ace,.acm{padding:11px 13px;border-radius:11px;font-size:14px;background:var(--s2)}.ace{color:var(--dn);font-weight:600}.ace[hidden],.acm[hidden]{display:none}#acard .ace,#acard .acm{margin:12px 0 0}#acard h2{font-size:18px}#acard details{margin-top:12px}#acard textarea{width:100%;margin-top:6px}
+.acs{max-width:280px;margin:14px 0}.acs button{min-height:42px}.acp{display:grid;grid-template-columns:1fr 1.15fr;gap:12px;margin-bottom:6px}.acp section{border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column}.acp section.on{border:2px solid var(--tx);padding:17px}.acp h3{margin:0 0 4px;font-size:17px;color:var(--tx);text-transform:none;letter-spacing:0}.acp .acpr{margin:0;color:var(--mut)}.acp .acpr b{font-size:27px;letter-spacing:-.02em;color:var(--tx)}.acp .acsv{margin:2px 0 0;font-size:13px;color:var(--up);font-weight:600}.acp ul{margin:14px 0 4px;padding-left:18px;line-height:1.45}.acp li{margin:6px 0}.acp .wide{margin-top:auto}
+#acc svg.acq{display:block;width:210px;height:210px;max-width:none;margin:0 auto 14px;stroke:none;flex:none}#acc .acq path{fill:#000;stroke:none}#acc .acq rect{fill:#fff;stroke:none}.acu{display:flex;align-items:center;gap:10px;background:var(--s2);border-radius:12px;padding:6px 6px 6px 14px;margin-bottom:14px}.acu code{flex:1;overflow-wrap:anywhere;font-size:15px}
+.chips .lk{opacity:.62}.chips .lk:after{content:"";width:9px;height:8px;border-radius:2px;background:currentColor;margin-left:7px;box-shadow:0 -4px 0 -2.500px currentColor}
+@media(max-width:620px){.acp{grid-template-columns:1fr}.acb.w{padding:22px 16px}.acp section:last-child{order:-1}}
+.lyc{display:inline-flex}.lyc button:first-child{border-radius:999px 0 0 999px;padding-right:8px}.lyc button:last-child{border-radius:0 999px 999px 0;padding:0 12px 0 6px;color:var(--mut)}#ly-f{display:flex;gap:8px;margin:10px 0}#ly-f[hidden]{display:none}#ly-f input{flex:1;min-width:0}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;margin:12px 0 8px}.cal small{text-align:center;color:var(--mut);font-size:11.500px}.cal>div{min-height:50px;border-radius:9px;background:var(--s2);padding:5px 6px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}.cal span{font-size:11px;color:var(--mut)}.cal b{font-size:12px;letter-spacing:-.02em;color:var(--tx)}.cal .cb{background:color-mix(in srgb,var(--up) var(--k),var(--s1))}.cal .cs{background:color-mix(in srgb,var(--dn) var(--k),var(--s1))}.cal .cb span,.cal .cs span{color:var(--tx)}
+.fdg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}.fdg>div{background:var(--s2);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:2px;min-width:0}.fdg small{color:var(--mut);font-size:12px;line-height:1.35}.fdg b{font-size:16.500px;letter-spacing:-.01em}.fdg svg{width:100%;height:24px;fill:none;stroke-width:1.5}@media(max-width:420px){.fdg{grid-template-columns:1fr 1fr}}
+@media(max-width:999px){#chg{margin-left:-170px;white-space:nowrap;pointer-events:none}}
+@media(min-width:1000px){#db{width:max-content;max-width:calc(100% - 16px);flex-wrap:wrap}#db>*{flex:none}#db:has(#db-d:not([hidden])) :is(#db-m,#db-h){display:none}}
+#t-s #b-bt{position:sticky;bottom:-14px;z-index:3;box-shadow:0 0 0 10px var(--s1)}
+:root:not([data-t=dark]){--up:#087354;--dn:#c22f43}
+#sp .st{color:color-mix(in srgb,var(--c) 45%,var(--tx))}
+.mtqw [aria-pressed=true]{background:var(--s1);box-shadow:0 1px 4px var(--sh)}
+:root[data-t=dark] :is(.thb,.mtqw) [aria-pressed=true]{background:#3a414c}
+#acc .acb>.wide+.wide,#acc .acb>.m+.wide{margin-top:10px}
+@media(max-width:999px){#tfs button,.chips button,.seg button,.mtqw button,#sp .hd{min-height:42px}#lgd .lgf button{height:40px;padding:0 12px}#p-trade summary,.si summary{padding:12px 0}}
+.sk b{white-space:normal;line-height:1.25}
+.re small{white-space:nowrap}
+@media(max-width:999px){.acb:has(.acq){display:flex;flex-direction:column}.acb .acq{order:1}.acb .acu~*{order:2}}
+@media(max-width:999px){#bar{padding-inline:4px;gap:0}#bar>*{font-size:10.5px}}
+#t-form select{padding:0 6px 0 10px}
+#acard p,.acb p{overflow-wrap:anywhere}
+.hm{position:relative;border-radius:14px;overflow:hidden;background:var(--s1)}.hm button{position:absolute;border:1px solid var(--s1);border-radius:5px;padding:0;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;overflow:hidden;color:var(--tx);line-height:1.1}.hm b{letter-spacing:-.02em}.hm small{color:inherit}.hm .u{background:color-mix(in srgb,var(--up) var(--k),var(--s2))}.hm .d{background:color-mix(in srgb,var(--dn) var(--k),var(--s2))}
+#cm-f{align-items:center}#cm-i{width:120px;min-height:42px}.rpc svg{width:100%;height:60px;fill:none;stroke-width:1.5}
+.wkr{display:grid;grid-template-columns:minmax(96px,34%) 1fr auto;gap:10px;align-items:center;padding:8px 0;font-size:14px}.wkr small{display:block;color:var(--mut);font-size:12px}.wkr i{height:8px;border-radius:4px;background:var(--up)}.wkr i.l{background:var(--dn)}
+body.hmw #p-markets{position:fixed!important;left:176px!important;top:60px!important;right:12px!important;bottom:10px!important;width:auto!important;height:auto!important;max-width:none!important;z-index:40;background:var(--s1);border-radius:16px;padding:16px 20px;overflow:auto}
 body.spt #status::after{content:'spot';color:var(--mut)}
 #nvb{display:none}@media(min-width:1000px){#nvb{display:grid;place-items:center;width:34px;height:34px;min-height:0;padding:0;margin-left:auto;border-radius:10px;background:none;color:var(--mut)}#nvb:hover{background:var(--hov);color:var(--tx)}#nvb svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7}
 body.nvo{grid-template-columns:0 minmax(0,1fr) auto}body.nvo nav{display:none}body.nvo.hmw #p-markets{left:10px!important}body.nvo header>.lg{width:auto}body.nvo header>.lg span{display:none}}
@@ -255,7 +286,7 @@ body.nvo{grid-template-columns:0 minmax(0,1fr) auto}body.nvo nav{display:none}bo
 <main id="p-tools" class="page" hidden><div class="card" id="tl-w" hidden><h2>Windows app</h2><label class="ck"><input type="checkbox" id="tl-au">Open Sohlex when the computer starts</label><div class="m">Closing the window keeps the bot running in the tray, next to the clock. The computer stays awake while the bot is on. It stops if the computer is shut down, a laptop lid is closed or the internet is off.</div></div><div class="card"><h2>Alerts on your phone</h2><div class="m">Get price alerts and bot trades on any phone, also an iPhone. No account needed.</div><button id="tl-al" class="wide go" style="margin-top:12px">Set up alerts</button></div><div class="card" id="bk"><h2>Backup and transfer</h2><div class="m">Move your settings, drawings, alerts and scripts between phone and PC. Your Binance key, message tokens and bot trades are never in the file.</div><button id="bk-s" class="wide go" style="margin-top:12px">Save backup</button><button id="bk-o" class="wide" style="margin-top:8px">Restore from a file</button><input id="bk-f" type="file" hidden><div id="bk-m" class="m pn-m" role="status"></div><button id="bk-y" class="wide dg" hidden>Replace what is here</button></div>
  <div class="card"><h2>Trade plan</h2><div id="plan" class="m">Works out levels from trend, volatility and the order book.</div><div class="row" style="margin-top:14px"><button id="pl-go" class="go">Work out plan</button><button id="pl-d" hidden>Draw on chart</button></div></div>
  <div class="card"><h2>Position size</h2><div class="grid"><label>Account size<input id="z-a" inputmode="decimal" value="10000"></label><label>Risk %<input id="z-r" inputmode="decimal" value="1"></label><label>Entry<input id="z-e" inputmode="decimal"></label><label>Stop<input id="z-s" inputmode="decimal"></label></div><p id="z-o" role="status">Enter an entry and a stop.</p></div>
- <div class="card"><h2>Options payoff</h2><div class="grid"><label>Spot price<input id="op-s" inputmode="decimal" value="4000"></label><label>Strategy<select id="op-p"></select></label></div><div id="legs" style="margin-top:12px"></div><button id="op-a" class="wide">Add leg</button><canvas id="pay" aria-label="Payoff at expiry"></canvas><p id="op-o"></p><div class="m">Payoff at expiry. Premiums start as placeholders, so type in real ones.</div></div><div class="ab"><svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="shh" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6a4dff"/><stop offset="1" stop-color="#2a13a6"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#shh)"/><rect x="176" y="112" width="232" height="72" rx="36" fill="#fff"/><rect x="104" y="112" width="52" height="72" rx="26" fill="#ffffff66"/><rect x="140" y="220" width="232" height="72" rx="36" fill="#fff"/><rect x="104" y="328" width="232" height="72" rx="36" fill="#fff"/><rect x="356" y="328" width="52" height="72" rx="26" fill="#ffd166"/></svg><b>Sohlex</b><span>Version 12.6</span><p id="up-t" class="mut" role="status"></p><button id="up-c" hidden>Check for updates</button><p class="mut lnk"><a href="privacy.html" target="_blank" rel="noopener">Privacy and risk</a> <a href="download.html" target="_blank" rel="noopener">All downloads</a></p></div></main><div id="upd" role="status" hidden><span id="up-n"></span><button id="up-g">Update</button><button id="up-x" aria-label="Later">Later</button></div>
+ <div class="card"><h2>Options payoff</h2><div class="grid"><label>Spot price<input id="op-s" inputmode="decimal" value="4000"></label><label>Strategy<select id="op-p"></select></label></div><div id="legs" style="margin-top:12px"></div><button id="op-a" class="wide">Add leg</button><canvas id="pay" aria-label="Payoff at expiry"></canvas><p id="op-o"></p><div class="m">Payoff at expiry. Premiums start as placeholders, so type in real ones.</div></div><div class="ab"><svg viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="shh" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6a4dff"/><stop offset="1" stop-color="#2a13a6"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#shh)"/><rect x="176" y="112" width="232" height="72" rx="36" fill="#fff"/><rect x="104" y="112" width="52" height="72" rx="26" fill="#ffffff66"/><rect x="140" y="220" width="232" height="72" rx="36" fill="#fff"/><rect x="104" y="328" width="232" height="72" rx="36" fill="#fff"/><rect x="356" y="328" width="52" height="72" rx="26" fill="#ffd166"/></svg><b>Sohlex</b><span>Version 12.7</span><p id="up-t" class="mut" role="status"></p><button id="up-c" hidden>Check for updates</button><p class="mut lnk"><a href="privacy.html" target="_blank" rel="noopener">Privacy and risk</a> <a href="download.html" target="_blank" rel="noopener">All downloads</a></p></div></main><div id="upd" role="status" hidden><span id="up-n"></span><button id="up-g">Update</button><button id="up-x" aria-label="Later">Later</button></div>
 <div id="toast" role="status"></div>
 <div id="mx" hidden><div id="mx-t"><b>Multi chart</b><button id="mx-k">Same timeframe</button><div id="mx-n"></div><button id="mx-x" aria-label="Close multi chart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div id="mx-d"></div><div id="mx-g"></div><div id="mx-p" hidden><div><input id="mx-q" placeholder="Search coin or stock" aria-label="Search coin or stock" autocomplete="off" spellcheck="false"><div id="mx-l"></div></div></div></div><nav id="nav"></nav><div id="tip" hidden></div>
 <div id="nsc" hidden><div id="ns-b"><div id="ns-t"></div><div id="ns-s"></div><small>Tap twice to come back</small></div></div><script>
@@ -264,13 +295,26 @@ const $=i=>document.getElementById(i),cv=$('c');let g=cv.getContext('2d',{alpha:
 const REST='https://fapi.binance.com/fapi/v1/',WS='wss://fstream.binance.com/';
 const MS={'1m':6e4,'3m':18e4,'5m':3e5,'15m':9e5,'30m':18e5,'1h':36e5,'2h':72e5,'4h':144e5,'6h':216e5,'12h':432e5,'1d':864e5,'1w':6048e5},BAR=['1m','3m','5m','15m','30m','1h','4h','1d'];
 const TYPES={candle:'Candles',hollow:'Hollow',bar:'Bars',line:'Line',area:'Area',ha:'Heikin Ashi',renko:'Renko',foot:'Footprint'};
-const INDS={sx:'Sohlex SMC',smc:'TradingHub 3.0, structure and OB',th4:'TradingHub 4.0, BOS + EMA',sob:'SMC Structure + OB',s23:'S23 / S23-R',ph:'Photon + Fresh OB',s19:'Sweep S19, 4R',bot:'Auto trade',fvg:'FVG Map v2',heat:'Heatmap',bub:'Trade bubbles',liq:'Liquidations',vol:'Volume',vp:'Volume profile',ema9:'EMA 9',ema21:'EMA 21',ema50:'EMA 50',ema200:'EMA 200',sma20:'SMA 20',bb:'Bollinger Bands',vwap:'VWAP (daily)',st:'Supertrend',don:'Donchian 20',rsi:'RSI',macd:'MACD',stoch:'Stochastic',atr:'ATR',cvd:'Cumulative delta',str:'Strength level'};
+const INDS={sx:'Sohlex SMC',smc:'SMC Classic, structure and OB',th4:'SMC Trend, BOS + EMA',sob:'SMC Structure + OB',s23:'S23 / S23-R',ph:'Photon + Fresh OB',s19:'Sweep S19, 4R',bot:'Auto trade',fvg:'FVG Map v2',heat:'Heatmap',bub:'Trade bubbles',liq:'Liquidations',vol:'Volume',vp:'Volume profile',ema9:'EMA 9',ema21:'EMA 21',ema50:'EMA 50',ema200:'EMA 200',sma20:'SMA 20',bb:'Bollinger Bands',vwap:'VWAP (daily)',st:'Supertrend',don:'Donchian 20',rsi:'RSI',macd:'MACD',stoch:'Stochastic',atr:'ATR',cvd:'Cumulative delta',str:'Strength level'};
 const PANES=['rsi','macd','stoch','atr','cvd','str'];
 const TOOLS={trend:['Trend line',2],ray:['Ray',2],h:['Horizontal',1],v:['Vertical',1],rect:['Rectangle',2],ch:['Channel',3],fib:['Fibonacci',2],meas:['Measure',2],pos:['Long / short',2],text:['Text',1],ext:['Extended line',2],arrow:['Arrow',2],brush:['Brush',2],ell:['Ellipse',2],fork:['Pitchfork',3],fibx:['Fib extension',3],avwap:['Anchored VWAP',1],long:['Long position',1],short:['Short position',1],prange:['Price range',2],drange:['Date range',2],frvp:['Fixed range volume profile',2],avp:['Anchored volume profile',1],zoom:['Zoom in to an area',2],hl:['Highlighter',2],amk:['Arrow marker',2],amu:['Arrow mark up',1],amd:['Arrow mark down',1],rrect:['Rotated rectangle',3],path:['Path',99],circ:['Circle',2],poly:['Polyline',99],tri:['Triangle',3],arc:['Arc',3],curve:['Curve',2],dcv:['Double curve',2]},XT=['prange','drange','frvp','avp','zoom','ext','arrow','brush','ell','fork','fibx','avwap','hl','amk','amu','amd','rrect','path','circ','poly','tri','arc','curve','dcv'];
-let st={cl:0,nvo:0,thm:'light',lookW:{},dstay:false,smf:false,zx:{},pnK:'',nw:{g:'c',s:''},hid:{},nop:false,lgo:-1,so:{},t4:{},qt:{},rp:{},mz:{},sym:'XAUUSDT',tf:'1m',type:'candle',on:[],draws:{},alerts:[],favs:['XAUUSDT','BTCUSDT'],cash:10000,orders:[],jour:[],hook:'',fv:{},s23:{},bot:{},mag:true,side:'markets',lib:[],bars:0,push:{},mc:[],mn:4,mlk:false,dcur:true,dw:2,split:'',dcol:'#e3b341',bv:0,s19:{},ph:{},bt:{},btl:[],cf:{},cfr:{},ahead:2,rspd:2,look:{},sm:{},ics:{}};
+let st={cl:0,nvo:0,cmp:'',lay:[],thm:'light',lookW:{},dstay:false,smf:false,zx:{},pnK:'',nw:{g:'c',s:''},hid:{},nop:false,lgo:-1,so:{},t4:{},qt:{},rp:{},mz:{},sym:'XAUUSDT',tf:'1m',type:'candle',on:[],draws:{},alerts:[],favs:['XAUUSDT','BTCUSDT'],cash:10000,orders:[],jour:[],hook:'',fv:{},s23:{},bot:{},mag:true,side:'markets',lib:[],bars:0,push:{},mc:[],mn:4,mlk:false,dcur:true,dw:2,split:'',dcol:'#e3b341',bv:0,s19:{},ph:{},bt:{},btl:[],cf:{},cfr:{},ahead:2,rspd:2,look:{},sm:{},ics:{}};
 try{const o=JSON.parse(localStorage.hc2||'{}');for(const k in st)if(k in o&&typeof o[k]===typeof st[k])st[k]=o[k];if(!MS[st.tf])st.tf='1m';if(!TYPES[st.type])st.type='candle';if(!MS[st.split])st.split=''}catch(e){}
-if(!st.fv.seen){st.fv.seen=1;}
-let natSave=null;const save=()=>{try{dKeep()}catch(e){}try{localStorage.hc2=JSON.stringify(st)}catch(e){}natSave?.()},has=k=>st.on.includes(k),on=k=>has(k)&&!st.hid[k],onPut=k=>{if(st.hid[k]){const h={...st.hid};delete h[k];st.hid=h}if(!has(k))st.on.push(k)};
+if(!st.fv.seen){st.fv.seen=1;if(!st.on.includes('fvg')&&localStorage.hc2)st.on.push('fvg')}
+/* ACCOUNT, PLANS AND THE FREE TRIAL. The login and the dates of the plans are on Google Firebase, the app keeps a copy for the time without internet.
+   As long as no project key is built in, nothing is locked and no login is asked. Level: 0 free, 1 Pro, 2 Ultimate. */
+const ACF={"key": "AIzaSyDEMp-S59U2_yOjaQ30zT7aiSIhdvBmSOE", "pid": "sohlex-c38d8", "upi": "solexapp@nyes", "upn": "Sohlex", "au": "https://identitytoolkit.googleapis.com/v1/accounts:", "tk": "https://securetoken.googleapis.com/v1/token", "fs": "https://firestore.googleapis.com/v1/"},AC_D=864e5,AC_TRY=15,AC_OFF=7,AC_N=['Free','Pro','Ultimate'];
+let acS={},acC=2;try{acS=JSON.parse(localStorage.sxacc||'{}')||{}}catch(e){acS={}}
+const acSave=()=>{try{localStorage.sxacc=JSON.stringify(acS)}catch(e){}},acNow=()=>Math.max(Date.now()+(acS.dt||0),acS.seen||0),acTry=()=>(acS.start||0)+AC_TRY*AC_D,acPaid=(t=acNow())=>acS.plan&&t<acS.until?acS.plan==='ultimate'?2:1:0;
+/* people who used the app before there were logins keep everything for three days */
+if(ACF.key&&acS.g===undefined){acS.g=localStorage.hc2?Date.now():0;acSave()}
+const acGrace=()=>acS.g&&Date.now()>=acS.g-AC_D&&Date.now()<acS.g+3*AC_D;
+function acLv(){if(!ACF.key)return 2;if(!acS.ok)return acGrace()?2:0;const t=acNow();if(!acS.chk||t-acS.chk>AC_OFF*AC_D)return 0;return Math.max(acS.start&&t<acTry()?2:0,acPaid(t))}
+acC=acLv();
+const AC_IN={heat:1,bub:1,liq:1,vp:1,vwap:1,st:1,don:1,stoch:1,atr:1,cvd:1,str:1,sx:2,smc:2,th4:2,sob:2,ph:2,fvg:2,s23:2,s19:2},acGuest=()=>!!ACF.key&&!acS.ok&&!acGrace(),
+/* a guest sees one indicator: the first one that is open to him */
+acIn=k=>acC>=(AC_IN[k]||0)&&(k==='bot'||!acGuest()||(k==='cmp'?!st.on.some(q=>q!=='bot'&&acC>=(AC_IN[q]||0)):st.on.find(q=>q!=='bot'&&acC>=(AC_IN[q]||0))===k));
+let natSave=null;const save=()=>{try{dKeep()}catch(e){}try{localStorage.hc2=JSON.stringify(st)}catch(e){}natSave?.()},has=k=>st.on.includes(k),on=k=>has(k)&&!st.hid[k]&&acIn(k),onPut=k=>{if(st.hid[k]){const h={...st.hid};delete h[k];st.hid=h}if(!has(k))st.on.push(k)};
 let sid=0,socks=[],timers=[],demo=false,K=[],bids=new Map(),asks=new Map(),heat=[],bub=[],liq=[],tr=[],foot=new Map(),notion=[],thr=Infinity,events=[],strg=[],last=0,step=.5,dec=2;
 let synced=false,lastU=0,first=true,queue=[],syncing=false,cw=7,off=0,dirty=true,tries=0,recvAt=0,audio=null;
 let tool=null,fg=null,pk=null,pts=[],cross=null,rt=null,rtimer=0,speed=1,view=null,panel=null,plan=null;
@@ -882,7 +926,7 @@ function heatmap(A,w,hi,lo,PW,PH,T,end,r,busy){const gain=$('heat').value/5,key=
 /* one added indicator: {id, u: number for the eye, p: settings, c: colour, off} */
 let pnV=0,pnC=null;const LC8=['#4fa3ff','#ffb347','#e58ad0','#2bc4a2','#b7a2ff','#ffe066','#8fd0e8','#ff8a65'],libOk=x=>x&&LIB[x.id]&&Array.isArray(x.p);st.lib=Array.isArray(st.lib)?st.lib.filter(libOk).slice(0,20):[];
 const lDef=q=>q.p.map(([,d])=>Array.isArray(d)?d[0]:d),lFix=(q,p)=>q.p.map(([,d],i)=>{const v=p[i];if(Array.isArray(d))return d.includes(v)?v:d[0];if(typeof v!=='number'||!isFinite(v)||v<=0)return d;return Number.isInteger(d)&&!/width|factor|percent|key|%/i.test(q.p[i][0])?Math.max(1,Math.min(1000,Math.round(v))):Math.min(1000,v)}),lName=x=>{const q=LIB[x.id];if(q.sn)return q.sn;const s=(q.n.match(/\(([^)]{2,9})\)$/)||[0,q.n])[1],p=lFix(q,x.p);return s+(p.length?' '+p.join(' '):'')},lKey=()=>JSON.stringify(st.lib)+JSON.stringify(st.ics)+pnV;
-function libRun(V){const o=[],P=[];for(const x of st.lib){if(x.off)continue;const q=LIB[x.id];let r;try{r=q.f(V,lFix(q,x.p),x.c)}catch(e){continue}r.l=r.l.filter(z=>z&&z[0]);if(x.w>0)r.l=r.l.map(z=>z[2]?.dots?z:[z[0],z[1],{...z[2],w:x.w}]);(q.over?o:P).push({...r,x,name:lName(x)})}return{o,p:P}}
+function libRun(V){const o=[],P=[];for(const x of acC<1?[]:st.lib){if(x.off)continue;const q=LIB[x.id];let r;try{r=q.f(V,lFix(q,x.p),x.c)}catch(e){continue}r.l=r.l.filter(z=>z&&z[0]);if(x.w>0)r.l=r.l.map(z=>z[2]?.dots?z:[z[0],z[1],{...z[2],w:x.w}]);(q.over?o:P).push({...r,x,name:lName(x)})}return{o,p:P}}
 /* lines may run past the last candle (Ichimoku) */
 function libOver(q,X,Y,w,PW,PH,i0,i1){const at=i=>X(i)+w/2,A=Math.max(0,i0-1);
  if(q.bg)for(let i=i0;i<i1;i++)if(q.bg[i]){let j=i;while(j<i1&&q.bg[j]===q.bg[i])j++;g.fillStyle=q.bg[i];g.fillRect(X(i),0,X(j)-X(i),PH);i=j-1}
@@ -951,7 +995,7 @@ function draw(dt=0){dirty=odirty=false;moving=false;const r=devicePixelRatio||1,
  if(on('heat')&&time&&heat.length&&!past){heatmap(X(0),w,hi,lo,PW,PH,T,end,r,ym||P.size>0||fling!==0||home);if(gap>14&&rt===null)depth(heat.at(-1),Math.max(T(Date.now()),X(n),PW-84)+4,PW,hi,lo,PH,LP)}
  if(on('vp')){const{p:[N,VW],c:VC}=ic('vp'),b=Array.from({length:N},()=>0);for(let i=i0;i<i1;i++){const k=V[i],q=p=>Math.max(0,Math.min(N-1,Math.floor((p-lo)/(hi-lo)*N))),a=q(k.l),z=q(k.h);for(let j=a;j<=z;j++)b[j]+=k.v/(z-a+1)}const m=Math.max(...b)||1;b.forEach((v,j)=>{g.fillStyle=v===m?VC[1]+'88':VC[0]+'55';g.fillRect(0,PH-(j+1)*PH/N,v/m*PW*VW/100,PH/N-1)})}
  const CB=cBar(w,r);if(on('vol')){const{p:[VH],c:VC}=ic('vol');let m=0;for(let i=i0;i<i1;i++)m=Math.max(m,V[i].v);for(let i=i0;i<i1;i++){g.fillStyle=V[i].c>=V[i].o?VC[0]?VC[0]+'70':CU+'38':VC[1]?VC[1]+'70':CD+'42';const h=V[i].v/(m||1)*PH*VH/100;if(fp)g.fillRect(X(i)+w*.1,PH-h,Math.max(1,w*.8),h);else{const y=Math.round((PH-h)*r)/r;g.fillRect(cLeft(X(i)+w/2,r,CB.bd)/r,y,CB.bd/r,PH-y)}}}
- const path=(d,col,yy=Y,lw=1.4)=>{g.strokeStyle=col;g.lineWidth=lw;g.beginPath();let pen=0;for(let i=Math.max(0,i0-1);i<i1;i++){if(d[i]===null||d[i]===undefined){pen=0;continue}const x=X(i)+w/2,y=yy(d[i]);pen?g.lineTo(x,y):g.moveTo(x,y);pen=1}g.stroke()};
+ const path=(d,col,yy=Y,lw=1.4)=>{g.strokeStyle=col;g.lineWidth=lw;g.beginPath();let pen=0;for(let i=Math.max(0,i0-1);i<i1;i++){if(d[i]===null||d[i]===undefined){pen=0;continue}const x=X(i)+w/2,y=yy(d[i]);pen?g.lineTo(x,y):g.moveTo(x,y);pen=1}g.stroke()};if(time)cmDraw(path,V,i0,i1,ms,w,X,Y,PW);
  if(st.type==='line'||st.type==='area'){const c=cache.C;if(st.type==='area'){g.fillStyle=ink('1c');g.beginPath();g.moveTo(X(i0)+w/2,PH);for(let i=i0;i<i1;i++)g.lineTo(X(i)+w/2,Y(c[i]));g.lineTo(X(i1-1)+w/2,PH);g.fill()}path(c,ink())}
  else if(!fp&&st.type!=='bar'&&(st.type!=='hollow'||CB.bd<4))cndl(g,V,i0,i1,X,w,Y,r);else{const sn=!fp,wd=Math.max(1,Math.round(r));let bd=Math.max(wd,Math.round(w*.68*r));if((bd-wd)%2)bd=Math.max(wd,bd-1);const sy=v=>sn?Math.round(v*r)/r:v;for(let i=i0;i<i1;i++){const k=V[i],up=k.c>=k.o,x=sn&&w*r>=3?(Math.round((X(i)+w/2)*r-bd/2)+bd/2)/r:X(i)+w/2,b=fp?4:sn&&w*r>=3?bd/r:Math.max(1,w*.68),cx=fp?X(i)+4:x,y=sy(Y(Math.max(k.o,k.c))),h=Math.max(1,sy(Y(Math.min(k.o,k.c)))-y);g.fillStyle=g.strokeStyle=up?CU:CD;g.lineWidth=1;
   const wl=(Math.round(x*r-wd/2))/r,wk=wd/r;if(st.type==='bar'){g.fillRect(wl,Y(k.h),wk,Math.max(1,Y(k.l)-Y(k.h)));g.fillRect(x-b/2,Y(k.o),b/2,1);g.fillRect(x,Y(k.c),b/2,1);continue}
@@ -982,7 +1026,7 @@ function draw(dt=0){dirty=odirty=false;moving=false;const r=devicePixelRatio||1,
  let ty=12;const say=(s,c)=>{const m=g.measureText(s).width;g.fillStyle=LKB+'cc';g.fillRect(4,ty-8,m+8,16);g.fillStyle=c;g.fillText(s,8,ty);ty+=17};
  if(demo)say('DEMO: made-up prices','#e3b341');if(rt!==null)say('Replay '+new Date(V[n-1].t).toLocaleString(),'#8fd0e8');
  const TY=ty,over=()=>{g.font='600 12px system-ui,sans-serif';g.textBaseline='middle';g.textAlign='left';ty=TY;const con=curOn(),cq=fg&&fg.q||con&&snapPt(cur.x,cur.y,1);g.save();g.beginPath();g.rect(0,0,PW,PH);g.clip();
-  if(sim.length&&rt!==null)simDraw(t=>T(t,1)+w/2,Y,w,PW);if(rsel&&cross){const x=Math.round(X(cross.i)+w)+.5;g.fillStyle='#000000a0';g.fillRect(x,0,PW-x,PH);g.strokeStyle='#4d8dff';g.lineWidth=2;g.beginPath();g.moveTo(x,0);g.lineTo(x,PH);g.stroke()}if(pk){shape(pk.k,pk.pts,pk.x,pk.c,pk);note(pk)}{const dot=(p,big)=>{g.beginPath();const m=DESK?0:1.5;g.arc(T(p.t,1),Y(p.p),(big?6:4.5)+m,0,7);g.fillStyle='#fff';g.fill();g.strokeStyle='#2f7bff';g.lineWidth=2;g.stroke()},nd=tool&&TOOLS[tool]?TOOLS[tool][1]:0;
+  if(time)cmDraw.lab?.();if(sim.length&&rt!==null)simDraw(t=>T(t,1)+w/2,Y,w,PW);if(rsel&&cross){const x=Math.round(X(cross.i)+w)+.5;g.fillStyle='#000000a0';g.fillRect(x,0,PW-x,PH);g.strokeStyle='#4d8dff';g.lineWidth=2;g.beginPath();g.moveTo(x,0);g.lineTo(x,PH);g.stroke()}if(pk){shape(pk.k,pk.pts,pk.x,pk.c,pk);note(pk)}{const dot=(p,big)=>{g.beginPath();const m=DESK?0:1.5;g.arc(T(p.t,1),Y(p.p),(big?6:4.5)+m,0,7);g.fillStyle='#fff';g.fill();g.strokeStyle='#2f7bff';g.lineWidth=2;g.stroke()},nd=tool&&TOOLS[tool]?TOOLS[tool][1]:0;
   if(tool==='long'||tool==='short'){const a=dLive()[0];if(a){const s=tool==='long'?1:-1,d=(hi-lo)*.07*s;shape('pos',[a,{t:a.t+Math.max(4,Math.round(130/w))*ms,p:a.p-d},{t:a.t,p:a.p+2*d}],'',st.dcol,{w:st.dw})}}else if(isBr(tool)){if(fg?.br?.length>1)shape(tool,fg.br,'',st.dcol,{w:st.dw})}else if(nd){const a=dLive();if(a.length>=nd||isMl(tool)&&a.length>1)shape(tool,a,$('txt').value.trim()||'Note',st.dcol,{w:st.dw});else if(a.length===2)shape('trend',a,'',st.dcol,{w:st.dw});a.forEach((p,i)=>dot(p,fg&&i===a.length-1))}else if(pk&&!isBr(pk.k))pk.pts.forEach((p,i)=>dot(p,fg&&fg.j===i));if(dHv&&dHv!==pk&&!nd&&!fg&&!isBr(dHv.k)&&(st.draws[st.sym]||[]).includes(dHv))dHv.pts.forEach(p=>dot(p))
   if(cq){const x=T(cq.t,1),y=Y(cq.p);g.strokeStyle=con?'#ffffffaa':'#ffffff66';g.lineWidth=1;g.setLineDash([3,3]);g.beginPath();g.moveTo(x,0);g.lineTo(x,PH);g.moveTo(0,y);g.lineTo(PW,y);g.stroke();g.setLineDash([])}}g.restore();
   const tt=(t,x)=>{const s=(ms>=864e5?TD:TT).format(t),m=g.measureText(s).width+12;x=Math.max(2,Math.min(PW-m-2,x-m/2));g.fillStyle='#3b3c49';g.beginPath();g.roundRect?g.roundRect(x,H-20,m,19,5):g.rect(x,H-20,m,19);g.fill();g.fillStyle='#fff';g.fillText(s,x+6,H-10)};
@@ -1038,7 +1082,7 @@ function resetView(){if(!view)return;exitReplay();cross=null;autoY();zq=0;zx=und
 /* reads the candles again; the bot and its trades are not touched */
 function refresh(){if(Date.now()-frAt<1500)return;frAt=Date.now();tries=0;const b=$('rf');b.classList.remove('sp');void b.offsetWidth;b.classList.add('sp');if(demo)return start(true);const re=rt===null?0:rt+MS[st.tf],tr0=re?rpHold():0;exitReplay();if(re)tr0();rkeep=re;const v=view,k=!re&&v&&off>3?v.V[Math.max(0,Math.min(v.n-1,Math.round(v.n-off-v.R*.55/v.w)))]?.t:0,far=k&&Date.now()+(skew||0)-k>MS[st.tf]*1400;goAt=far?k:0;s9J=k&&!far?k:0;if(!k)off=0;loaded='';past=false;k2='';w2t=0;cross=null;start(!!K.length);status('Chart is refreshed')}
 function zoomTo(a){const v=view,x0=Math.min(...a.map(p=>v.T(p.t,1))),x1=Math.max(...a.map(p=>v.T(p.t,1)));if(x1-x0<8)return;const f=Math.min(120/v.w,(v.PW-14)/(x1-x0)),n=v.n,i=(x1-v.X(0))/v.w;cw=v.w*f;off=Math.max(0,n-i);pull=off>0?v.room:0;autoY();dirty=true}
-function alertAt(p){if(p===last)return;wake();st.alerts.push({k:'p',v:p,sym:st.sym,side:p>last?1:-1,at:Date.now()+(skew||0)});save();listAlerts();alAdded();status('Alert added at '+fmt(p))}
+function alertAt(p){if(ACF.key&&st.alerts.length>=3&&acNeed(1,'More than 3 alerts'))return;if(p===last)return;wake();st.alerts.push({k:'p',v:p,sym:st.sym,side:p>last?1:-1,at:Date.now()+(skew||0)});save();listAlerts();alAdded();status('Alert added at '+fmt(p))}
 function paperAt(s,p){if(side!=='trade')go('trade');document.querySelector('.mtqp').open=true;$('o-t').value=(p-last)*s>0?'stop':'limit';$('o-t').onchange({target:$('o-t')});$('o-p').value=p;$('o-m').textContent=`Check the quantity, then press Paper ${s>0?'buy':'sell'}.`;setTimeout(()=>{$('o-q').focus();$('o-q').select()},60)}
 /* volume at each price of a range of candles */
 const vpM=new Map();function vpr(i,j){const{V,n}=view;i=Math.max(0,Math.min(n-1,i));j=Math.max(i,Math.min(n-1,j));const k=[st.sym,st.tf,st.type,V[i].t,V[j].t,j<n-1?0:Math.floor(Date.now()/2000)].join();let o=vpM.get(k);if(o)return o;let lo=1/0,hi=-1/0;for(let a=i;a<=j;a++){lo=Math.min(lo,V[a].l);hi=Math.max(hi,V[a].h)}const N=48,s=(hi-lo)/N||1e-9,u=new Float64Array(N),d=new Float64Array(N);for(let a=i;a<=j;a++){const c=V[a],p=Math.min(N-1,Math.floor((c.l-lo)/s)),q=Math.min(N-1,Math.floor((c.h-lo)/s)),z=(c.v||0)/(q-p+1),A=c.c>=c.o?u:d;for(let b=p;b<=q;b++)A[b]+=z}
@@ -1132,12 +1176,12 @@ function draw2(){const v=view;if(!st.split||!v||$('w2').hidden)return;const ms=M
  for(const l of ov){g2.strokeStyle=l.col;g2.lineWidth=1.2;g2.beginPath();let pen=0;for(let i=s;i<e;i++){const y=l.d[i];if(y===null||y===undefined){pen=0;continue}pen?g2.lineTo(X(i)+w/2,Y(y)):g2.moveTo(X(i)+w/2,Y(y));pen=1}g2.stroke()}
  if(cross){const x=xt(v.at(v.X(cross.i)+v.w/2,0).t)+w/2;g2.strokeStyle='#ffffff88';g2.setLineDash([3,3]);g2.beginPath();g2.moveTo(x,0);g2.lineTo(x,H);g2.stroke();g2.setLineDash([])}
  const c=A[e-1].c,y=Math.max(9,Math.min(H-9,Y(c)));g2.fillStyle='#e6e7ef';g2.fillText(fmt(hi-q),PW+6,Math.max(9,Y(hi-q)));g2.fillText(fmt(lo+q),PW+6,Math.min(H-9,Y(lo+q)));g2.fillStyle='#fff';g2.beginPath();g2.roundRect?g2.roundRect(PW+1,y-9,W-PW-3,18,5):g2.rect(PW+1,y-9,W-PW-3,18);g2.fill();g2.fillStyle='#000';g2.fillText(fmt(c),PW+6,y)}
-function splitUI(){$('w2').hidden=!st.split;$('c2-t').textContent=st.split;document.querySelectorAll('[data-sp2]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.sp2===st.split));k2='';c2=null;w2t=0;dirty=true}
+function splitUI(){$('w2').hidden=!st.split||ACF.key&&acC===0;$('c2-t').textContent=st.split;document.querySelectorAll('[data-sp2]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.sp2===st.split));k2='';c2=null;w2t=0;dirty=true}
 const segD=([a,b,c,d],x,y)=>{const L=(c-a)**2+(d-b)**2||1,f=Math.max(0,Math.min(1,((x-a)*(c-a)+(y-b)*(d-b))/L));return Math.hypot(a+f*(c-a)-x,b+f*(d-b)-y)};
 function dHit(d,x,y){const S=dSegs(d);if(d.k==='pos'||d.k==='meas'){const xs=S.flatMap(s=>[s[0],s[2]]),ys=S.flatMap(s=>[s[1],s[3]]);if(x>Math.min(...xs)&&x<Math.max(...xs)&&y>Math.min(...ys)&&y<Math.max(...ys))return 0}let m=1/0;for(const s of S)m=Math.min(m,segD(s,x,y));return m}
 function dNear(x,y,m){let r=null;if(st.dhide)return r;for(const d of st.draws[st.sym]||[]){const z=dHit(d,x,y);if(z<=m){m=z;r=d}}return r}
 const DC=['#e3b341','#2f7bff','#2bc4a2','#ef4f7b','#ffffff'];
-function dBar(){botPanel();const t=!!tool,e=$('db');e.hidden=!t&&!pk;if(e.hidden){noteUI();return}e.classList.toggle('off',!!fg);const er=tool==='erase',nd=t&&!er?TOOLS[tool][1]:0;$('db-t').textContent=er?'Tap a drawing to delete it':!t?'':isBr(tool)?DESK?'Press and draw':'Draw with your finger':isMl(tool)&&pts.length?pts.length>1?DESK?'Next point. Double click or Enter ends it':'Next point, or Finish':'Now the next point':st.dcur?`${DESK?'Click':'Move the cursor, tap'} to set ${nd>9?'the first point':nd>1?`point ${pts.length+1} of ${nd}`:'it'}`:nd===1?'Touch and slide to place':pts.length?tool==='ch'&&pts.length===2?'Now set the width':'Now the next point':tool==='pos'?'Drag from entry to stop':'Drag from candle to candle';$('db-t').hidden=!t;$('db-c').hidden=t;$('db-d').hidden=t;$('db-m').hidden=er||isBr(tool);$('db-h').hidden=er||!dCan(t?tool:pk?.k);$('db-h').setAttribute('aria-pressed',dStr);$('db-k').hidden=!t||er||isBr(tool)||DESK;$('db-k').setAttribute('aria-pressed',!!st.dcur);for(const k of['w','s','2','l','n','o'])$('db-'+k).hidden=t;$('db-f').hidden=t||!pk||!nBox(pk.k);if(pk&&!t){$('db-o').value=/^#[0-9a-f]{6}$/i.test(pk.c||'')?pk.c:DC[0];$('db-n').textContent=pk.k==='text'?'Edit text':pk.n?'Edit text':'Add text';$('db-f').textContent='Fill '+['off','25%','50%','75%','100%'][pk.f??2]}noteUI();if(pk){$('db-w').textContent=(pk.w||2)+' px';$('db-s').textContent=['Solid','Dashed','Dotted'][pk.s||0];$('db-l').textContent=pk.l?'Unlock':'Lock';$('db-l').setAttribute('aria-pressed',!!pk.l)}$('db-m').setAttribute('aria-pressed',st.mag);$('db-x').textContent=isMl(tool)&&pts.length>1?'Finish':t&&!er?'Cancel':'Done';if(!t)html('db-c',DC.map(c=>`<i data-c="${c}" style="--c:${c}" class="${(pk.c||DC[0])===c?'on':''}"></i>`).join(''))}
+function dBar(){botPanel();const t=!!tool,e=$('db');e.hidden=!t&&!pk;if(e.hidden){noteUI();return}e.classList.toggle('off',!!fg);const er=tool==='erase',nd=t&&!er?TOOLS[tool][1]:0;$('db-t').textContent=er?'Tap a drawing to delete it':!t?'':isBr(tool)?DESK?'Press and draw':'Draw with your finger':isMl(tool)&&pts.length?pts.length>1?DESK?'Next point. Double click or Enter ends it':'Next point, or Finish':'Now the next point':st.dcur?!DESK?`Move, then tap${nd>9?'':nd>1?`: point ${pts.length+1} of ${nd}`:''}`:`Click to set ${nd>9?'the first point':nd>1?`point ${pts.length+1} of ${nd}`:'it'}`:nd===1?'Touch and slide to place':pts.length?tool==='ch'&&pts.length===2?'Now set the width':'Now the next point':tool==='pos'?'Drag from entry to stop':'Drag from candle to candle';$('db-t').hidden=!t;$('db-c').hidden=t;$('db-d').hidden=t;$('db-m').hidden=er||isBr(tool);$('db-h').hidden=er||!dCan(t?tool:pk?.k);$('db-h').setAttribute('aria-pressed',dStr);$('db-k').hidden=!t||er||isBr(tool)||DESK;$('db-k').setAttribute('aria-pressed',!!st.dcur);for(const k of['w','s','2','l','n','o'])$('db-'+k).hidden=t;$('db-f').hidden=t||!pk||!nBox(pk.k);if(pk&&!t){$('db-o').value=/^#[0-9a-f]{6}$/i.test(pk.c||'')?pk.c:DC[0];$('db-n').textContent=pk.k==='text'?'Edit text':pk.n?'Edit text':'Add text';$('db-f').textContent='Fill '+['off','25%','50%','75%','100%'][pk.f??2]}noteUI();if(pk){$('db-w').textContent=(pk.w||2)+' px';$('db-s').textContent=['Solid','Dashed','Dotted'][pk.s||0];$('db-l').textContent=pk.l?'Unlock':'Lock';$('db-l').setAttribute('aria-pressed',!!pk.l)}$('db-m').setAttribute('aria-pressed',st.mag);$('db-x').textContent=isMl(tool)&&pts.length>1?'Finish':t&&!er?'Cancel':'Done';if(!t)html('db-c',DC.map(c=>`<i data-c="${c}" style="--c:${c}" class="${(pk.c||DC[0])===c?'on':''}"></i>`).join(''))}
 $('db').onclick=e=>{const c=e.target.dataset.c,id=e.target.id;if(c&&pk){pk.c=st.dcol=c;save()}else if(id==='db-k'){st.dcur=!st.dcur;save();status(st.dcur?'Cursor on: slide anywhere, tap to set the point':'Cursor off: draw right under the finger')}else if(id==='db-w'&&pk){pk.w=st.dw=(pk.w||2)%4+1;save()}else if(id==='db-s'&&pk){pk.s=((pk.s||0)+1)%3;save()}else if(id==='db-l'&&pk){pk.l=!pk.l;save()}else if(id==='db-2'&&pk&&view){const d=structuredClone(pk),q=(view.hi-view.lo)*.05;d.pts=d.pts.map(p=>({t:p.t,p:p.p-q}));d.l=false;st.draws[st.sym].push(d);pk=d;save()}else if(id==='db-h'){dStr=!dStr;status(dStr?'Lines stay flat, upright or at 45 degrees':'Lines are free again')}else if(id==='db-m'){st.mag=!st.mag;save();status(st.mag?'Magnet on: points stick to candles':'Magnet off: points stay where you put them')}else if(id==='db-d'&&pk){const D=st.draws[st.sym]||[],i=D.indexOf(pk);if(i>=0)D.splice(i,1);pk=null;save()}else if(id==='db-x'){if(dFin())return;pk=null;setTool(null)}dBar();dirty=true};
 /* true when this touch belongs to a drawing and must not move the chart */
 function dDown(e){if(!view||P.size||axis||rsel)return false;const x=e.offsetX,y=e.offsetY;if(x>view.PW||y>view.PH)return false;const f={id:e.pointerId,x,y,x0:x,y0:y,touch:e.pointerType!=='mouse'};dBase();if(isBr(tool)){f.br=[view.at(x,y)];fg=f}else if(curOn()&&isM(e)){mDown(x,y,f)}else if(curOn()){f.cur={...cur};f.mv=0;fg=f}else if(tool&&TOOLS[tool]){f.a=f.q=snapPt(x,y);fg=f}
@@ -1199,7 +1243,7 @@ function rpCandle(k){const ms=rpMs(),w=simW[0];if(w&&!simOpen()){const old=k.t>=
 function simTo(back){if(rt===null)return;const ms=rpMs(),end=rt+ms;if(back&&end<rpAt){const gone=sim.filter(t=>t.t>rt);if(gone[0]?.w&&gone[0].w.t<=rt)simW=[gone[0].w];sim=sim.filter(t=>t.t<=rt);simW=simW.filter(w=>w.t<=rt);const z=sim.at(-1);if(z&&z.xt>rt)delete z.x,delete z.xt,delete z.v,delete z.why,delete z.r;if(z)z.lp=simNow();rpAt=end}else if(end>rpAt){if(rpAt&&(simOpen()||simW.length)){const a=K.findIndex(k=>k.t+ms>rpAt);if(a>=0)for(let i=a;i<K.length&&K[i].t<=rt;i++)rpCandle(K[i])}rpAt=end}if(QV)qvUI();if(!$('p-trade').hidden){qShow();qList()}}
 function simDo(s){if(rt===null)return status('Pick a candle first');const o=simOpen();if(s===0){if(!o)return;rpShut(o,simNow()*(1-o.s*SLIP),'Closed by hand',rt);rpSay(o);repUI();qShow();qList();dirty=true;return}if(o)return status('Close the open trade first');rPause();if(QV&&QV.s===s)return qvShut();if(QV)return $('mt-cs').querySelector(`[data-s="${s}"]`).click();qvOpen(s)}
 const rpList=()=>{const o=simOpen(),c=simNow();return(o?`<div class="pos"><span><b class="${o.s>0?'b':'s'}">${o.s>0?'Buy':'Sell'}</b> ${esc(label(o.sym))} at ${px(o.e)} (replay)<br><span class="m">Size ${+o.q.toPrecision(5)}, SL ${px(o.sl)}, TP ${px(o.tp)}</span></span><span style="text-align:right"><b class="${simV(o,c)>=0?'b':'s'}">${sgU(simV(o,c))}</b><br><button data-q="rc">Close now</button></span></div>`:'')+simW.map(w=>`<div class="pos"><span><b class="${w.s>0?'b':'s'}">${w.s>0?'Buy':'Sell'}</b> ${esc(label(w.sym))} waits at ${px(w.e)} (replay)<br><span class="m">SL ${px(w.sl)}, TP ${px(w.tp)}, risk ${usd(w.risk)}</span></span><button data-q="rw">Cancel</button></div>`).join('')},rpJ=()=>sim.filter(t=>t.x!==undefined).map(t=>({...t,t:t.xt})).reverse().concat(st.rp.j||[]);
-const rpBal=()=>{const o=simOpen(),u=o?simV(o,simNow()):0;return`<div class="row" style="justify-content:space-between;align-items:flex-end"><div><div class="m">Replay practice balance</div><div class="bal">$${fmt(rpCash(),2)}</div></div><div style="text-align:right"><div class="m">Open P&amp;L</div><b class="${u>=0?'b':'s'}">${sgU(u)}</b></div></div><div class="m" style="margin-top:6px">Practice on old candles. Nothing goes to Binance or to your paper account.</div><button data-q="rr" style="margin-top:10px">Start again with $10,000</button>`};
+const rpBal=()=>{const o=simOpen(),u=o?simV(o,simNow()):0;return`<div class="row" style="justify-content:space-between;align-items:flex-end"><div><div class="m">Replay practice balance</div><div class="bal">$${fmt(rpCash(),2)}</div></div><div style="text-align:right"><div class="m">Open P&amp;L</div><b class="${u>=0?'b':'s'}">${sgU(u)}</b></div></div><div class="m" style="margin-top:6px">Practice on old candles. Nothing goes to Binance or to your paper account.</div><button data-q="rr" style="margin-top:10px">Start again with $10,000</button>${rpRep()}`};
 function simDraw(X0,Y,w,PW){const c=simNow();for(const t of sim){if(t.t>rt)continue;const x=X0(t.t),y=Y(t.e),col=t.s>0?UP:DN,op=t.x===undefined;if(op){for(const[p,z,n]of[[t.sl,DN,'SL'],[t.tp,UP,'TP']]){const q=Y(p);g.fillStyle=z+'16';g.fillRect(x,Math.min(y,q),PW-x,Math.abs(q-y));g.strokeStyle=z;g.lineWidth=1.5;g.beginPath();g.moveTo(x,Math.round(q)+.5);g.lineTo(PW,Math.round(q)+.5);g.stroke();const s=`${n} ${px(p)}  ${sgU(rpV(t,n==='SL'?p*(1-t.s*SLIP):p))}`,m=g.measureText(s).width+14,qx=Math.max(4,PW-m-6);g.fillStyle=z;g.beginPath();g.roundRect?g.roundRect(qx,q-10,m,20,7):g.rect(qx,q-10,m,20);g.fill();g.fillStyle=z===DN?'#fff':'#06120f';g.fillText(s,qx+7,q+.5)}}
  g.fillStyle=col;g.beginPath();g.moveTo(x,y);g.lineTo(x-6,y+t.s*10);g.lineTo(x+6,y+t.s*10);g.fill();const x1=op?PW:X0(t.xt),v=simV(t,c),k=v>=0?UP:DN;g.strokeStyle=col;g.lineWidth=1.5;g.setLineDash([5,4]);g.beginPath();g.moveTo(x,y);g.lineTo(x1,op?y:Y(t.x));g.stroke();g.setLineDash([]);g.fillStyle=k;if(!op){g.beginPath();g.arc(x1,Y(t.x),4,0,7);g.fill()}const s=(op?t.s>0?'Buy ':'Sell ':'')+sgU(v),m=g.measureText(s).width+12,q=op?Math.max(4,PW-m-6):Math.min(PW-m-4,x1+7),u=op?y:Y(t.x);g.beginPath();g.roundRect?g.roundRect(q,u-10,m,20,10):g.rect(q,u-10,m,20);g.fillStyle='#0e1018ee';g.fill();g.strokeStyle=k;g.lineWidth=1;g.stroke();g.fillStyle=k;g.fillText(s,q+6,u+.5)}}
 $('rep').onclick=()=>{if(rbar())return exitReplay();if(K.length<40)return;rOpen();rSelect()};
@@ -1211,11 +1255,12 @@ $('r-sel').onclick=()=>rsel?rNeed():rSelect();$('r-b').onclick=()=>move(-1);$('r
 $('r-now').onclick=()=>{rPause();rsel=false;rt=null;rpEnd();repUI();if(past)goLive();else{off=pull=0;dirty=true}};$('r-buy').onclick=()=>simDo(1);$('r-sell').onclick=()=>simDo(-1);$('r-cl').onclick=()=>simDo(0);
 $('r-f').value=st.rspd;$('r-f').onchange=e=>{st.rspd=+e.target.value;save();if(rtimer)play()};
 /* alerts */
+const lnAt=(a,t)=>{const[p,q]=a.pts;return!q||q.t===p.t?p.p:p.p+(q.p-p.p)*(t-p.t)/(q.t-p.t)},lnV=(a,t)=>a.k==='l'?lnAt(a,t):a.v;
 function wake(){try{audio??=new AudioContext();audio.resume()}catch(e){}}
 function beep(){if(audio)[0,.25,.5].forEach(d=>{const o=audio.createOscillator(),v=audio.createGain();o.frequency.value=880;v.gain.value=.15;o.connect(v).connect(audio.destination);o.start(audio.currentTime+d);o.stop(audio.currentTime+d+.15)})}
 function fire(a,t){st.alerts=st.alerts.filter(x=>x!==a);save();listAlerts();status(`Alert: ${nm(a.sym)} ${t}`);event(`Alert: ${nm(a.sym)} ${t}`,'');beep();tell(`${nm(a.sym)} ${t}`,a.v,'a')}
 function checkRsi(){if(past)return;const l=st.alerts.filter(a=>a.k==='r'&&a.sym===st.sym&&a.tf===st.tf);if(!l.length||K.length<20)return;const v=rsi(C(K)).at(-1);for(const a of l){if(!a.side)a.side=a.v>v?1:-1;else if((v-a.v)*a.side>=0)fire(a,`RSI ${a.v} on ${a.tf}`)}}
-function listAlerts(){$('al-l').innerHTML=st.alerts.map((a,i)=>`<div class="row"><span style="flex:1">${esc(nm(a.sym))} ${a.k==='p'?'price':`RSI (${esc(a.tf)})`} ${esc(a.v)}</span><button data-x="${i}">Delete</button></div>`).join('')||'<p class="m">No alerts yet</p>'}
+function listAlerts(){$('al-l').innerHTML=st.alerts.map((a,i)=>`<div class="row"><span style="flex:1">${esc(nm(a.sym))} ${a.k==='l'?'reaches your line, now '+px(lnV(a,Date.now()+(skew||0))):(a.k==='p'?'price ':`RSI (${esc(a.tf)}) `)+esc(a.v)}</span><button data-x="${i}">Delete</button></div>`).join('')||'<p class="m">No alerts yet</p>'}
 $('al-q').onclick=e=>{const q=+e.target.dataset.aq,p=last;if(!q||!(p>0))return;$('al-k').value='p';$('al-v').value=String(+(p*(1+q/100)).toPrecision(5));$('al-add').click()};$('al-add').onclick=()=>{wake();const k=$('al-k').value,v=num($('al-v').value);if(!(v>0)||!last||k==='p'&&v===last||k==='r'&&v>=100){status('Enter a valid alert level');return}st.alerts.push({k,v,sym:st.sym,side:k==='p'?(v>last?1:-1):0,at:Date.now()+(skew||0),tf:st.tf});$('al-v').value='';save();listAlerts();alAdded();status('Alert added');dirty=true};
 $('al-l').onclick=e=>{if(e.target.dataset.x){st.alerts.splice(+e.target.dataset.x,1);save();listAlerts();dirty=true}};$('hook').value=st.hook;$('hook').onchange=e=>{const v=e.target.value.trim();if(/api\.day\.app/i.test(v)){const k=bkKey(v);if(!k){status('Copy the whole link from Bark');return}st.push.bk=k;st.hook=e.target.value='';save();pushUI();$('pu').scrollIntoView({block:'start'});status('Bark link saved. Now send a test');return}if(v&&!/^https:\/\//.test(v)){status('Webhook must start with https://');return}st.hook=v;save()};
 /* paper trading */
@@ -1243,7 +1288,7 @@ function findC(v){const q=clean(v);if(!q)return[...mk.filter(x=>st.favs.includes
 let typed='';function suggest(){const a=find(typed);yAsk(typed,()=>{if(document.activeElement===$('sym'))suggest()});html('sg',a.map(x=>`<button data-m="${esc(x.s)}"><b>${esc(label(x.s))}${x.y?`<small>${esc(x.d)}</small>`:''}</b><span>${x.p?x.p.toLocaleString('en-US',{maximumSignificantDigits:6}):''}</span>${x.p?`<span class="pill ${x.g>=0?'b':'s'}">${x.g>0?'+':''}${x.g.toFixed(2)}%</span>`:'<span></span>'}</button>`).join('')||`<p class="m">${mk.length?'Nothing matches that name yet':mkP?'Loading futures':'Could not load the futures list'}</p>`);$('sg').hidden=false}
 /* markets */
 let mk=[],tiles=false,ms='v';const VI={t:'<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.500"/><rect x="13" y="4" width="7" height="7" rx="1.500"/><rect x="4" y="13" width="7" height="7" rx="1.500"/><rect x="13" y="13" width="7" height="7" rx="1.500"/></svg>',l:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>',s:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.500 2.600 5.400 5.900.8-4.300 4.100 1 5.900-5.200-2.800-5.200 2.800 1-5.900L3.500 9.700l5.900-.8z"/></svg>'};async function markets(){if(yG&&!demo)return yShow(true);if(demo){$('m-l').innerHTML='<p>Market list needs the live connection.</p>';return}if(!mk.length)$('m-l').textContent='Loading markets';try{await loadMk();listM()}catch(e){if(mk.length)status('Could not refresh prices');else $('m-l').textContent='Could not load markets. Tap Refresh to try again.'}}
-function listM(){if(yG)return yList();document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===ms));$('m-t').hidden=ms==='x'||ms==='y';if(ms==='x'){sxShow();sxTick();return}if(ms==='y')return cfShow();const k=ms,q=clean($('m-q').value);let a=mk.filter(x=>x.s.includes(q));if(k==='f')a=a.filter(x=>st.favs.includes(x.s));;a.sort((x,y)=>k==='g'?y.g-x.g:k==='l'?x.g-y.g:k==='r'?y.r-x.r:y.v-x.v);html('m-n',a.length+(a.length===mk.length?' '+(SPT?'Binance spot pairs':'Binance futures'):' of '+mk.length+(SPT?' Binance spot pairs':' Binance futures')));const c=x=>x.g>=0?'b':'s',pr=p=>p.toLocaleString('en-US',{maximumSignificantDigits:6});
+function listM(){if(yG)return yList();document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===ms));$('m-t').hidden=ms==='x'||ms==='y'||ms==='h';if(ms==='x'){sxShow();sxTick();return}if(ms!=='h')hmOff();if(ms==='y')return cfShow();if(ms==='h')return hmShow();const k=ms,q=clean($('m-q').value);let a=mk.filter(x=>x.s.includes(q));if(k==='f')a=a.filter(x=>st.favs.includes(x.s));;a.sort((x,y)=>k==='g'?y.g-x.g:k==='l'?x.g-y.g:k==='r'?y.r-x.r:y.v-x.v);html('m-n',a.length+(a.length===mk.length?' '+(SPT?'Binance spot pairs':'Binance futures'):' of '+mk.length+(SPT?' Binance spot pairs':' Binance futures')));const c=x=>x.g>=0?'b':'s',pr=p=>p.toLocaleString('en-US',{maximumSignificantDigits:6});
  $('m-l').innerHTML=tiles?`<div class="tiles">${a.map(x=>`<button data-m="${esc(x.s)}" style="background:hsl(${x.g>=0?167:341} 50% ${Math.round(16+Math.min(20,Math.abs(x.g)*2.5))}%)"><b>${esc(x.s.replace('USDT',''))}</b>${x.g>0?'+':''}${x.g.toFixed(2)}%</button>`).join('')}</div>`:a.map(x=>{const f=st.favs.includes(x.s);return`<div class="mk"><button class="star" data-f="${esc(x.s)}" aria-label="Watchlist ${esc(x.s)}" aria-pressed="${f}">${VI.s}</button><button class="go2" data-m="${esc(x.s)}"><span><b>${esc(x.s.replace('USDT',''))}</b><small>${esc(label(x.s))} · ${volText(x)}</small></span><span>${pr(x.p)}</span><span class="pill ${c(x)}">${x.g>0?'+':''}${x.g.toFixed(2)}%</span></button></div>`}).join('');if(!a.length)$('m-l').innerHTML='<p class="m">No markets match</p>'}
 $('m-l').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(ms==='y'&&!yG)return void cfTap(b);if(b.dataset.sx)return sxGo(b.dataset.sx);if(b.dataset.m)pick(b.dataset.m);else{const f=b.dataset.f;st.favs=st.favs.includes(f)?st.favs.filter(x=>x!==f):[...st.favs,f];save();listM()}};$('m-q').oninput=listM;$('m-s').onclick=e=>{if(e.target.dataset.s){ms=e.target.dataset.s;listM()}};$('m-r').onclick=()=>{if(ms!=='x')return markets();sxHold=0;SX.m=0;sxTick()};$('m-t').onclick=()=>{tiles=!tiles;$('m-t').innerHTML=tiles?VI.l:VI.t;$('m-t').setAttribute('aria-label',tiles?'List view':'Tile view');listM()};
 function pick(s){st.sym=s;tries=0;demo=false;start();go('chart')}
@@ -1287,11 +1332,11 @@ const BOTD={on:false,strat:'fvg',tf:'15m',syms:['BTCUSDT'],risk:10,maxloss:50,ma
 /* HC is the phone side: durable state, locked key, notifications and the service that keeps the bot alive. BG = running without the screen. */
 const HC=window.HC||null,BG=location.hash==='#bg',bot=st.bot;if(HC)try{const o=JSON.parse(HC.load()||'null');if(o)Object.assign(bot,o)}catch(e){}
 let natLast='',natRun='';natSave=()=>{if(!HC)return;try{const j=JSON.stringify(bot);if(j!==natLast&&HC.save(j))natLast=j;const up=bot.on||bot.open.length>0||watch(),n=bot.open.length,x=!up?'':(bot.on?botNm()+', '+WH[bot.where].toLowerCase():n?'Watching open trades':`Watching ${st.alerts.length} alert${st.alerts.length>1?'s':''}`)+(n?`, ${n} open`:''),k=up+x;if(k!==natRun){natRun=k;HC.run(up,x)}}catch(e){}};
-if(!st.bv){st.bv=1;if(!st.on.includes('bot')&&localStorage.hc2)st.on.push('bot')}if(!st.cl){st.cl=1;if(st.on.every(k=>['heat','bub','liq','vol','bot','fvg'].includes(k)))st.on=st.bot?.on?['bot']:[];if(localStorage.hc2)try{const o=JSON.parse(localStorage.hc2);o.cl=1;o.on=st.on;localStorage.hc2=JSON.stringify(o)}catch(e){}}for(const k in BOTD)if(typeof bot[k]!==typeof BOTD[k])bot[k]=structuredClone(BOTD[k]);if(!MS[bot.tf]||bot.tf==='1d')bot.tf='15m';
-const WH={paper:'Paper',demo:'Demo',real:'REAL MONEY'},TAG={paper:'',demo:' (demo)',real:' (REAL)'},STRATS={fvg:'FVG Map (your settings)',s4r:'Improved 4R Short, 5 coins',s4a:'Improved 4R Short, 3 coins',s19:'Sweep S19, 4R short, 11 coins',s23r:'S23-R pullback, buy and sell, 5 coins',s224:'S23-R 224, buy and sell, 5 coins',ph:'Photon + Fresh OB V2, buy and sell',sb4:'TradingHub 4.0, BOS + EMA 1h',sm1:'TradingHub 3.0, 15m → 1m, buy and sell',sm5:'TradingHub 3.0, 1h → 5m, buy and sell',sm15:'TradingHub 3.0, 4h → 15m, buy and sell',ph1:'Photon 21553, buy and sell',spp:'Ping Pong 15m → 1m, paper only',s23:'S23 pullback, buy and sell, 5 coins',ema:'EMA cross, your settings',own:'+ Add my script'},SLIP=1e-4,LIVE='https://fapi.binance.com',DEMO='https://demo-fapi.binance.com';
+if(!st.bv){st.bv=1;if(!st.on.includes('bot')&&localStorage.hc2)st.on.push('bot')}/* the old first set of indicators goes once, an own choice stays */if(!st.cl){st.cl=1;if(st.on.every(k=>['heat','bub','liq','vol','bot','fvg'].includes(k)))st.on=st.bot?.on?['bot']:[];if(localStorage.hc2)try{const o=JSON.parse(localStorage.hc2);o.cl=1;o.on=st.on;localStorage.hc2=JSON.stringify(o)}catch(e){}}for(const k in BOTD)if(typeof bot[k]!==typeof BOTD[k])bot[k]=structuredClone(BOTD[k]);if(!MS[bot.tf]||bot.tf==='1d')bot.tf='15m';
+const WH={paper:'Paper',demo:'Demo',real:'REAL MONEY'},TAG={paper:'',demo:' (demo)',real:' (REAL)'},STRATS={fvg:'FVG Map (your settings)',s4r:'Improved 4R Short, 5 coins',s4a:'Improved 4R Short, 3 coins',s19:'Sweep S19, 4R short, 11 coins',s23r:'S23-R pullback, buy and sell, 5 coins',s224:'S23-R 224, buy and sell, 5 coins',ph:'Photon + Fresh OB V2, buy and sell',sb4:'SMC Trend, BOS + EMA 1h',sm1:'SMC Classic, 15m → 1m, buy and sell',sm5:'SMC Classic, 1h → 5m, buy and sell',sm15:'SMC Classic, 4h → 15m, buy and sell',ph1:'Photon 21553, buy and sell',spp:'Ping Pong 15m → 1m, paper only',s23:'S23 pullback, buy and sell, 5 coins',ema:'EMA cross, your settings',own:'+ Add my script'},SLIP=1e-4,LIVE='https://fapi.binance.com',DEMO='https://demo-fapi.binance.com';
 const SINF={
-sb4:{tf:'1h',on:'1h, trend from the day',side:'Buy and sell, with the trend',when:'All day',tg:'None. Out when a 1h candle closes across the EMA',at:Date.UTC(2026,11,31,9,30),n:737,w:36,r:76,dd:17,per:'Aug 2022 to Nov 2026, 15 coins, 737 trades',x:'Entry: a 1h candle closes beyond the last main high or low in the direction of the trend (BOS) and on the right side of the EMA 20, while the last day closed on the right side of its EMA 100. Stop behind the EMA or the BOS candle, at least 2% away. Exit: the first 1h close across the EMA 20. Every year from 2023 to 2026 made between +14R and +25R, but 19 losses came in a row and about 6 of 10 trades lose. The EMA rule is our own test, not from the TradingHub pages. The lengths were chosen after looking at the results. Funding is not in the card. Start with paper money. With demo or real money only the stop loss is an order at Binance: the app has to run, because it closes the trade itself on the EMA.'},
-spp:{tf:'1m',on:'1m, main high and low from 15m',side:'Buy and sell, against the 15m trend',when:'All day',tg:'5R, stop at least 2% away',at:Date.UTC(2026,11,30,20,30),n:275,w:20,r:36,dd:30,per:'2024 to 2026, 15 coins, 275 trades',x:'An experiment, only for paper money. From the TradingHub pages: the 15m main low is swept, 1m makes a CHoCH, takes the first pullback and comes back to the first order block. 2024 +34R, 2025 +16R, 2026 -13R, 18 losses in a row. It was picked out of more than 1,000 settings, so the profit may be luck. About 2 trades a week with all 15 coins.'},
+sb4:{tf:'1h',on:'1h, trend from the day',side:'Buy and sell, with the trend',when:'All day',tg:'None. Out when a 1h candle closes across the EMA',at:Date.UTC(2026,11,31,9,30),n:737,w:36,r:76,dd:17,per:'Aug 2022 to Nov 2026, 15 coins, 737 trades',x:'Entry: a 1h candle closes beyond the last main high or low in the direction of the trend (BOS) and on the right side of the EMA 20, while the last day closed on the right side of its EMA 100. Stop behind the EMA or the BOS candle, at least 2% away. Exit: the first 1h close across the EMA 20. Every year from 2023 to 2026 made between +14R and +25R, but 19 losses came in a row and about 6 of 10 trades lose. The EMA rule is our own test, not from the course pages. The lengths were chosen after looking at the results. Funding is not in the card. Start with paper money. With demo or real money only the stop loss is an order at Binance: the app has to run, because it closes the trade itself on the EMA.'},
+spp:{tf:'1m',on:'1m, main high and low from 15m',side:'Buy and sell, against the 15m trend',when:'All day',tg:'5R, stop at least 2% away',at:Date.UTC(2026,11,30,20,30),n:275,w:20,r:36,dd:30,per:'2024 to 2026, 15 coins, 275 trades',x:'An experiment, only for paper money. From the course pages: the 15m main low is swept, 1m makes a CHoCH, takes the first pullback and comes back to the first order block. 2024 +34R, 2025 +16R, 2026 -13R, 18 losses in a row. It was picked out of more than 1,000 settings, so the profit may be luck. About 2 trades a week with all 15 coins.'},
 sm1:{tf:'1m',on:'1m, zones from 15m',side:'Buy and sell',when:'London and New York, 8 to 11 there',tg:'5R, can be changed',at:Date.UTC(2026,11,31,12),n:43,w:19,r:-16,dd:19,per:'2024 to 2026, 15 coins, 43 trades',x:'Price touches a 15m DOB or Extreme OB, 1m makes a CHoCH, entry at the first new 1m zone. It lost money. The stop is only about 0.2% away, so fees cost about 0.6R on each trade.'},
 sm5:{tf:'5m',on:'5m, zones from 1h',side:'Buy and sell',when:'London and New York, 8 to 11 there',tg:'5R, can be changed',at:Date.UTC(2026,11,31,12),n:13,w:0,r:-13,dd:13,per:'2024 to 2026, 15 coins, 13 trades',x:'The same rules one step higher. All 13 trades lost. With all hours it was 55 trades and -3R.'},
 sm15:{tf:'15m',on:'15m, zones from 4h',side:'Buy and sell',when:'London and New York, 8 to 11 there',tg:'5R, can be changed',at:Date.UTC(2026,11,31,12),n:3,w:0,r:-3,dd:3,per:'2024 to 2026, 15 coins, 3 trades',x:'The same rules with 4h zones. It almost never trades, so the test says very little.'},
@@ -1650,7 +1695,7 @@ function legOf(b,now,bull,sp,ep,op,oi,xi,idm,idmi){const Z=[];if(no(op)||no(oi)|
 const anchor=(b,bull,i,tk)=>{if(!(i>=1))return false;if(!(bull?b.L[i]<b.L[i-1]:b.H[i]>b.H[i-1]))return false;const w=bull?Math.min(b.O[i],b.C[i])-b.L[i]:b.H[i]-Math.max(b.O[i],b.C[i]);return w>=tk*.999&&b.H[i]>b.L[i]};
 /* a candle inside an earlier one, with everything between them inside it too, is no order block. Gives that mother candle, or -1. Looks 60 candles back */
 function motherOf(b,i){const{H,L}=b;let h=H[i],l=L[i];for(let j=i-1,z=Math.max(0,i-60);j>=z;j--){if(H[j]>=h&&L[j]<=l)return j;if(H[j]>h)h=H[j];if(L[j]<l)l=L[j]}return-1}
-/* page 14 of TradingHub 3.0: the block takes the low (high) before it and a gap follows. Without a gap right behind it the block moves on to the candle in front of the gap, unless that one lies inside the first. Gives the candle of the block, or -1 */
+/* page 14 of SMC Classic: the block takes the low (high) before it and a gap follows. Without a gap right behind it the block moves on to the candle in front of the gap, unless that one lies inside the first. Gives the candle of the block, or -1 */
 function gapAt(b,now,bull,c,x,tk){if(c>x-2||now-c>4899||!anchor(b,bull,c,tk))return-1;const{H,L}=b;for(let g=c+2;g<=Math.min(c+4,x);g++){const s=g-2,z=s>c&&H[s]<=H[c]&&L[s]>=L[c]?c:s,gap=bull?L[g]-Math.max(H[s],H[z]):Math.min(L[s],L[z])-H[g];if(!(gap>=tk*.999))continue;let v=true;for(let m=c+1;m<=g&&v;m++)v=bull?L[m]>L[c]+tk*.5:H[m]<H[c]-tk*.5;for(let m=g+1;m<=x&&v;m++)v=bull?L[m]>H[z]:H[m]<L[z];if(v)return motherOf(b,z)<0&&(z===c||motherOf(b,c)<0)?z:-1}return-1}
 function gapOk(b,now,bull,c,x,tk){if(c>x-2||now-c>4899||!anchor(b,bull,c,tk))return false;for(let el=2;el<=4;el++){const g=c+el;if(g>x)break;const s=g-2,gap=bull?b.L[g]-Math.max(b.H[s],b.H[c]):Math.min(b.L[s],b.L[c])-b.H[g];let v=gap>0&&gap>=tk*.999;if(v)for(let m=c+1;m<=g;m++)if(bull?b.L[m]<=b.L[c]+tk*.5:b.H[m]>=b.H[c]-tk*.5){v=false;break}if(v)for(let m=g+1;m<=x;m++)if(bull?b.L[m]<=b.H[c]:b.H[m]>=b.L[c]){v=false;break}if(v)return true}return false}
 function legOb(b,now,bull,o,x,ext,lim,tk){let best=-1,bn=N;if(!ext&&no(lim))return-1;const cap=now-Math.min(now-o,now-1,4899),st=Math.max(cap,now-450),en=Math.min(x-2,now-2);for(let k=st;k<=en;k++){if(ext&&best>=0)break;if(!anchor(b,bull,k,tk))continue;let mo=k;for(let q=0;q<5;q++){let h=b.H[mo],l=b.L[mo],f=-1;for(let j=1,z=b.old?5:60;j<=z;j++){if(mo-j<cap)break;if(b.H[mo-j]>=h&&b.L[mo-j]<=l){f=mo-j;break}h=Math.max(h,b.H[mo-j]);l=Math.min(l,b.L[mo-j])}if(f>=0)mo=f;else break}
@@ -1851,7 +1896,7 @@ class SobD{constructor(E){Object.assign(this,{E,vw:{all:[],z:[]},eq:[],ifc:[],sc
 return{SmcE,SobE,SobD,XK,gapAt,SmcS,SmcB,SmcD,SmcV,SmcI,SmcFeed,U,span,test,ses,no}}
 
 /* SMC IN THE APP. sm1: 15m to 1m, sm5: 1h to 5m, sm15: 4h to 15m */
-const SMC=smcLib(),SMK=['sm1','sm5','sm15','spp','sb4'],isSmK=k=>SMK.includes(k)||typeof k==='string'&&k.startsWith('x_')&&!!SMT[k],isSm=()=>isSmK(bot.strat),SMT={sb4:['1d','1h'],spp:['15m','1m'],sm1:['15m','1m'],sm5:['1h','5m'],sm15:['4h','15m']},smXT=SMC.XK.forEach(([h,l])=>SMT[`x_${h}_${l}`]=[h,l]),smMs=k=>SMC.U[k][0],smH4=k=>SMC.U[k][1]<144e5&&k!=='spp',smNm=k=>k==='spp'?'Ping Pong':k==='sb4'?'TradingHub 4.0':`TradingHub 3.0 ${SMT[k][0]} → ${SMT[k][1]}`,b4Opt=x=>({em:[10,15,20,25,30,50].includes(+x?.em)?+x.em:20,dm:x?.dm!==undefined&&[0,20,50,100,200].includes(+x.dm)?+x.dm:100,z:['D','X'].includes(x?.z)?x.z:'',us:!!x?.us});
+const SMC=smcLib(),SMK=['sm1','sm5','sm15','spp','sb4'],isSmK=k=>SMK.includes(k)||typeof k==='string'&&k.startsWith('x_')&&!!SMT[k],isSm=()=>isSmK(bot.strat),SMT={sb4:['1d','1h'],spp:['15m','1m'],sm1:['15m','1m'],sm5:['1h','5m'],sm15:['4h','15m']},smXT=SMC.XK.forEach(([h,l])=>SMT[`x_${h}_${l}`]=[h,l]),smMs=k=>SMC.U[k][0],smH4=k=>SMC.U[k][1]<144e5&&k!=='spp',smNm=k=>k==='spp'?'Ping Pong':k==='sb4'?'SMC Trend':`SMC Classic ${SMT[k][0]} → ${SMT[k][1]}`,b4Opt=x=>({em:[10,15,20,25,30,50].includes(+x?.em)?+x.em:20,dm:x?.dm!==undefined&&[0,20,50,100,200].includes(+x.dm)?+x.dm:100,z:['D','X'].includes(x?.z)?x.z:'',us:!!x?.us});
 const smDef={E:'A',rr:5,h4:false,ses:true,wide:false},smOpt=x=>({E:['A','AD','E'].includes(x?.E)?x.E:'A',rr:[2,3,4,5,6,8,10].includes(+x?.rr)?+x.rr:5,h4:!!x?.h4,ses:x?.ses!==false,wide:!!x?.wide}),smEng=o=>o.em?b4Opt(o):({A:o.E!=='E',D:o.E==='AD',E:o.E==='E',rr:o.rr,ses:o.ses,h4:o.h4,wide:o.wide}),smKey=(k,o)=>k+JSON.stringify(k==='sb4'?b4Opt(o):smOpt(o)),PPO=smOpt({E:'A',rr:5,ses:false}),ppOn=()=>bot.strat==='spp',ppBad=w=>w!=='paper'?'Ping Pong is only for paper money. Choose Paper money under Trade with.':'';
 const SMR=[['E','Entry',[['A','Zone retest'],['AD','Retest, also late'],['E','At the CHoCH']]],['rr','Target',[[2,'2R'],[3,'3R'],[4,'4R'],[5,'5R (script)'],[6,'6R'],[8,'8R'],[10,'10R']]],['h4','4h first: 4h trend and a touched 4h zone'],['ses','Only London and New York, 8 to 11 there'],['wide','Wider stop, behind the whole turn']];
 /* candles of one coin, many pages at once. Flat, five numbers each */
@@ -1881,7 +1926,7 @@ let smCs={},smVs={},smBusy=false,smWaitT=0,smBad=0;const smSeen=new Set();
 const SMCOL={up:'#00c8ac',dn:'#f0607a',tc:'#e9a23b',ic:'#ffc53d',lu:'#5aa8ff',ld:'#c98bff'},SMO={bos:true,lev:true,idm:false,zone:true,past:true,vis:false,high:true,of:false,in:false,iob:false,iw:5,ltf:'auto',ltb:false,lto:false,eq:false,ifc:false,scob:false,plan:false,hours:false,trades:true,keep:6,sound:true,open:DESK,tab:'set',...SMCOL},B4O={em:20,dm:100,z:'',us:false};
 /* several indicators together: each of the three has its own state, smF says which one is meant right now */
 let smF='',lbU=[];const smKs=()=>['sob','th4','smc'].filter(on),smNow=()=>smF||(smKs().includes(st.pnK)?st.pnK:smKs()[0]||'smc'),smIs=k=>smNow()===k,smW=(k,f)=>{const p=smF;smF=k;try{return f()}finally{smF=p}};
-const smOn=()=>on('smc')||on('th4')||on('sob'),t4Cfg=()=>({...SMO,...b4Opt(),lev:false,ema:true,e1:'#ffd166',e2:'#8f9bff',keep:12,...st.t4}),smCfg=()=>smIs('sob')?soCfg():smIs('th4')?t4Cfg():{...smDef,pair:'auto',...SMO,...st.sm},smTag=()=>smIs('sob')?'Structure + OB':smIs('th4')?'TradingHub 4.0':'TradingHub 3.0',smPut=o=>{const k=smIs('sob')?'so':smIs('th4')?'t4':'sm';st[k]={...st[k],...o}};
+const smOn=()=>on('smc')||on('th4')||on('sob'),t4Cfg=()=>({...SMO,...b4Opt(),lev:false,ema:true,e1:'#ffd166',e2:'#8f9bff',keep:12,...st.t4}),smCfg=()=>smIs('sob')?soCfg():smIs('th4')?t4Cfg():{...smDef,pair:'auto',...SMO,...st.sm},smTag=()=>smIs('sob')?'Structure + OB':smIs('th4')?'SMC Trend':'SMC Classic',smPut=o=>{const k=smIs('sob')?'so':smIs('th4')?'t4':'sm';st[k]={...st[k],...o}};
 /* 10.8: the first start puts the marks back to the clean set. Rules, colours and sound stay */
 for(const k of['sm','t4'])if(st[k]&&st[k].v!==3){if(st[k].v===2){st[k]={...st[k],v:3,past:true};continue}const o={v:3};for(const x of['E','rr','h4','ses','wide','pair','em','dm','z','us','open','tab','sound','keep','iw','ltf','lt','up','dn','tc','ic','lu','ld','e1','e2'])if(st[k][x]!==undefined)o[x]=st[k][x];st[k]=o}
 /* ANY TWO TIMEFRAMES for the setup: where the zones come from and where the entry is looked for */
@@ -1891,10 +1936,10 @@ const smAuto=()=>st.tf==='1m'||st.tf==='3m'?'sm1':st.tf==='5m'?'sm5':'sm15',smWa
 function smPick(w,v){let[h,l]=smWant(),p;if(w==='m')p=v==='auto'||v==='spp'?v:pairK(h,l);else{if(w==='h'){h=v;if(!pairK(h,l))l=pairD[h]}else l=v;p=pairK(h,l)}if(!p)return;st.sm={...st.sm,pair:p};smPk='';save();smSync();smWaitT=0;dirty=true;pairList();$('b-ph').dataset.k='';autoUI();botPanel();smLook()}
 /* a pair of your own is a strategy like the others: in auto trade, backtest and coin finder, without a result until you test it */
 function pairList(){const p=st.sm?.pair;for(const q of document.querySelectorAll('#b-s'))if(String(p).startsWith('x_')&&![...q.options].some(o=>o.value===p))q.add(new Option(STRATS[p],p))}
-for(const[h,l]of SMC.XK){const k=`x_${h}_${l}`;Object.defineProperty(STRATS,k,{value:`TradingHub 3.0, ${h} → ${l}, buy and sell`});Object.defineProperty(SINF,k,{value:{tf:l,on:`${l}, zones from ${h}`,side:'Buy and sell',when:'London and New York, 8 to 11 there',tg:'5R, can be changed',x:'Your own pair of timeframes.'}})}
+for(const[h,l]of SMC.XK){const k=`x_${h}_${l}`;Object.defineProperty(STRATS,k,{value:`SMC Classic, ${h} → ${l}, buy and sell`});Object.defineProperty(SINF,k,{value:{tf:l,on:`${l}, zones from ${h}`,side:'Buy and sell',when:'London and New York, 8 to 11 there',tg:'5R, can be changed',x:'Your own pair of timeframes.'}})}
 const xNow=()=>[...new Set([st.sm?.pair,st.bt?.strat,bot.strat,st.cf?.k])].filter(k=>/^x_/.test(k)&&STRATS[k]),stratE=()=>[...Object.entries(STRATS),...xNow().map(k=>[k,STRATS[k]])];
 const smTile=(w,x,z)=>`<button class="${z>0?'b':z<0?'s':'m'}" data-sm="pk:${w}" aria-expanded="${smPk===w}" title="${w==='h'?'Timeframe of the zones':'Timeframe of the entry'}"><span>${x}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${smPk===w?'m6 15 6-6 6 6':'m6 9 6 6 6-6'}"/></svg></span><b>${z>0?'▲':z<0?'▼':'–'}</b></button>`,smPkr=()=>{if(!smPk)return'';if(smLock())return'<p class="pkn">The bot trades this coin with these timeframes. Stop auto trade to change them.</p>';const[h,l]=smWant(),a=!isSmK(st.sm?.pair);return`<div class="pkr" role="group" aria-label="${smPk==='h'?'Zones from':'Entry on'}">${(smPk==='h'?XH:pairL(h)).map(x=>`<button data-sm="ps:${smPk}:${x}" aria-pressed="${!a&&x===(smPk==='h'?h:l)}">${x}</button>`).join('')}<button data-sm="ps:m:auto" aria-pressed="${a}">Auto</button></div>`};
-/* SMC STRUCTURE + OB: the user's script as an own indicator. It uses the drawing, the older candles and the lower timeframe of TradingHub 3.0, with its own engine and settings (st.so) */
+/* SMC STRUCTURE + OB: the user's script as an own indicator. It uses the drawing, the older candles and the lower timeframe of SMC Classic, with its own engine and settings (st.so) */
 const soCfg=()=>({...SMO,idm:true,eq:true,dots:true,wk:true,...st.so,trades:false,high:false,plan:false,of:false,vis:false,ifc:false,scob:false}),soT=()=>smIs('sob')?soCfg().wk?'o':'oc':'',smMk=(tk,ms)=>{if(smIs('sob')){const E=new SMC.SobE(tk,soCfg().wk);return{E,D:new SMC.SobD(E)}}const E=new SMC.SmcE(tk);return{E,D:new SMC.SmcD(E,ms)}};
 /* candles that are loaded by themselves: the chosen number, and 25,000 with structure on the chart */
 const SO25=25000,barN=()=>Math.max(st.bars,smOn()||zxOn()||pn.see?SO25+1600:0);
@@ -1920,8 +1965,8 @@ async function smLook1(F){if(demo||isY(st.sym)||smBusy||Date.now()<smWaitT||docu
  try{if(had&&had.o!==key){had.f.set(smEng(o));had.o=key;had.n=had.f.S.ev.length;dirty=true;botPanel()}const n0=had?.n||0,r=await smFeed(s,k,o,cur,had?.f);if(!r){smWaitT=Date.now()+700;return}const f=r.f;if(r.fresh&&f.o!==o)f.o=o;smCs[F]={s,f,o:key,cur,n:f.S.ev.length};smBad=smWaitT=0;if(!r.fresh)smW(F,()=>smSay(s,k,f,n0,cur));dirty=true;botPanel()}
  catch(e){if(e.message==='data')smCs[F]=null;smBad=e.message==='none'?9:smBad+1;smWaitT=Date.now()+Math.min(6e4,3000*smBad);botPanel()}finally{smBusy=false}}
 /* messages: zone touched, CHoCH, entry. Each once */
-function smSay(s,k,f,n0,cur){if(!smCfg().sound||bot.on&&isSm()&&bot.syms.includes(s))return;const[h,l]=SMT[k],S=f.S,L=f.L,n=s.replace(/USDT$/,''),ok=t=>cur-L.T[t]-f.lm<=6e4*3,out=[];for(const e of k==='sb4'?[]:S.ev.slice(n0)){if(!ok(e[1]))continue;const z=e[3]?'DOB':'Extreme OB',b=e[2]>0;if(k==='spp'){out.push([e[1]+e[0],e[0]==='poi'?`Ping Pong ${n}: 15m ${b?'low':'high'} swept. Now watch 1m for a CHoCH`:`Ping Pong ${n}: 1m CHoCH ${b?'up':'down'}`,b]);continue}out.push([e[1]+e[0],e[0]==='poi'?`TradingHub 3.0 ${n}: ${h} ${b?'buy':'sell'} ${z} touched. Now watch ${l} for a CHoCH`:`TradingHub 3.0 ${n}: ${l} CHoCH ${b?'up':'down'} from the ${h} ${z}`,b])}
- if(S.sig&&S.sig.t0===cur){const q=S.sig;out.push(['e'+cur,`${k==='spp'?'Ping Pong':k==='sb4'?'TradingHub 4.0':'TradingHub 3.0'} ${n}: ${q.d>0?'BUY':'SELL'} ${px(q.e)}, SL ${px(q.sl)}, ${k==='sb4'?b4Out(q.d,S.o.em):'TP '+px(q.tp)}`,q.d>0])}if(k==='sb4'){const q=S.tr.at(-1);if(q?.w==='EMA'&&q.t===cur)out.push(['x'+cur,`TradingHub 4.0 ${n}: closed across EMA ${S.o.em}, the ${q.d>0?'buy':'sell'} is over at ${px(q.x)} (${smR(q)>0?'+':''}${smR(q).toFixed(1)}R)`,smR(q)>0])}for(const[id,x,b]of out){const u=s+k+id;if(smSeen.has(u))continue;smSeen.add(u);status(x);event(x,b?'b':'s');beep();tell(x,last,b?'b':'s')}}
+function smSay(s,k,f,n0,cur){if(!smCfg().sound||bot.on&&isSm()&&bot.syms.includes(s))return;const[h,l]=SMT[k],S=f.S,L=f.L,n=s.replace(/USDT$/,''),ok=t=>cur-L.T[t]-f.lm<=6e4*3,out=[];for(const e of k==='sb4'?[]:S.ev.slice(n0)){if(!ok(e[1]))continue;const z=e[3]?'DOB':'Extreme OB',b=e[2]>0;if(k==='spp'){out.push([e[1]+e[0],e[0]==='poi'?`Ping Pong ${n}: 15m ${b?'low':'high'} swept. Now watch 1m for a CHoCH`:`Ping Pong ${n}: 1m CHoCH ${b?'up':'down'}`,b]);continue}out.push([e[1]+e[0],e[0]==='poi'?`SMC Classic ${n}: ${h} ${b?'buy':'sell'} ${z} touched. Now watch ${l} for a CHoCH`:`SMC Classic ${n}: ${l} CHoCH ${b?'up':'down'} from the ${h} ${z}`,b])}
+ if(S.sig&&S.sig.t0===cur){const q=S.sig;out.push(['e'+cur,`${k==='spp'?'Ping Pong':k==='sb4'?'SMC Trend':'SMC Classic'} ${n}: ${q.d>0?'BUY':'SELL'} ${px(q.e)}, SL ${px(q.sl)}, ${k==='sb4'?b4Out(q.d,S.o.em):'TP '+px(q.tp)}`,q.d>0])}if(k==='sb4'){const q=S.tr.at(-1);if(q?.w==='EMA'&&q.t===cur)out.push(['x'+cur,`SMC Trend ${n}: closed across EMA ${S.o.em}, the ${q.d>0?'buy':'sell'} is over at ${px(q.x)} (${smR(q)>0?'+':''}${smR(q).toFixed(1)}R)`,smR(q)>0])}for(const[id,x,b]of out){const u=s+k+id;if(smSeen.has(u))continue;smSeen.add(u);status(x);event(x,b?'b':'s');beep();tell(x,last,b?'b':'s')}}
 /* the indicator on the candles of the chart. The newest part starts at a fixed candle, so nothing moves when a new one arrives */
 const smSrc=()=>st.type==='ha'?rt===null?K:K.filter(k=>k.t<=rt):cache.V,lowB=(V,t,n=V.length)=>{let a=0,b=n;while(a<b){const m=(a+b)>>1;V[m].t<t?a=m+1:b=m}return a};
 function smView(){const V=smSrc(),ms=MS[st.tf],n=V.length-(rt===null?1:0);if(n<40||st.type==='renko')return null;const b=1000*ms,far=Math.floor((V[n-1].t-SO25*ms)/b)*b,full=smIs('sob')&&(V[0].t<=far||hEnd===st.sym+st.tf),from=full?far:Math.floor((V[n-1].t-3000*ms)/b)*b,i0=lowB(V,from,n),k=[st.sym,st.tf,st.type,demo,V[i0].t].join()+soT(),N=n-i0;
@@ -2035,7 +2080,7 @@ function zxConf(r,s,rr=0){const d=s.d,X=d>0?2:3,Y=d>0?3:2,N=r.length/5,at=(i,k)=
 /* SOHLEX SMC ON THE CHART */
 const ZXL={'3m':'1m','5m':'1m','15m':'1m','30m':'5m','1h':'5m','2h':'15m','4h':'15m','6h':'15m','8h':'15m','12h':'1h','1d':'1h'},
 ZXV={Clean:['bos','dot','nm','lev','idm','eq','tl','pd','ob','fvg','chk','plan','past'],Liquidity:['bos','dot','nm','idm','wk','eq','tl','pd','as','stop','past'],Everything:['bos','int','dot','nm','lev','wk','idm','eq','tl','pd','as','stop','ob','pre','trap','fvg','fva','ifc','of','chk','plan','old','past']},
-zxDef=Object.fromEntries(ZXV.Everything.map(k=>[k,ZXV.Clean.includes(k)])),zxCfg=()=>({...zxDef,snd:true,len:5,ct:'auto',rr:2,wd:'s',open:DESK,...st.zx}),zxOn=()=>on('sx'),zxW=(a,b)=>zxCfg().wd==='v'?b:a,
+zxDef=Object.fromEntries(ZXV.Everything.map(k=>[k,ZXV.Clean.includes(k)])),zxCfg=()=>({...zxDef,snd:true,len:5,ct:'auto',rr:2,wd:'s',open:DESK&&innerWidth>1500,...st.zx}),zxOn=()=>on('sx'),zxW=(a,b)=>zxCfg().wd==='v'?b:a,
 ZXF=()=>[['Structure',[['bos','BOS and CHoCH'],['int','Small internal structure'],['dot','Dot on every high and low'],['nm','Name next to the dot'],['lev','Next BOS and CHoCH level'],['wk','Only a wick, no real break']],1],
 ['Liquidity',[['idm','IDM, the small trap low or high'],['eq','Equal highs and lows'],['tl','Trendline liquidity'],['pd',"Yesterday's high and low"],['as','Asia session box'],['stop','STOP signs at the liquidity']],1],
 ['Zones',[['ob','Order block = POI'],['pre','Show the next block before the IDM is taken'],['trap','Trap blocks near the high or low'],['fvg','FVG of the order block'],['fva','All other FVGs'],['ifc','IFC candles'],['of','Order flow']],1],
@@ -2343,7 +2388,7 @@ const paperEnd=(t,p,why,at)=>{const x=p*(1-t.s*SLIP);finish(t,x,why,(x-t.e)*t.s*
 async function paperStep(t){const tp=t.b4?t.s/0:t.tp;for(let k=0;k<6;k++){const r=bars(await get(`klines?symbol=${t.sym}&interval=1m&startTime=${t.m}&limit=1000`));if(!bot.open.includes(t))return;if(!r.length)return;
   for(const b of r){if(b.t<t.m)continue;const g=b.t>t.m0;if(g&&(b.o-t.sl)*t.s<=0)return paperEnd(t,b.o,'Stop loss',b.t);if(g&&(b.o-tp)*t.s>=0){paperPart(t,b.t);return paperEnd(t,tp,'Take profit',b.t)}if(t.s>0?b.l<=t.sl:b.h>=t.sl)return paperEnd(t,t.sl,'Stop loss',b.t+6e4>now()?now():b.t);if(t.q1&&(t.s>0?b.h>=t.tp1:b.l<=t.tp1))paperPart(t,b.t+6e4>now()?now():b.t);if(t.s>0?b.h>=tp:b.l<=tp)return paperEnd(t,tp,'Take profit',b.t+6e4>now()?now():b.t);if(t.b4&&(b.t+6e4)%36e5===0&&(b!==r.at(-1)||now()-b.t>=607e2)&&b4Up(t,b.t+6e4,b.c))return paperEnd(t,b.c,`Closed across EMA ${t.b4.n}`,b.t+6e4);t.m=b.t;t.p=b.c}
   if(t.kill)return r.length<1000?paperEnd(t,t.p,'Closed by hand'):undefined;if(r.length<1000)return}}
-async function enter(sym,s,cur){if(ppOn()&&bot.where!=='paper')return botStop('Stopped. '+ppBad(bot.where));lrUse(s,sym);const p=s.p||+(await quick('ticker/price?symbol='+sym)).price,why=admit(sym,s.w);if(why)return blog(`${sym}: signal skipped, ${why}`);if(s.plan){Object.assign(s,s.plan(p));if(Math.abs(p-s.from)>s.r*.25)return blog(`${sym}: signal skipped, price already moved`)}const W=s.w||1,d=Math.abs(p-s.sl);
+async function enter(sym,s,cur){if(acWait()){acTick();return bot.on&&blog(`${sym}: signal skipped, the app is checking your plan`)}if(ppOn()&&bot.where!=='paper')return botStop('Stopped. '+ppBad(bot.where));lrUse(s,sym);const p=s.p||+(await quick('ticker/price?symbol='+sym)).price,why=admit(sym,s.w);if(why)return blog(`${sym}: signal skipped, ${why}`);if(s.plan){Object.assign(s,s.plan(p));if(Math.abs(p-s.from)>s.r*.25)return blog(`${sym}: signal skipped, price already moved`)}const W=s.w||1,d=Math.abs(p-s.sl);
  if(!(p>0)||(p-s.sl)*s.side<=0||(s.tp-p)*s.side<=0||Math.abs(s.tp-p)<d*.5)return blog(`${sym}: signal skipped, price already moved`);
  const e=p*(1+s.side*SLIP),t={id:'hc'+Date.now().toString(36)+Math.random().toString(36).slice(2,8),sym,s:s.side,e,sl:s.sl,tp:s.tp,q:sizeOf(p,s.sl)*W,risk:bot.risk*W,fee:bot.fee/100,t:now(),m:cur,m0:cur,p,where:bot.where,why:s.why,nm:botNm(),st:jnSid(),tf:jnTf(),nt:jnWhy(s,sym)};if(s.tp1)Object.assign(t,{tp1:s.tp1,q1:t.q*s.f,f:s.f,r:s.r,k23:s.k23});if(s.b4)Object.assign(t,{b4:s.b4,tp:null});
  if(bot.where!=='paper')return exEnter(t,p);lagSay(t,'paper order');bot.open.push(t);save();dirty=true;bsay(`Paper ${s.side>0?'BUY':'SELL'} ${sym} at ${px(e)}, SL ${px(s.sl)}, ${s.b4?'':`${s.tp1?`TP1 ${px(s.tp1)}, `:''}TP ${px(s.tp)}. `}${s.why}`,s.side>0?'b':'s',p)}
@@ -2541,7 +2586,7 @@ function qShow(){$('mt-w').hidden=rt!==null;if(qAsk&&Date.now()>qAsk.end)qAsk=nu
  html('mt-note',op?`${esc(cn)} has an open trade. Close it before a new one.`:'Fees and a small slip are in these numbers. A very fast market can cost more.')}
 function qList(){if($('p-trade').hidden)return;const O=bot.open.filter(t=>t.where!=='paper'||t.man),ext=(acct?.pos||[]).filter(p=>!bot.open.some(t=>t.where!=='paper'&&t.sym===p.sym));const R=rt!==null,rl=R?rpList():'';{const h=$('mt-jc').firstElementChild,x=R?'Closed replay trades':'Closed Binance trades by hand';if(h.textContent!==x)h.textContent=x}html('mt-op',rl+O.map(lpCard).join('')+ext.map(p=>`<div class="pos"><span><b class="${p.q>0?'b':'s'}">${p.q>0?'Buy':'Sell'}</b> ${esc(p.sym)} ${Math.abs(p.q)} at ${px(p.e)}<br><span class="m">Opened outside Sohlex. Manage it in Binance</span></span><b class="${p.u>=0?'b':'s'}">${sgU(p.u)}</b></div>`).join('')||rl||'<p class="m">No position open</p>');
  const j=R?rpJ():bot.mj||[],v=j.reduce((s,x)=>s+x.v,0),w=j.filter(x=>x.v>0).length;$('mt-jc').hidden=!j.length;html('mt-j',!j.length?'':`<div class="stat"><div><small>${j.length} trade${j.length>1?'s':''}, won ${w}</small><b class="${v>=0?'b':'s'}">${sgU(v)}</b></div><div><small>Win rate</small><b>${Math.round(w/j.length*100)}%</b></div></div>`+j.slice(0,40).map(x=>`<div class="jr"><i class="${x.s>0?'b':'s'}">${x.s>0?'BUY':'SELL'}</i><div><b>${esc(x.sym)}</b>${TAG[x.where]||''}<br><span class="m">${esc(x.why)}<br>${px(x.e)} → ${px(x.x)}</span></div><div class="r"><b class="${x.v>0?'b':'s'}">${usd(x.v)}</b> <b class="${x.v>0?'b':'s'}">${x.r>0?'+':''}${x.r.toFixed(2)}R</b><br><span class="m">${DF.format(x.t)} ${HF.format(x.t)}</span></div></div>`).join(''));$('mt-w8').hidden=!qW.length;html('mt-w8',qW.map(w=>`<div class="pos"><span><b class="${w.s>0?'b':'s'}">${w.s>0?'Buy':'Sell'}</b> ${esc(w.sym)} waits at ${px(w.e)}${TAG[w.where]||' (paper)'}<br><span class="m">SL ${px(w.sl)}, TP ${px(w.tp)}, risk ${usd(w.risk)}. Only while the app is open</span></span><button data-qx="${w.id}">Cancel</button></div>`).join(''));lpShow()}
-async function qSend(s,V){if(qBusy)return;if(rt!==null&&!V?.w)return rpOpen(s,V);const q=qt(),x=V?.w?V.x:qX(),S=V?.sym||st.sym,r=qCalc(s,V);if(r.no)return qSay(r.no,'s');if(bot.open.some(t=>t.sym===S))return;if(x&&!acct.demo&&qArm!==acct.id)return;
+async function qSend(s,V){if(qBusy)return;if(rt!==null&&!V?.w)return rpOpen(s,V);const q=qt(),x=V?.w?V.x:qX(),S=V?.sym||st.sym,r=qCalc(s,V);if(x&&ACF.key&&acNeed(2,'Real orders')){qW=qW.filter(w=>!w.x);return}if(r.no)return qSay(r.no,'s');if(bot.open.some(t=>t.sym===S))return;if(x&&!acct.demo&&qArm!==acct.id)return;
  if(!V?.w&&q.ask&&!(qAsk?.s===s&&qAsk.y===st.sym&&Date.now()<qAsk.end)){qAsk={s,y:st.sym,end:Date.now()+5000};return qShow()}qAsk=null;qBusy=true;qSay(x?'Sending to Binance':'');qShow();const m=(Math.floor(now()/6e4)+1)*6e4,t={id:'hc'+Date.now().toString(36)+Math.random().toString(36).slice(2,8),man:1,sym:S,s,e:r.e*(1+s*SLIP),sl:r.sl,tp:r.tp,q:r.q,risk:r.loss,lev:r.lev,fee:5e-4,t:now(),m,m0:m,p:r.e,where:x?qKind():'paper',why:'By hand'};
  try{if(!x){bot.open.push(t);save();bsay(`Paper ${s>0?'BUY':'SELL'} ${S} at ${px(t.e)}, SL ${px(t.sl)}, TP ${px(t.tp)}. By hand`,s>0?'b':'s',r.e);qSay('')}
   else{/* one order path at a time: the loop of the bot waits */const w0=Date.now();while(busyBot){if(Date.now()-w0>1e4)throw{message:'busy'};await wait(40)}busyBot=true;manGo=true;try{Object.defineProperty(t,'no',{value:z=>qSay(`Nothing was opened: ${z}.`,'s')});await exEnter(t,r.e);if(bot.open.includes(t))qSay(t.stage==='PROTECTED'?`${s>0?'Bought':'Sold'} ${t.q} ${S} at ${px(t.e)}. SL and TP are on Binance.`:'Order sent. Setting SL and TP.','b');if(t.stage!=='PROTECTED')qTid=[t.id,S]}finally{busyBot=false;manGo=false}acctLoad().catch(()=>{})}
@@ -2636,7 +2681,7 @@ function cfShow(){if(ms!=='y'||yG)return;const k=st.cf.k,busy=!!CF.id,long=cfLon
 const cfReq=(k,d)=>k==='sb4'?(d+300)*24/1500+2:isSmK(k)?(d+15)*864e5/smMs(k)/1500+5:is4(k)?d*1440/1500+1:k==='ph1'?d*1440/1500+12:k==='ph'?d*288/1500+5:S23V[k]?d*288/1500*(1+5/S23V[k].b)+9:d*864e5/(MS[st.bt.tf]||9e5)/1500+1;
 function cfTime(){const k=st.cf.k,m=cfReq(k,+st.cf.days)*((st.cf.n||st.favs.filter(s=>!isY(s)).length)+(is4(k)?3:0))*Math.max(.3,s4Gap/7e3)*1.25/60;return`Takes about ${Math.max(1,Math.round(m))} min. Keep the app open.${m>8?' You can stop at any time, finished coins stay.':''}${tFix(k)?'':` Candles: ${st.bt.tf}, as on the Backtest page.`}${bot.on?' Auto trade keeps running.':''}`}
 /* one coin after the other on the engines of the backtest; 4R, S19 and Photon 21553 need all minutes, so their coins run side by side */
-async function cfRun(only){if(btBusy||CF.id)return;const k=st.cf.k,own=k.startsWith('own:')?scripts.find(x=>'own:'+x.id===k):null,days=+st.cf.days,id=btBusy=btId=Date.now(),live=()=>btId===id,old=only?cfRes()?.rows||[]:[];if(only&&cfRes()&&cfRes().days!==days){st.cf.days=cfRes().days;btBusy=0;return cfRun(only)}
+async function cfRun(only){if(ACF.key&&acNeed(st.cf.k==='ema'?1:2,'Testing this strategy on many coins'))return;if(btBusy||CF.id)return;const k=st.cf.k,own=k.startsWith('own:')?scripts.find(x=>'own:'+x.id===k):null,days=+st.cf.days,id=btBusy=btId=Date.now(),live=()=>btId===id,old=only?cfRes()?.rows||[]:[];if(only&&cfRes()&&cfRes().days!==days){st.cf.days=cfRes().days;btBusy=0;return cfRun(only)}
  const base={...structuredClone(st.bt),strat:own?'own':k,code:own?.code||'',tf:tFix(k)?tfOf(k):st.bt.tf==='1d'?'4h':st.bt.tf,ph:phOpt(k==='ph1'?{v:'ph1'}:{}),sm:smOpt(st.bt.sm),days},set=s=>BC={...base,syms:s,maxopen:s.length};Object.assign(CF,{id,k,rows:[...old],say:'Starting',p:0,err:''});let at=0,L=[],skip=[];
  const say=(x,p)=>{if(!live())throw{stop:1};const s=String(x).replace(/ Keep the app open\.$/,'');CF.p=Math.min(1,(at+(p||0))/Math.max(1,joint?1:L.length));CF.say=joint?s:`${sN(L[at]||'')}, coin ${Math.min(at+1,L.length)} of ${L.length}`;btSay='Coin screener: '+CF.say;btPr=CF.p;cfLater()},joint=is4(k)||k==='ph1';
  const add=(s,T,n)=>{const end=Date.now(),mid=end-n*432e5;T=T.map(x=>({...x,t:btMs(x)})).sort((a,b)=>a.t-b.t);const S=repStat(T),h=[0,0];for(const x of T)h[+(x.t>=mid)]+=x.r;CF.rows=[...CF.rows.filter(x=>x.s!==s),{s,n:T.length,w:T.length?Math.round(S.win):0,dd:+S.dd.toFixed(1),r:+S.net.toFixed(1),h:h.map(v=>+v.toFixed(1))}]};
@@ -2664,7 +2709,7 @@ const DOTS={ema9:'#8fd0e8',ema21:'#e3b341',ema50:'#e58ad0',ema200:'#ffffff',sma2
 const fvForm=()=>FVS.map(([t,l],i)=>`<details${i===1?' open':''}><summary>${t}${i===2?' (used when Pattern set is Custom)':''}</summary>${l.map(([k,n,d,x,y,z])=>{const v=fvCfg[k];return`<label>${n}${typeof d==='boolean'?`<input type="checkbox" data-fv="${k}"${v?' checked':''}>`:Array.isArray(x)?`<select data-fv="${k}">${x.map(q=>`<option${q===v?' selected':''}>${q}`).join('')}</select>`:`<input type="number" inputmode="decimal" data-fv="${k}" min="${x}" max="${y}" step="${z}" value="${v}">`}</label>`}).join('')}</details>`).join('')+'<button id="fv-r" class="wide">Reset to script defaults</button>';
 $('sp').onclick=e=>{const d=e.target.closest('button')?.dataset;if(!d)return;if(d.pnk){st.pnK=d.pnk;save();dirty=true;return botPanel()}if(d.zxg)return lgOpen('sx');if(d.zxf)return zxPut({open:!zxCfg().open});if(zxClick(d))return;if(d.s9){st.s19={...st.s19,open:!s9Cfg().open};save()}else if(d.s9c)pick(d.s9c);else if(d.s9t)s9Go(+d.s9t);else if(d.s3t)s9Go(+d.s3t,smOn()?['1m','3m','5m','15m','1h'].filter(x=>MS[x]>=smMs(smPair())):['5m','15m','1h']);else if(d.sm){if(d.sm.startsWith('lv:'))smLv(d.sm.slice(3));else if(d.sm.startsWith('pk:'))smPk=smPk===d.sm[3]?'':d.sm[3];else if(d.sm.startsWith('ps:')){const[,w,v]=d.sm.split(':');return smPick(w,v)}else if(d.sm!=='fold')smPut({tab:d.sm});else if(s3Past()){s3Peek=!s3Peek;return botPanel()}else{const k=!smIs('sob')&&isSm()&&(bot.on||bot.open.length)&&(bot.strat==='sb4')===smIs('th4')?'wide2':'open';smPut({[k]:!smCfg()[k]})}save()}else if(d.ph){if(s3Past()){s3Peek=!s3Peek;return botPanel()}const k=isPh()&&(bot.on||bot.open.length)?'wide':'open';st.ph={...st.ph,[k]:!phCfg()[k]};save()}else if(d.s3v){st.s23={...st.s23,tab:d.s3v};save()}else if(d.s3){if(s3Past()){s3Peek=!s3Peek;return botPanel()}const k=s3Bot()?'wide':'open';st.s23={...st.s23,[k]:!s3Open()};save()}botPanel()};$('inds').onchange=e=>{if(zxChange(e)||phChange(e)||smChange(e))return;const y=e.target.dataset.s3o;if(y){st.s23={...st.s23,[y]:e.target.type==='checkbox'?e.target.checked:y==='v'?e.target.value:+e.target.value};save();dirty=true;botPanel();s3Tick();return}const z=e.target.dataset.s9o;if(z){const v=e.target.type==='checkbox'?e.target.checked:z==='mode'?e.target.value:+e.target.value;st.s19={...st.s19,[z]:v};save();dirty=true;botPanel();s9Tick();return}const k=e.target.dataset.fv;if(!k)return;const d=FVS.flatMap(x=>x[1]).find(x=>x[0]===k)[2],v=typeof d==='boolean'?e.target.checked:typeof d==='number'?num(e.target.value):e.target.value;if(typeof v==='number'&&isNaN(v)){e.target.value=fvCfg[k];return}st.fv[k]=k==='strength'||k==='memory'?Math.round(v):v;fvLoad();if(typeof d==='number')e.target.value=fvCfg[k];save()};
 document.addEventListener('pointerup',()=>{if(on('fvg')&&!audio)wake()});
-$('inds').innerHTML=[['My indicators',['sx','smc','th4','sob','s23','ph','s19','fvg','bot']],['Order flow',['heat','bub','liq','vol','vp']],['On the chart',['ema9','ema21','ema50','ema200','sma20','bb','vwap','st','don']],['Below the chart',PANES]].map(([t,l])=>`<h3>${t}</h3><div class="chips">${l.map(k=>`<button data-n="${k}" aria-pressed="${has(k)}">${DOTS[k]?`<i class="dot" style="background:${IDF[k]?ic(k).c[0]:DOTS[k]}"></i>`:''}${inNm(k)}</button>`).join('')}${l[0]==='sx'?'<button id="zx-b">Sohlex SMC settings</button><button id="sm-b">TradingHub 3.0 settings</button><button id="t4-b">TradingHub 4.0 settings</button><button id="so-b">Structure + OB settings</button><button id="s3-b">S23 settings</button><button id="ph-b">Photon settings</button><button id="s9-b">S19 settings</button><button id="fv-b">FVG settings</button>':''}</div>${l[0]==='sx'?'<div id="zxs" hidden></div><div id="sms" hidden></div><div id="t4s" hidden></div><div id="sos" hidden></div><div id="s3s" hidden></div><div id="phs" hidden></div><div id="fvs" hidden></div><div id="s9s" hidden></div>':''}`).join('');const l9=['sx','s23','ph','sob','th4','smc','s19'];$('inds').onclick=e=>{const k=e.target.dataset.n;if(zxClick(e.target.dataset))return;if(e.target.id==='zx-b'){const q=$('zxs');q.hidden=!q.hidden;if(!q.hidden){q.innerHTML=zxForm();if(!lgSet)q.scrollIntoView({block:'start',behavior:'smooth'})}return}if(e.target.dataset.smr){const f=e.target.dataset.smr,z=SMK3[f][2],{open,tab}=st[z]||{};st[z]={v:3,...(open===undefined?{}:{open}),...(tab?{tab}:{})};save();$(SMK3[f][0]).innerHTML=smForm(f);$('b-ph').dataset.k='';smWaitT=0;dirty=true;botPanel();smLook();return}if(e.target.dataset.smv)return smView1(e.target.dataset.smv);if(e.target.id==='sm-b'){const q=$('sms');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=smForm('smc');return}if(e.target.id==='so-b'){const q=$('sos');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=smForm('sob');return}if(e.target.id==='t4-b'){const q=$('t4s');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=smForm('th4');return}if(e.target.id==='fv-r'){st.fv={seen:1};fvLoad();save();$('fvs').innerHTML=fvForm();return}if(e.target.id==='fv-b'){const q=$('fvs');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=fvForm();return}if(e.target.id==='ph-b'){const q=$('phs');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=phForm();return}if(e.target.id==='s3-b'){const q=$('s3s');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=s3Form();return}if(e.target.id==='s9-b'){const q=$('s9s');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=s9Form();return}if(!k)return;if(l9.includes(k)&&!has(k))st.pnK=k;st.on=has(k)?st.on.filter(x=>x!==k):[...st.on,k];if(st.hid[k])lgHide(k,false);e.target.setAttribute('aria-pressed',has(k));save();dirty=true;botPanel();s9Tick();phLook();smLook();libUI();zxTick()};
+$('inds').innerHTML=[['My indicators',['sx','smc','th4','sob','s23','ph','s19','fvg','bot']],['Order flow',['heat','bub','liq','vol','vp']],['On the chart',['ema9','ema21','ema50','ema200','sma20','bb','vwap','st','don']],['Below the chart',PANES]].map(([t,l])=>`<h3>${t}</h3><div class="chips">${l.map(k=>`<button data-n="${k}" aria-pressed="${has(k)}">${DOTS[k]?`<i class="dot" style="background:${IDF[k]?ic(k).c[0]:DOTS[k]}"></i>`:''}${inNm(k)}</button>`).join('')}${l[0]==='sx'?'<button id="zx-b">Sohlex SMC settings</button><button id="sm-b">SMC Classic settings</button><button id="t4-b">SMC Trend settings</button><button id="so-b">Structure + OB settings</button><button id="s3-b">S23 settings</button><button id="ph-b">Photon settings</button><button id="s9-b">S19 settings</button><button id="fv-b">FVG settings</button>':''}</div>${l[0]==='sx'?'<div id="zxs" hidden></div><div id="sms" hidden></div><div id="t4s" hidden></div><div id="sos" hidden></div><div id="s3s" hidden></div><div id="phs" hidden></div><div id="fvs" hidden></div><div id="s9s" hidden></div>':''}`).join('');const l9=['sx','s23','ph','sob','th4','smc','s19'];$('inds').onclick=e=>{const k=e.target.dataset.n;if(zxClick(e.target.dataset))return;if(e.target.id==='zx-b'){const q=$('zxs');q.hidden=!q.hidden;if(!q.hidden){q.innerHTML=zxForm();if(!lgSet)q.scrollIntoView({block:'start',behavior:'smooth'})}return}if(e.target.dataset.smr){const f=e.target.dataset.smr,z=SMK3[f][2],{open,tab}=st[z]||{};st[z]={v:3,...(open===undefined?{}:{open}),...(tab?{tab}:{})};save();$(SMK3[f][0]).innerHTML=smForm(f);$('b-ph').dataset.k='';smWaitT=0;dirty=true;botPanel();smLook();return}if(e.target.dataset.smv)return smView1(e.target.dataset.smv);if(e.target.id==='sm-b'){const q=$('sms');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=smForm('smc');return}if(e.target.id==='so-b'){const q=$('sos');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=smForm('sob');return}if(e.target.id==='t4-b'){const q=$('t4s');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=smForm('th4');return}if(e.target.id==='fv-r'){st.fv={seen:1};fvLoad();save();$('fvs').innerHTML=fvForm();return}if(e.target.id==='fv-b'){const q=$('fvs');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=fvForm();return}if(e.target.id==='ph-b'){const q=$('phs');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=phForm();return}if(e.target.id==='s3-b'){const q=$('s3s');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=s3Form();return}if(e.target.id==='s9-b'){const q=$('s9s');q.hidden=!q.hidden;if(!q.hidden)q.innerHTML=s9Form();return}if(!k)return;if(l9.includes(k)&&!has(k))st.pnK=k;st.on=has(k)?st.on.filter(x=>x!==k):[...st.on,k];if(st.hid[k])lgHide(k,false);e.target.setAttribute('aria-pressed',has(k));save();dirty=true;botPanel();s9Tick();phLook();smLook();libUI();zxTick()};
 $('type').innerHTML=Object.entries(TYPES).map(([k,v])=>`<option value="${k}">${v}`).join('');{const f=()=>{$('ahead').innerHTML=['None','Small','Normal','Large'].map((x,i)=>`<option value="ahead${i}">${i===(st.ahead??2)?'✓ ':''}${x}`).join('')};$('type').insertAdjacentHTML('beforeend','<optgroup label="Free space on the right" id="ahead"></optgroup><optgroup label="Look"><option value="look">Background, grid, colours</option></optgroup>');f();window.hcAhead=v=>{st.ahead=+v.slice(5);f();$('type').value=st.type;save();if(off>0||past)latest();else{pull=0;dirty=true}status(st.ahead?'You can also pull the chart to the left for more space':'No free space on the right')}}$('type').value=st.type;$('ty').textContent=TYPES[st.type];$('type').onchange=e=>{if(e.target.value==='look'){e.target.value=st.type;if(panel!=='look')show('look');return}if(e.target.value.startsWith('ahead'))return hcAhead(e.target.value);st.type=e.target.value;$('ty').textContent=TYPES[st.type];off=pull=slide=fling=0;home=false;cross=null;save();dirty=true};
 $('tfs').innerHTML=BAR.map(t=>`<button data-t="${t}">${t}</button>`).join('')+'<button id="tf-m" data-p="more" aria-label="More timeframes, dates and second chart"></button>';$('tf2').innerHTML=Object.keys(MS).filter(t=>!BAR.includes(t)).map(t=>`<button data-t="${t}">${t}</button>`).join('');$('sp2').innerHTML=['','5m','15m','1h','4h','1d'].map(t=>`<button data-sp2="${t}">${t||'Off'}</button>`).join('');const marks=()=>{document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===st.tf));const x=!BAR.includes(st.tf),e=$('tf-m');e.innerHTML=x?st.tf:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';e.classList.toggle('on',x)};marks();
 const setTf=t=>{if(!t||t===st.tf)return;const v=view,k=v&&rt===null&&off>3?v.V[Math.max(0,Math.min(v.n-1,Math.round(v.n-off-v.R*.55/v.w)))]?.t:0,far=k&&Date.now()+(skew||0)-k>MS[t]*1400;goAt=far?k:0;const old=st.tf;st.tf=t;off=pull=slide=fling=0;home=false;s9J=k&&!far?k:0;if(!tool&&pk){pk=null;dBar()}autoY();cross=null;{const re=rt===null?0:rt+MS[old],z=re&&!demo?rpHold():0;exitReplay();if(z){rkeep=re;z()}}marks();save();start(true)};
@@ -2830,10 +2875,10 @@ function tell(x,price,k,quiet){if(!quiet)try{HC?.note(x)}catch(e){}if(demo)retur
 /* ALERTS ON EVERY COIN: minute candles, so a short spike and the time without internet are seen too */
 if(HC&&!st.push.bg1){st.push.bg1=true;if(!st.push.nobg)st.push.bg=true;if(!BG)save()}
 const watch=()=>st.push.bg&&st.alerts.length>0,alAdded=()=>{if(HC&&!st.push.bg&&!st.push.nobg){st.push.bg=true;save();pushUI()}alNeed()};let alOk=0,alB=false,alAt=0,alHold=0;
-async function alertTick(){const L=[...st.alerts],n0=Date.now();if(alB||demo||!L.length||n0<alHold)return;const G=new Map();for(const a of L){const k=a.k==='p'?a.sym:a.sym+' '+a.tf;G.has(k)?G.get(k).push(a):G.set(k,[a])}if(n0-alAt<(G.size>5?15e3:5e3))return;alB=true;alAt=n0;const nw=n0+(skew||0),live=a=>st.alerts.includes(a);
+async function alertTick(){const L=[...st.alerts],n0=Date.now();if(alB||demo||!L.length||n0<alHold)return;const G=new Map();for(const a of L){const k=a.k!=='r'?a.sym:a.sym+' '+a.tf;G.has(k)?G.get(k).push(a):G.set(k,[a])}if(n0-alAt<(G.size>5?15e3:5e3))return;alB=true;alAt=n0;const nw=n0+(skew||0),live=a=>st.alerts.includes(a);
  try{for(const l of G.values()){if(l[0].k==='r'){const r=toK(await get(`klines?symbol=${encodeURIComponent(l[0].sym)}&interval=${l[0].tf}&limit=300`,8000));if(r.length<20)continue;const v=rsi(C(r)).at(-1);for(const a of l)if(live(a)){if(!a.side)a.side=a.v>v?1:-1;else if((v-a.v)*a.side>=0)fire(a,`RSI ${a.v} on ${a.tf}`)}continue}
    const from=Math.min(...l.map(a=>a.seen||a.at)),m=Math.ceil((nw-from)/6e4)+1,r=toK(await get(`klines?symbol=${encodeURIComponent(l[0].sym)}&interval=${m>1000?'15m':'1m'}&limit=${Math.min(1000,Math.max(2,m))}`,6000));
-   for(const a of l){if(!live(a))continue;const k=r.find((k,i)=>k.t>=(a.seen||0)&&(k.t>a.at?(a.side>0?k.h>=a.v:k.l<=a.v):(i===r.length-1&&(k.c-a.v)*a.side>=0)));if(k)fire(a,'price '+px(a.v)+(nw-k.t>18e4?` at ${new Date(k.t).toLocaleString([],{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false})}`:''));else if(r.length)a.seen=r.at(-1).t}}alOk=Date.now()}
+   for(const a of l){if(!live(a))continue;const k=r.find((k,i)=>k.t>=(a.seen||0)&&(k.t>a.at?(a.side>0?k.h>=lnV(a,k.t):k.l<=lnV(a,k.t)):(i===r.length-1&&(k.c-lnV(a,k.t))*a.side>=0)));if(k)fire(a,(a.k==='l'?'reached your line at '+px(lnV(a,k.t)):'price '+px(a.v))+(nw-k.t>18e4?` at ${new Date(k.t).toLocaleString([],{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12:false})}`:''));else if(r.length)a.seen=r.at(-1).t}}alOk=Date.now()}
  catch(e){if(e.code===429||e.code===418)alHold=Date.now()+6e4}finally{alB=false}}
 setInterval(alertTick,2500);
 let ntO=false;const ntSt=()=>{const p=st.push;let l=0;try{l=+localStorage.hc_nl||0}catch(e){}return!p.nton?'<b>Off.</b> Alerts do not go to that phone yet. Press Send a test.':l?'On. Last message sent '+dt5(l)+'.':'On. No message sent yet.'};setInterval(()=>{if(document.hidden||$('q-alerts').hidden)return;for(const[i,f]of[['nt-s',ntSt],['bk-t',bkSt]]){const e=$(i),h=e&&f();if(e&&e.last!==h){e.last=h;e.innerHTML=h}}},2000);
@@ -3269,7 +3314,7 @@ setInterval(()=>{if(DESK&&!document.hidden)dayUI()},1000);DQ.addEventListener('c
 st.bt={strat:'s23r',syms:[...S23T],tf:'5m',days:90,risk:10,fee:.05,maxopen:5,ph:{},em:{},m:'s',...st.bt};let tEm='';if(st.bt.strat==='fvg'){st.bt.strat='s23r';st.bt.syms=[...S23T]}if(!Array.isArray(st.bt.syms)||!st.bt.syms.length)st.bt.syms=[...S23T];st.btl=(Array.isArray(st.btl)?st.btl:[]).filter(x=>x&&x.c&&typeof x.name==='string'&&x.c.strat!=='fvg').slice(0,8);
 const sN=s=>isY(s)?yLabel(s):s.replace(/USDT$/,'');let btId=0,btSay='',btPr=0;const REP={};
 const tOwn=()=>String(st.bt.strat).startsWith('own'),tScr=()=>scripts.find(x=>'own:'+x.id===st.bt.strat),tFix=k=>is4(k)||t5(k),tName=(k,em)=>k==='ema'&&em?emNm(em):k.startsWith('own:')?scripts.find(x=>'own:'+x.id===k)?.name||'My script':(STRATS[k]||'').replace(/, (buy and sell|\d+ coins)/g,''),D3=t=>new Date(t).toLocaleDateString([],{day:'numeric',month:'short',year:'2-digit'}),MN3=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-const TPRE=[['Best S23-R setup found',{strat:'s23r',syms:['ADAUSDT','AVAXUSDT','BTCUSDT','SOLUSDT','XRPUSDT'],tf:'5m',maxopen:3}],['S23-R, main coins',{strat:'s23r',syms:[...S23T],tf:'5m',maxopen:5}],['S23-R 224',{strat:'s224',syms:[...S224T],tf:'5m',maxopen:5}],['Photon 8R',{strat:'ph',syms:[...S23T],tf:'5m',maxopen:5,ph:{R:8}}],['TradingHub 4.0',{strat:'sb4',syms:[...PPT],tf:'1h',maxopen:5,b4:{}}],['TradingHub 4.0, OB first',{strat:'sb4',syms:[...PPT],tf:'1h',maxopen:5,b4:{z:'D'}}],['TradingHub 3.0, 15m → 1m',{strat:'sm1',syms:[...S23T],tf:'1m',maxopen:5,sm:{}}],['TradingHub 3.0, 1h → 5m',{strat:'sm5',syms:[...S23T],tf:'5m',maxopen:5,sm:{}}],['TradingHub 3.0, 1h → 5m, 4h first',{strat:'sm5',syms:[...S23T],tf:'5m',maxopen:5,sm:{E:'E',rr:5,h4:true,ses:false}}],['TradingHub 3.0, 4h → 15m',{strat:'sm15',syms:[...S23T],tf:'15m',maxopen:5,sm:{}}],['Ping Pong, paper only',{strat:'spp',syms:[...PPT],tf:'1m',maxopen:5}],['Photon 21553',{strat:'ph1',syms:[...PH1T],tf:'1m',maxopen:2}]];
+const TPRE=[['Best S23-R setup found',{strat:'s23r',syms:['ADAUSDT','AVAXUSDT','BTCUSDT','SOLUSDT','XRPUSDT'],tf:'5m',maxopen:3}],['S23-R, main coins',{strat:'s23r',syms:[...S23T],tf:'5m',maxopen:5}],['S23-R 224',{strat:'s224',syms:[...S224T],tf:'5m',maxopen:5}],['Photon 8R',{strat:'ph',syms:[...S23T],tf:'5m',maxopen:5,ph:{R:8}}],['SMC Trend',{strat:'sb4',syms:[...PPT],tf:'1h',maxopen:5,b4:{}}],['SMC Trend, OB first',{strat:'sb4',syms:[...PPT],tf:'1h',maxopen:5,b4:{z:'D'}}],['SMC Classic, 15m → 1m',{strat:'sm1',syms:[...S23T],tf:'1m',maxopen:5,sm:{}}],['SMC Classic, 1h → 5m',{strat:'sm5',syms:[...S23T],tf:'5m',maxopen:5,sm:{}}],['SMC Classic, 1h → 5m, 4h first',{strat:'sm5',syms:[...S23T],tf:'5m',maxopen:5,sm:{E:'E',rr:5,h4:true,ses:false}}],['SMC Classic, 4h → 15m',{strat:'sm15',syms:[...S23T],tf:'15m',maxopen:5,sm:{}}],['Ping Pong, paper only',{strat:'spp',syms:[...PPT],tf:'1m',maxopen:5}],['Photon 21553',{strat:'ph1',syms:[...PH1T],tf:'1m',maxopen:2}]];
 const tPre=p=>Object.entries(p).every(([k,v])=>k==='ph'?phOpt(st.bt.ph).R===v.R:k==='b4'?JSON.stringify(b4Opt(st.bt.b4))===JSON.stringify(b4Opt(v)):Array.isArray(v)?[...v].sort().join()===[...st.bt.syms].sort().join():st.bt[k]===v);
 /* every strategy can be tested on every market */
 const TMK=[['c','Crypto'],['in','India'],['fx','Forex'],['ix','Gold and more'],['us','US']];let tMk=st.bt?.syms?.some?.(isY)?YN[st.bt.syms.find(isY)]?.g||'us':'c',tSwi='';
@@ -3307,7 +3352,7 @@ function testUse(){if(bot.on||bot.open.length)return status('Stop auto trade and
 const rF=(v,u,d=1)=>(v>0?'+':v<0?'-':'')+Math.abs(v).toFixed(d)+u,rC=v=>v>0?'b':v<0?'s':'',rK=t=>new Date(t).toISOString().slice(0,7),rM=k=>MN3[+k.slice(5)-1]+' '+k.slice(0,4);
 function repStat(T){let e=0,pk=0,dd=0,w=0,gw=0,gl=0,l=0,ml=0,v=0,mw=0,pt=T[0]?.t||0,un=0;const P=[];for(const x of T){e+=x.r;if(x.r>0){w++;gw+=x.r;l=0;mw=Math.max(mw,++v)}else{gl-=x.r;v=0;ml=Math.max(ml,++l)}if(e>=pk){un=Math.max(un,x.t-pt);pk=e;pt=x.t}dd=Math.max(dd,pk-e);P.push([x.t,e,pk-e])}if(T.length)un=Math.max(un,T.at(-1).t-pt);return{n:T.length,net:e,dd,w,win:w/T.length*100,pf:gl?gw/gl:1/0,aw:w?gw/w:0,al:T.length-w?-gl/(T.length-w):0,ml,mw,un:Math.round(un/864e5),P}}
 function repCurve(k,S,u,a,b){const W=600,H=150,P=S.P.length>1500?S.P.filter((x,i)=>i%Math.ceil(S.P.length/1500)===0||x[2]===S.dd||i===S.P.length-1):S.P,hi=Math.max(0,...S.P.map(x=>x[1])),lo=Math.min(0,...S.P.map(x=>x[1])),X=t=>((t-a)/(b-a||1)*W).toFixed(1),Y=v=>(6+(hi-v)/(hi-lo||1)*(H-12)).toFixed(1),c=S.net>=0?'#2bc4a2':'#ef4f7b';let p=`M0 ${Y(0)}`,q='M0 0',l=0;for(const[t,e,d]of P){p+=`H${X(t)}V${Y(e)}`;q+=`H${X(t)}V${(d/(S.dd||1)*38).toFixed(1)}`}p+=`H${W}`;q+=`H${W}V0Z`;
- return`<div class="rq" data-rq="${k}"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Total result over time"><path d="M0 ${Y(0)}H${W}" stroke="#3b3c49" stroke-dasharray="4 4" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="${p}V${Y(0)}H0Z" fill="${c}20" stroke="none"/><path d="${p}" fill="none" stroke="${c}" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><svg class="dd" viewBox="0 0 ${W} 40" preserveAspectRatio="none" role="img" aria-label="Fall from the best point"><path d="${q}" fill="#ef4f7b55" stroke="none"/></svg><i class="rx"></i><b class="rh"></b></div><div class="re"><small>${D3(a)}</small><small>Red: fall from the best point${u==='R'?`, ${S.dd.toFixed(1)}R at most`:''}</small><small>${D3(b)}</small></div>`}
+ return`<div class="rq" data-rq="${k}"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Total result over time"><path d="M0 ${Y(0)}H${W}" stroke="#3b3c49" stroke-dasharray="4 4" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="${p}V${Y(0)}H0Z" fill="${c}20" stroke="none"/><path d="${p}" fill="none" stroke="${c}" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><svg class="dd" viewBox="0 0 ${W} 40" preserveAspectRatio="none" role="img" aria-label="Fall from the best point"><path d="${q}" fill="#ef4f7b55" stroke="none"/></svg><i class="rx"></i><b class="rh"></b></div><div class="re"><small>${D3(a)}</small><small>Red: fall${u==='R'?`, ${S.dd.toFixed(1)}R at most`:''}</small><small>${D3(b)}</small></div>`}
 function repMonths(k,T,u,a,b){const M=new Map();for(let d=new Date(a),t=Date.UTC(d.getUTCFullYear(),d.getUTCMonth(),1);t<=b;){M.set(rK(t),[0,0]);const x=new Date(t);t=Date.UTC(x.getUTCFullYear(),x.getUTCMonth()+1,1)}for(const x of T){const m=M.get(rK(x.t))||[0,0];m[0]+=x.r;m[1]++;M.set(rK(x.t),m)}for(const k of[rK(a),rK(b)])if(M.size>1&&M.get(k)&&!M.get(k)[1]&&(k===rK(b)?new Date(b).getUTCDate()<4:new Date(a).getUTCDate()>25))M.delete(k);const A=[...M],v=A.map(x=>x[1][0]),z=Math.max(...v.map(Math.abs),.01),up=v.filter(x=>x>0).length,s=[...A].sort((x,y)=>y[1][0]-x[1][0]),bg=x=>x?`background:rgba(${x>0?'43,196,162':'239,79,123'},${(.12+Math.abs(x)/z*.6).toFixed(2)})`:'',cell=(q,m,t)=>`<button data-rm="${q}" style="${bg(m[0])}" aria-label="${rM(q)}, ${rF(m[0],u)}, ${m[1]} trades">${t?`<small>${rM(q)}</small>`:''}${m[1]?rF(m[0],''):'–'}</button>`;let g;
  if(A.length<=12)g=`<div class="ht">${A.map(([q,m])=>cell(q,m,1)).join('')}</div>`;else{const Q=[...new Set(A.map(x=>x[0].slice(0,4)))],sum=y=>A.filter(x=>x[0].startsWith(y)).reduce((q,x)=>q+x[1][0],0);g=`<div class="hm" style="grid-template-columns:34px repeat(${Q.length},1fr)"><i></i>${Q.map(y=>`<i>${y}</i>`).join('')}${MN3.map((n,i)=>`<i>${n}</i>`+Q.map(y=>{const q=y+'-'+String(i+1).padStart(2,'0'),m=M.get(q);return m?cell(q,m):'<span></span>'}).join('')).join('')}<i>All</i>${Q.map(y=>`<b class="${rC(sum(y))}">${rF(sum(y),'')}</b>`).join('')}</div>`}
  return`<div class="card"><h2>Month by month</h2>${g}<div class="stat" style="margin-top:12px"><div><small>Months in profit</small><b>${up} of ${A.length}</b></div><div><small>Average month</small><b class="${rC(v.reduce((x,y)=>x+y,0))}">${rF(v.reduce((x,y)=>x+y,0)/A.length,u)}</b></div><div><small>Best month</small><b>${rF(s[0][1][0],u)} <small>${rM(s[0][0])}</small></b></div><div><small>Worst month</small><b>${rF(s.at(-1)[1][0],u)} <small>${rM(s.at(-1)[0])}</small></b></div></div><p class="m">Result in ${u==='R'?'R, your risk on one trade':'% of the starting money'}. Tap a month to see its trades.</p></div>`}
@@ -3511,6 +3556,1765 @@ async function kCheck(){const box=$('k-ck'),L=[],row=(t,s,x='')=>{L.push([t,s,x]
  const bad=L.some(x=>x[1]===0);if(!bad&&!a)row('Everything is ready',1,'Press Connect.');return!bad}
 {const k=$('k-go'),b=document.createElement('button'),d=document.createElement('div');b.id='k-cb';b.type='button';b.className='wide';b.style.marginTop='10px';b.textContent='Check connection';d.id='k-ck';d.hidden=true;const f=$('k-form');f.after(b,d);b.onclick=async()=>{b.disabled=true;b.textContent='Checking';try{await kCheck()}finally{b.disabled=false;b.textContent='Check connection'}};if(WEBV)b.hidden=true}
 thSet(1);
+/* QR Code Generator for JavaScript, Copyright (c) 2009 Kazuhiko Arase, MIT License. QR Code is a registered trademark of DENSO WAVE INCORPORATED. */
+const qrcode=(()=>{
+var qrcode = function() {
+/**
+* qrcode
+* @param typeNumber 1 to 40
+* @param errorCorrectionLevel 'L','M','Q','H'
+*/
+var qrcode = function(typeNumber, errorCorrectionLevel) {
+var PAD0 = 0xEC;
+var PAD1 = 0x11;
+var _typeNumber = typeNumber;
+var _errorCorrectionLevel = QRErrorCorrectionLevel[errorCorrectionLevel];
+var _modules = null;
+var _moduleCount = 0;
+var _dataCache = null;
+var _dataList = [];
+var _this = {};
+var makeImpl = function(test, maskPattern) {
+_moduleCount = _typeNumber * 4 + 17;
+_modules = function(moduleCount) {
+var modules = new Array(moduleCount);
+for (var row = 0; row < moduleCount; row += 1) {
+modules[row] = new Array(moduleCount);
+for (var col = 0; col < moduleCount; col += 1) {
+modules[row][col] = null;
+}
+}
+return modules;
+}(_moduleCount);
+setupPositionProbePattern(0, 0);
+setupPositionProbePattern(_moduleCount - 7, 0);
+setupPositionProbePattern(0, _moduleCount - 7);
+setupPositionAdjustPattern();
+setupTimingPattern();
+setupTypeInfo(test, maskPattern);
+if (_typeNumber >= 7) {
+setupTypeNumber(test);
+}
+if (_dataCache == null) {
+_dataCache = createData(_typeNumber, _errorCorrectionLevel, _dataList);
+}
+mapData(_dataCache, maskPattern);
+};
+var setupPositionProbePattern = function(row, col) {
+for (var r = -1; r <= 7; r += 1) {
+if (row + r <= -1 || _moduleCount <= row + r) continue;
+for (var c = -1; c <= 7; c += 1) {
+if (col + c <= -1 || _moduleCount <= col + c) continue;
+if ( (0 <= r && r <= 6 && (c == 0 || c == 6) )
+|| (0 <= c && c <= 6 && (r == 0 || r == 6) )
+|| (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+_modules[row + r][col + c] = true;
+} else {
+_modules[row + r][col + c] = false;
+}
+}
+}
+};
+var getBestMaskPattern = function() {
+var minLostPoint = 0;
+var pattern = 0;
+for (var i = 0; i < 8; i += 1) {
+makeImpl(true, i);
+var lostPoint = QRUtil.getLostPoint(_this);
+if (i == 0 || minLostPoint > lostPoint) {
+minLostPoint = lostPoint;
+pattern = i;
+}
+}
+return pattern;
+};
+var setupTimingPattern = function() {
+for (var r = 8; r < _moduleCount - 8; r += 1) {
+if (_modules[r][6] != null) {
+continue;
+}
+_modules[r][6] = (r % 2 == 0);
+}
+for (var c = 8; c < _moduleCount - 8; c += 1) {
+if (_modules[6][c] != null) {
+continue;
+}
+_modules[6][c] = (c % 2 == 0);
+}
+};
+var setupPositionAdjustPattern = function() {
+var pos = QRUtil.getPatternPosition(_typeNumber);
+for (var i = 0; i < pos.length; i += 1) {
+for (var j = 0; j < pos.length; j += 1) {
+var row = pos[i];
+var col = pos[j];
+if (_modules[row][col] != null) {
+continue;
+}
+for (var r = -2; r <= 2; r += 1) {
+for (var c = -2; c <= 2; c += 1) {
+if (r == -2 || r == 2 || c == -2 || c == 2
+|| (r == 0 && c == 0) ) {
+_modules[row + r][col + c] = true;
+} else {
+_modules[row + r][col + c] = false;
+}
+}
+}
+}
+}
+};
+var setupTypeNumber = function(test) {
+var bits = QRUtil.getBCHTypeNumber(_typeNumber);
+for (var i = 0; i < 18; i += 1) {
+var mod = (!test && ( (bits >> i) & 1) == 1);
+_modules[Math.floor(i / 3)][i % 3 + _moduleCount - 8 - 3] = mod;
+}
+for (var i = 0; i < 18; i += 1) {
+var mod = (!test && ( (bits >> i) & 1) == 1);
+_modules[i % 3 + _moduleCount - 8 - 3][Math.floor(i / 3)] = mod;
+}
+};
+var setupTypeInfo = function(test, maskPattern) {
+var data = (_errorCorrectionLevel << 3) | maskPattern;
+var bits = QRUtil.getBCHTypeInfo(data);
+for (var i = 0; i < 15; i += 1) {
+var mod = (!test && ( (bits >> i) & 1) == 1);
+if (i < 6) {
+_modules[i][8] = mod;
+} else if (i < 8) {
+_modules[i + 1][8] = mod;
+} else {
+_modules[_moduleCount - 15 + i][8] = mod;
+}
+}
+for (var i = 0; i < 15; i += 1) {
+var mod = (!test && ( (bits >> i) & 1) == 1);
+if (i < 8) {
+_modules[8][_moduleCount - i - 1] = mod;
+} else if (i < 9) {
+_modules[8][15 - i - 1 + 1] = mod;
+} else {
+_modules[8][15 - i - 1] = mod;
+}
+}
+_modules[_moduleCount - 8][8] = (!test);
+};
+var mapData = function(data, maskPattern) {
+var inc = -1;
+var row = _moduleCount - 1;
+var bitIndex = 7;
+var byteIndex = 0;
+var maskFunc = QRUtil.getMaskFunction(maskPattern);
+for (var col = _moduleCount - 1; col > 0; col -= 2) {
+if (col == 6) col -= 1;
+while (true) {
+for (var c = 0; c < 2; c += 1) {
+if (_modules[row][col - c] == null) {
+var dark = false;
+if (byteIndex < data.length) {
+dark = ( ( (data[byteIndex] >>> bitIndex) & 1) == 1);
+}
+var mask = maskFunc(row, col - c);
+if (mask) {
+dark = !dark;
+}
+_modules[row][col - c] = dark;
+bitIndex -= 1;
+if (bitIndex == -1) {
+byteIndex += 1;
+bitIndex = 7;
+}
+}
+}
+row += inc;
+if (row < 0 || _moduleCount <= row) {
+row -= inc;
+inc = -inc;
+break;
+}
+}
+}
+};
+var createBytes = function(buffer, rsBlocks) {
+var offset = 0;
+var maxDcCount = 0;
+var maxEcCount = 0;
+var dcdata = new Array(rsBlocks.length);
+var ecdata = new Array(rsBlocks.length);
+for (var r = 0; r < rsBlocks.length; r += 1) {
+var dcCount = rsBlocks[r].dataCount;
+var ecCount = rsBlocks[r].totalCount - dcCount;
+maxDcCount = Math.max(maxDcCount, dcCount);
+maxEcCount = Math.max(maxEcCount, ecCount);
+dcdata[r] = new Array(dcCount);
+for (var i = 0; i < dcdata[r].length; i += 1) {
+dcdata[r][i] = 0xff & buffer.getBuffer()[i + offset];
+}
+offset += dcCount;
+var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+var rawPoly = qrPolynomial(dcdata[r], rsPoly.getLength() - 1);
+var modPoly = rawPoly.mod(rsPoly);
+ecdata[r] = new Array(rsPoly.getLength() - 1);
+for (var i = 0; i < ecdata[r].length; i += 1) {
+var modIndex = i + modPoly.getLength() - ecdata[r].length;
+ecdata[r][i] = (modIndex >= 0)? modPoly.getAt(modIndex) : 0;
+}
+}
+var totalCodeCount = 0;
+for (var i = 0; i < rsBlocks.length; i += 1) {
+totalCodeCount += rsBlocks[i].totalCount;
+}
+var data = new Array(totalCodeCount);
+var index = 0;
+for (var i = 0; i < maxDcCount; i += 1) {
+for (var r = 0; r < rsBlocks.length; r += 1) {
+if (i < dcdata[r].length) {
+data[index] = dcdata[r][i];
+index += 1;
+}
+}
+}
+for (var i = 0; i < maxEcCount; i += 1) {
+for (var r = 0; r < rsBlocks.length; r += 1) {
+if (i < ecdata[r].length) {
+data[index] = ecdata[r][i];
+index += 1;
+}
+}
+}
+return data;
+};
+var createData = function(typeNumber, errorCorrectionLevel, dataList) {
+var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectionLevel);
+var buffer = qrBitBuffer();
+for (var i = 0; i < dataList.length; i += 1) {
+var data = dataList[i];
+buffer.put(data.getMode(), 4);
+buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+data.write(buffer);
+}
+var totalDataCount = 0;
+for (var i = 0; i < rsBlocks.length; i += 1) {
+totalDataCount += rsBlocks[i].dataCount;
+}
+if (buffer.getLengthInBits() > totalDataCount * 8) {
+throw 'code length overflow. ('
++ buffer.getLengthInBits()
++ '>'
++ totalDataCount * 8
++ ')';
+}
+if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+buffer.put(0, 4);
+}
+while (buffer.getLengthInBits() % 8 != 0) {
+buffer.putBit(false);
+}
+while (true) {
+if (buffer.getLengthInBits() >= totalDataCount * 8) {
+break;
+}
+buffer.put(PAD0, 8);
+if (buffer.getLengthInBits() >= totalDataCount * 8) {
+break;
+}
+buffer.put(PAD1, 8);
+}
+return createBytes(buffer, rsBlocks);
+};
+_this.addData = function(data, mode) {
+mode = mode || 'Byte';
+var newData = null;
+switch(mode) {
+case 'Numeric' :
+newData = qrNumber(data);
+break;
+case 'Alphanumeric' :
+newData = qrAlphaNum(data);
+break;
+case 'Byte' :
+newData = qr8BitByte(data);
+break;
+case 'Kanji' :
+newData = qrKanji(data);
+break;
+default :
+throw 'mode:' + mode;
+}
+_dataList.push(newData);
+_dataCache = null;
+};
+_this.isDark = function(row, col) {
+if (row < 0 || _moduleCount <= row || col < 0 || _moduleCount <= col) {
+throw row + ',' + col;
+}
+return _modules[row][col];
+};
+_this.getModuleCount = function() {
+return _moduleCount;
+};
+_this.make = function() {
+if (_typeNumber < 1) {
+var typeNumber = 1;
+for (; typeNumber < 40; typeNumber++) {
+var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, _errorCorrectionLevel);
+var buffer = qrBitBuffer();
+for (var i = 0; i < _dataList.length; i++) {
+var data = _dataList[i];
+buffer.put(data.getMode(), 4);
+buffer.put(data.getLength(), QRUtil.getLengthInBits(data.getMode(), typeNumber) );
+data.write(buffer);
+}
+var totalDataCount = 0;
+for (var i = 0; i < rsBlocks.length; i++) {
+totalDataCount += rsBlocks[i].dataCount;
+}
+if (buffer.getLengthInBits() <= totalDataCount * 8) {
+break;
+}
+}
+_typeNumber = typeNumber;
+}
+makeImpl(false, getBestMaskPattern() );
+};
+_this.createTableTag = function(cellSize, margin) {
+cellSize = cellSize || 2;
+margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+var qrHtml = '';
+qrHtml += '<table style="';
+qrHtml += ' border-width: 0px; border-style: none;';
+qrHtml += ' border-collapse: collapse;';
+qrHtml += ' padding: 0px; margin: ' + margin + 'px;';
+qrHtml += '">';
+qrHtml += '<tbody>';
+for (var r = 0; r < _this.getModuleCount(); r += 1) {
+qrHtml += '<tr>';
+for (var c = 0; c < _this.getModuleCount(); c += 1) {
+qrHtml += '<td style="';
+qrHtml += ' border-width: 0px; border-style: none;';
+qrHtml += ' border-collapse: collapse;';
+qrHtml += ' padding: 0px; margin: 0px;';
+qrHtml += ' width: ' + cellSize + 'px;';
+qrHtml += ' height: ' + cellSize + 'px;';
+qrHtml += ' background-color: ';
+qrHtml += _this.isDark(r, c)? '#000000' : '#ffffff';
+qrHtml += ';';
+qrHtml += '"/>';
+}
+qrHtml += '</tr>';
+}
+qrHtml += '</tbody>';
+qrHtml += '</table>';
+return qrHtml;
+};
+_this.createSvgTag = function(cellSize, margin, alt, title) {
+var opts = {};
+if (typeof arguments[0] == 'object') {
+opts = arguments[0];
+cellSize = opts.cellSize;
+margin = opts.margin;
+alt = opts.alt;
+title = opts.title;
+}
+cellSize = cellSize || 2;
+margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+alt = (typeof alt === 'string') ? {text: alt} : alt || {};
+alt.text = alt.text || null;
+alt.id = (alt.text) ? alt.id || 'qrcode-description' : null;
+title = (typeof title === 'string') ? {text: title} : title || {};
+title.text = title.text || null;
+title.id = (title.text) ? title.id || 'qrcode-title' : null;
+var size = _this.getModuleCount() * cellSize + margin * 2;
+var c, mc, r, mr, qrSvg='', rect;
+rect = 'l' + cellSize + ',0 0,' + cellSize +
+' -' + cellSize + ',0 0,-' + cellSize + 'z ';
+qrSvg += '<svg version="1.1" xmlns="http://www.w3.org/2000/svg"';
+qrSvg += !opts.scalable ? ' width="' + size + 'px" height="' + size + 'px"' : '';
+qrSvg += ' viewBox="0 0 ' + size + ' ' + size + '" ';
+qrSvg += ' preserveAspectRatio="xMinYMin meet"';
+qrSvg += (title.text || alt.text) ? ' role="img" aria-labelledby="' +
+escapeXml([title.id, alt.id].join(' ').trim() ) + '"' : '';
+qrSvg += '>';
+qrSvg += (title.text) ? '<title id="' + escapeXml(title.id) + '">' +
+escapeXml(title.text) + '</title>' : '';
+qrSvg += (alt.text) ? '<description id="' + escapeXml(alt.id) + '">' +
+escapeXml(alt.text) + '</description>' : '';
+qrSvg += '<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>';
+qrSvg += '<path d="';
+for (r = 0; r < _this.getModuleCount(); r += 1) {
+mr = r * cellSize + margin;
+for (c = 0; c < _this.getModuleCount(); c += 1) {
+if (_this.isDark(r, c) ) {
+mc = c*cellSize+margin;
+qrSvg += 'M' + mc + ',' + mr + rect;
+}
+}
+}
+qrSvg += '" stroke="transparent" fill="black"/>';
+qrSvg += '</svg>';
+return qrSvg;
+};
+_this.createDataURL = function(cellSize, margin) {
+cellSize = cellSize || 2;
+margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+var size = _this.getModuleCount() * cellSize + margin * 2;
+var min = margin;
+var max = size - margin;
+return createDataURL(size, size, function(x, y) {
+if (min <= x && x < max && min <= y && y < max) {
+var c = Math.floor( (x - min) / cellSize);
+var r = Math.floor( (y - min) / cellSize);
+return _this.isDark(r, c)? 0 : 1;
+} else {
+return 1;
+}
+} );
+};
+_this.createImgTag = function(cellSize, margin, alt) {
+cellSize = cellSize || 2;
+margin = (typeof margin == 'undefined')? cellSize * 4 : margin;
+var size = _this.getModuleCount() * cellSize + margin * 2;
+var img = '';
+img += '<img';
+img += '\u0020src="';
+img += _this.createDataURL(cellSize, margin);
+img += '"';
+img += '\u0020width="';
+img += size;
+img += '"';
+img += '\u0020height="';
+img += size;
+img += '"';
+if (alt) {
+img += '\u0020alt="';
+img += escapeXml(alt);
+img += '"';
+}
+img += '/>';
+return img;
+};
+var escapeXml = function(s) {
+var escaped = '';
+for (var i = 0; i < s.length; i += 1) {
+var c = s.charAt(i);
+switch(c) {
+case '<': escaped += '&lt;'; break;
+case '>': escaped += '&gt;'; break;
+case '&': escaped += '&amp;'; break;
+case '"': escaped += '&quot;'; break;
+default : escaped += c; break;
+}
+}
+return escaped;
+};
+var _createHalfASCII = function(margin) {
+var cellSize = 1;
+margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+var size = _this.getModuleCount() * cellSize + margin * 2;
+var min = margin;
+var max = size - margin;
+var y, x, r1, r2, p;
+var blocks = {
+'██': '█',
+'█ ': '▀',
+' █': '▄',
+'  ': ' '
+};
+var blocksLastLineNoMargin = {
+'██': '▀',
+'█ ': '▀',
+' █': ' ',
+'  ': ' '
+};
+var ascii = '';
+for (y = 0; y < size; y += 2) {
+r1 = Math.floor((y - min) / cellSize);
+r2 = Math.floor((y + 1 - min) / cellSize);
+for (x = 0; x < size; x += 1) {
+p = '█';
+if (min <= x && x < max && min <= y && y < max && _this.isDark(r1, Math.floor((x - min) / cellSize))) {
+p = ' ';
+}
+if (min <= x && x < max && min <= y+1 && y+1 < max && _this.isDark(r2, Math.floor((x - min) / cellSize))) {
+p += ' ';
+}
+else {
+p += '█';
+}
+ascii += (margin < 1 && y+1 >= max) ? blocksLastLineNoMargin[p] : blocks[p];
+}
+ascii += '\n';
+}
+if (size % 2 && margin > 0) {
+return ascii.substring(0, ascii.length - size - 1) + Array(size+1).join('▀');
+}
+return ascii.substring(0, ascii.length-1);
+};
+_this.createASCII = function(cellSize, margin) {
+cellSize = cellSize || 1;
+if (cellSize < 2) {
+return _createHalfASCII(margin);
+}
+cellSize -= 1;
+margin = (typeof margin == 'undefined')? cellSize * 2 : margin;
+var size = _this.getModuleCount() * cellSize + margin * 2;
+var min = margin;
+var max = size - margin;
+var y, x, r, p;
+var white = Array(cellSize+1).join('██');
+var black = Array(cellSize+1).join('  ');
+var ascii = '';
+var line = '';
+for (y = 0; y < size; y += 1) {
+r = Math.floor( (y - min) / cellSize);
+line = '';
+for (x = 0; x < size; x += 1) {
+p = 1;
+if (min <= x && x < max && min <= y && y < max && _this.isDark(r, Math.floor((x - min) / cellSize))) {
+p = 0;
+}
+line += p ? white : black;
+}
+for (r = 0; r < cellSize; r += 1) {
+ascii += line + '\n';
+}
+}
+return ascii.substring(0, ascii.length-1);
+};
+_this.renderTo2dContext = function(context, cellSize) {
+cellSize = cellSize || 2;
+var length = _this.getModuleCount();
+for (var row = 0; row < length; row++) {
+for (var col = 0; col < length; col++) {
+context.fillStyle = _this.isDark(row, col) ? 'black' : 'white';
+context.fillRect(col * cellSize, row * cellSize, cellSize, cellSize);
+}
+}
+}
+return _this;
+};
+qrcode.stringToBytesFuncs = {
+'default' : function(s) {
+var bytes = [];
+for (var i = 0; i < s.length; i += 1) {
+var c = s.charCodeAt(i);
+bytes.push(c & 0xff);
+}
+return bytes;
+}
+};
+qrcode.stringToBytes = qrcode.stringToBytesFuncs['default'];
+/**
+* @param unicodeData base64 string of byte array.
+* [16bit Unicode],[16bit Bytes], ...
+* @param numChars
+*/
+qrcode.createStringToBytes = function(unicodeData, numChars) {
+var unicodeMap = function() {
+var bin = base64DecodeInputStream(unicodeData);
+var read = function() {
+var b = bin.read();
+if (b == -1) throw 'eof';
+return b;
+};
+var count = 0;
+var unicodeMap = {};
+while (true) {
+var b0 = bin.read();
+if (b0 == -1) break;
+var b1 = read();
+var b2 = read();
+var b3 = read();
+var k = String.fromCharCode( (b0 << 8) | b1);
+var v = (b2 << 8) | b3;
+unicodeMap[k] = v;
+count += 1;
+}
+if (count != numChars) {
+throw count + ' != ' + numChars;
+}
+return unicodeMap;
+}();
+var unknownChar = '?'.charCodeAt(0);
+return function(s) {
+var bytes = [];
+for (var i = 0; i < s.length; i += 1) {
+var c = s.charCodeAt(i);
+if (c < 128) {
+bytes.push(c);
+} else {
+var b = unicodeMap[s.charAt(i)];
+if (typeof b == 'number') {
+if ( (b & 0xff) == b) {
+bytes.push(b);
+} else {
+bytes.push(b >>> 8);
+bytes.push(b & 0xff);
+}
+} else {
+bytes.push(unknownChar);
+}
+}
+}
+return bytes;
+};
+};
+var QRMode = {
+MODE_NUMBER :    1 << 0,
+MODE_ALPHA_NUM : 1 << 1,
+MODE_8BIT_BYTE : 1 << 2,
+MODE_KANJI :     1 << 3
+};
+var QRErrorCorrectionLevel = {
+L : 1,
+M : 0,
+Q : 3,
+H : 2
+};
+var QRMaskPattern = {
+PATTERN000 : 0,
+PATTERN001 : 1,
+PATTERN010 : 2,
+PATTERN011 : 3,
+PATTERN100 : 4,
+PATTERN101 : 5,
+PATTERN110 : 6,
+PATTERN111 : 7
+};
+var QRUtil = function() {
+var PATTERN_POSITION_TABLE = [
+[],
+[6, 18],
+[6, 22],
+[6, 26],
+[6, 30],
+[6, 34],
+[6, 22, 38],
+[6, 24, 42],
+[6, 26, 46],
+[6, 28, 50],
+[6, 30, 54],
+[6, 32, 58],
+[6, 34, 62],
+[6, 26, 46, 66],
+[6, 26, 48, 70],
+[6, 26, 50, 74],
+[6, 30, 54, 78],
+[6, 30, 56, 82],
+[6, 30, 58, 86],
+[6, 34, 62, 90],
+[6, 28, 50, 72, 94],
+[6, 26, 50, 74, 98],
+[6, 30, 54, 78, 102],
+[6, 28, 54, 80, 106],
+[6, 32, 58, 84, 110],
+[6, 30, 58, 86, 114],
+[6, 34, 62, 90, 118],
+[6, 26, 50, 74, 98, 122],
+[6, 30, 54, 78, 102, 126],
+[6, 26, 52, 78, 104, 130],
+[6, 30, 56, 82, 108, 134],
+[6, 34, 60, 86, 112, 138],
+[6, 30, 58, 86, 114, 142],
+[6, 34, 62, 90, 118, 146],
+[6, 30, 54, 78, 102, 126, 150],
+[6, 24, 50, 76, 102, 128, 154],
+[6, 28, 54, 80, 106, 132, 158],
+[6, 32, 58, 84, 110, 136, 162],
+[6, 26, 54, 82, 110, 138, 166],
+[6, 30, 58, 86, 114, 142, 170]
+];
+var G15 = (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0);
+var G18 = (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0);
+var G15_MASK = (1 << 14) | (1 << 12) | (1 << 10) | (1 << 4) | (1 << 1);
+var _this = {};
+var getBCHDigit = function(data) {
+var digit = 0;
+while (data != 0) {
+digit += 1;
+data >>>= 1;
+}
+return digit;
+};
+_this.getBCHTypeInfo = function(data) {
+var d = data << 10;
+while (getBCHDigit(d) - getBCHDigit(G15) >= 0) {
+d ^= (G15 << (getBCHDigit(d) - getBCHDigit(G15) ) );
+}
+return ( (data << 10) | d) ^ G15_MASK;
+};
+_this.getBCHTypeNumber = function(data) {
+var d = data << 12;
+while (getBCHDigit(d) - getBCHDigit(G18) >= 0) {
+d ^= (G18 << (getBCHDigit(d) - getBCHDigit(G18) ) );
+}
+return (data << 12) | d;
+};
+_this.getPatternPosition = function(typeNumber) {
+return PATTERN_POSITION_TABLE[typeNumber - 1];
+};
+_this.getMaskFunction = function(maskPattern) {
+switch (maskPattern) {
+case QRMaskPattern.PATTERN000 :
+return function(i, j) { return (i + j) % 2 == 0; };
+case QRMaskPattern.PATTERN001 :
+return function(i, j) { return i % 2 == 0; };
+case QRMaskPattern.PATTERN010 :
+return function(i, j) { return j % 3 == 0; };
+case QRMaskPattern.PATTERN011 :
+return function(i, j) { return (i + j) % 3 == 0; };
+case QRMaskPattern.PATTERN100 :
+return function(i, j) { return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 == 0; };
+case QRMaskPattern.PATTERN101 :
+return function(i, j) { return (i * j) % 2 + (i * j) % 3 == 0; };
+case QRMaskPattern.PATTERN110 :
+return function(i, j) { return ( (i * j) % 2 + (i * j) % 3) % 2 == 0; };
+case QRMaskPattern.PATTERN111 :
+return function(i, j) { return ( (i * j) % 3 + (i + j) % 2) % 2 == 0; };
+default :
+throw 'bad maskPattern:' + maskPattern;
+}
+};
+_this.getErrorCorrectPolynomial = function(errorCorrectLength) {
+var a = qrPolynomial([1], 0);
+for (var i = 0; i < errorCorrectLength; i += 1) {
+a = a.multiply(qrPolynomial([1, QRMath.gexp(i)], 0) );
+}
+return a;
+};
+_this.getLengthInBits = function(mode, type) {
+if (1 <= type && type < 10) {
+switch(mode) {
+case QRMode.MODE_NUMBER    : return 10;
+case QRMode.MODE_ALPHA_NUM : return 9;
+case QRMode.MODE_8BIT_BYTE : return 8;
+case QRMode.MODE_KANJI     : return 8;
+default :
+throw 'mode:' + mode;
+}
+} else if (type < 27) {
+switch(mode) {
+case QRMode.MODE_NUMBER    : return 12;
+case QRMode.MODE_ALPHA_NUM : return 11;
+case QRMode.MODE_8BIT_BYTE : return 16;
+case QRMode.MODE_KANJI     : return 10;
+default :
+throw 'mode:' + mode;
+}
+} else if (type < 41) {
+switch(mode) {
+case QRMode.MODE_NUMBER    : return 14;
+case QRMode.MODE_ALPHA_NUM : return 13;
+case QRMode.MODE_8BIT_BYTE : return 16;
+case QRMode.MODE_KANJI     : return 12;
+default :
+throw 'mode:' + mode;
+}
+} else {
+throw 'type:' + type;
+}
+};
+_this.getLostPoint = function(qrcode) {
+var moduleCount = qrcode.getModuleCount();
+var lostPoint = 0;
+for (var row = 0; row < moduleCount; row += 1) {
+for (var col = 0; col < moduleCount; col += 1) {
+var sameCount = 0;
+var dark = qrcode.isDark(row, col);
+for (var r = -1; r <= 1; r += 1) {
+if (row + r < 0 || moduleCount <= row + r) {
+continue;
+}
+for (var c = -1; c <= 1; c += 1) {
+if (col + c < 0 || moduleCount <= col + c) {
+continue;
+}
+if (r == 0 && c == 0) {
+continue;
+}
+if (dark == qrcode.isDark(row + r, col + c) ) {
+sameCount += 1;
+}
+}
+}
+if (sameCount > 5) {
+lostPoint += (3 + sameCount - 5);
+}
+}
+};
+for (var row = 0; row < moduleCount - 1; row += 1) {
+for (var col = 0; col < moduleCount - 1; col += 1) {
+var count = 0;
+if (qrcode.isDark(row, col) ) count += 1;
+if (qrcode.isDark(row + 1, col) ) count += 1;
+if (qrcode.isDark(row, col + 1) ) count += 1;
+if (qrcode.isDark(row + 1, col + 1) ) count += 1;
+if (count == 0 || count == 4) {
+lostPoint += 3;
+}
+}
+}
+for (var row = 0; row < moduleCount; row += 1) {
+for (var col = 0; col < moduleCount - 6; col += 1) {
+if (qrcode.isDark(row, col)
+&& !qrcode.isDark(row, col + 1)
+&&  qrcode.isDark(row, col + 2)
+&&  qrcode.isDark(row, col + 3)
+&&  qrcode.isDark(row, col + 4)
+&& !qrcode.isDark(row, col + 5)
+&&  qrcode.isDark(row, col + 6) ) {
+lostPoint += 40;
+}
+}
+}
+for (var col = 0; col < moduleCount; col += 1) {
+for (var row = 0; row < moduleCount - 6; row += 1) {
+if (qrcode.isDark(row, col)
+&& !qrcode.isDark(row + 1, col)
+&&  qrcode.isDark(row + 2, col)
+&&  qrcode.isDark(row + 3, col)
+&&  qrcode.isDark(row + 4, col)
+&& !qrcode.isDark(row + 5, col)
+&&  qrcode.isDark(row + 6, col) ) {
+lostPoint += 40;
+}
+}
+}
+var darkCount = 0;
+for (var col = 0; col < moduleCount; col += 1) {
+for (var row = 0; row < moduleCount; row += 1) {
+if (qrcode.isDark(row, col) ) {
+darkCount += 1;
+}
+}
+}
+var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+lostPoint += ratio * 10;
+return lostPoint;
+};
+return _this;
+}();
+var QRMath = function() {
+var EXP_TABLE = new Array(256);
+var LOG_TABLE = new Array(256);
+for (var i = 0; i < 8; i += 1) {
+EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i += 1) {
+EXP_TABLE[i] = EXP_TABLE[i - 4]
+^ EXP_TABLE[i - 5]
+^ EXP_TABLE[i - 6]
+^ EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i += 1) {
+LOG_TABLE[EXP_TABLE[i] ] = i;
+}
+var _this = {};
+_this.glog = function(n) {
+if (n < 1) {
+throw 'glog(' + n + ')';
+}
+return LOG_TABLE[n];
+};
+_this.gexp = function(n) {
+while (n < 0) {
+n += 255;
+}
+while (n >= 256) {
+n -= 255;
+}
+return EXP_TABLE[n];
+};
+return _this;
+}();
+function qrPolynomial(num, shift) {
+if (typeof num.length == 'undefined') {
+throw num.length + '/' + shift;
+}
+var _num = function() {
+var offset = 0;
+while (offset < num.length && num[offset] == 0) {
+offset += 1;
+}
+var _num = new Array(num.length - offset + shift);
+for (var i = 0; i < num.length - offset; i += 1) {
+_num[i] = num[i + offset];
+}
+return _num;
+}();
+var _this = {};
+_this.getAt = function(index) {
+return _num[index];
+};
+_this.getLength = function() {
+return _num.length;
+};
+_this.multiply = function(e) {
+var num = new Array(_this.getLength() + e.getLength() - 1);
+for (var i = 0; i < _this.getLength(); i += 1) {
+for (var j = 0; j < e.getLength(); j += 1) {
+num[i + j] ^= QRMath.gexp(QRMath.glog(_this.getAt(i) ) + QRMath.glog(e.getAt(j) ) );
+}
+}
+return qrPolynomial(num, 0);
+};
+_this.mod = function(e) {
+if (_this.getLength() - e.getLength() < 0) {
+return _this;
+}
+var ratio = QRMath.glog(_this.getAt(0) ) - QRMath.glog(e.getAt(0) );
+var num = new Array(_this.getLength() );
+for (var i = 0; i < _this.getLength(); i += 1) {
+num[i] = _this.getAt(i);
+}
+for (var i = 0; i < e.getLength(); i += 1) {
+num[i] ^= QRMath.gexp(QRMath.glog(e.getAt(i) ) + ratio);
+}
+return qrPolynomial(num, 0).mod(e);
+};
+return _this;
+};
+var QRRSBlock = function() {
+var RS_BLOCK_TABLE = [
+[1, 26, 19],
+[1, 26, 16],
+[1, 26, 13],
+[1, 26, 9],
+[1, 44, 34],
+[1, 44, 28],
+[1, 44, 22],
+[1, 44, 16],
+[1, 70, 55],
+[1, 70, 44],
+[2, 35, 17],
+[2, 35, 13],
+[1, 100, 80],
+[2, 50, 32],
+[2, 50, 24],
+[4, 25, 9],
+[1, 134, 108],
+[2, 67, 43],
+[2, 33, 15, 2, 34, 16],
+[2, 33, 11, 2, 34, 12],
+[2, 86, 68],
+[4, 43, 27],
+[4, 43, 19],
+[4, 43, 15],
+[2, 98, 78],
+[4, 49, 31],
+[2, 32, 14, 4, 33, 15],
+[4, 39, 13, 1, 40, 14],
+[2, 121, 97],
+[2, 60, 38, 2, 61, 39],
+[4, 40, 18, 2, 41, 19],
+[4, 40, 14, 2, 41, 15],
+[2, 146, 116],
+[3, 58, 36, 2, 59, 37],
+[4, 36, 16, 4, 37, 17],
+[4, 36, 12, 4, 37, 13],
+[2, 86, 68, 2, 87, 69],
+[4, 69, 43, 1, 70, 44],
+[6, 43, 19, 2, 44, 20],
+[6, 43, 15, 2, 44, 16],
+[4, 101, 81],
+[1, 80, 50, 4, 81, 51],
+[4, 50, 22, 4, 51, 23],
+[3, 36, 12, 8, 37, 13],
+[2, 116, 92, 2, 117, 93],
+[6, 58, 36, 2, 59, 37],
+[4, 46, 20, 6, 47, 21],
+[7, 42, 14, 4, 43, 15],
+[4, 133, 107],
+[8, 59, 37, 1, 60, 38],
+[8, 44, 20, 4, 45, 21],
+[12, 33, 11, 4, 34, 12],
+[3, 145, 115, 1, 146, 116],
+[4, 64, 40, 5, 65, 41],
+[11, 36, 16, 5, 37, 17],
+[11, 36, 12, 5, 37, 13],
+[5, 109, 87, 1, 110, 88],
+[5, 65, 41, 5, 66, 42],
+[5, 54, 24, 7, 55, 25],
+[11, 36, 12, 7, 37, 13],
+[5, 122, 98, 1, 123, 99],
+[7, 73, 45, 3, 74, 46],
+[15, 43, 19, 2, 44, 20],
+[3, 45, 15, 13, 46, 16],
+[1, 135, 107, 5, 136, 108],
+[10, 74, 46, 1, 75, 47],
+[1, 50, 22, 15, 51, 23],
+[2, 42, 14, 17, 43, 15],
+[5, 150, 120, 1, 151, 121],
+[9, 69, 43, 4, 70, 44],
+[17, 50, 22, 1, 51, 23],
+[2, 42, 14, 19, 43, 15],
+[3, 141, 113, 4, 142, 114],
+[3, 70, 44, 11, 71, 45],
+[17, 47, 21, 4, 48, 22],
+[9, 39, 13, 16, 40, 14],
+[3, 135, 107, 5, 136, 108],
+[3, 67, 41, 13, 68, 42],
+[15, 54, 24, 5, 55, 25],
+[15, 43, 15, 10, 44, 16],
+[4, 144, 116, 4, 145, 117],
+[17, 68, 42],
+[17, 50, 22, 6, 51, 23],
+[19, 46, 16, 6, 47, 17],
+[2, 139, 111, 7, 140, 112],
+[17, 74, 46],
+[7, 54, 24, 16, 55, 25],
+[34, 37, 13],
+[4, 151, 121, 5, 152, 122],
+[4, 75, 47, 14, 76, 48],
+[11, 54, 24, 14, 55, 25],
+[16, 45, 15, 14, 46, 16],
+[6, 147, 117, 4, 148, 118],
+[6, 73, 45, 14, 74, 46],
+[11, 54, 24, 16, 55, 25],
+[30, 46, 16, 2, 47, 17],
+[8, 132, 106, 4, 133, 107],
+[8, 75, 47, 13, 76, 48],
+[7, 54, 24, 22, 55, 25],
+[22, 45, 15, 13, 46, 16],
+[10, 142, 114, 2, 143, 115],
+[19, 74, 46, 4, 75, 47],
+[28, 50, 22, 6, 51, 23],
+[33, 46, 16, 4, 47, 17],
+[8, 152, 122, 4, 153, 123],
+[22, 73, 45, 3, 74, 46],
+[8, 53, 23, 26, 54, 24],
+[12, 45, 15, 28, 46, 16],
+[3, 147, 117, 10, 148, 118],
+[3, 73, 45, 23, 74, 46],
+[4, 54, 24, 31, 55, 25],
+[11, 45, 15, 31, 46, 16],
+[7, 146, 116, 7, 147, 117],
+[21, 73, 45, 7, 74, 46],
+[1, 53, 23, 37, 54, 24],
+[19, 45, 15, 26, 46, 16],
+[5, 145, 115, 10, 146, 116],
+[19, 75, 47, 10, 76, 48],
+[15, 54, 24, 25, 55, 25],
+[23, 45, 15, 25, 46, 16],
+[13, 145, 115, 3, 146, 116],
+[2, 74, 46, 29, 75, 47],
+[42, 54, 24, 1, 55, 25],
+[23, 45, 15, 28, 46, 16],
+[17, 145, 115],
+[10, 74, 46, 23, 75, 47],
+[10, 54, 24, 35, 55, 25],
+[19, 45, 15, 35, 46, 16],
+[17, 145, 115, 1, 146, 116],
+[14, 74, 46, 21, 75, 47],
+[29, 54, 24, 19, 55, 25],
+[11, 45, 15, 46, 46, 16],
+[13, 145, 115, 6, 146, 116],
+[14, 74, 46, 23, 75, 47],
+[44, 54, 24, 7, 55, 25],
+[59, 46, 16, 1, 47, 17],
+[12, 151, 121, 7, 152, 122],
+[12, 75, 47, 26, 76, 48],
+[39, 54, 24, 14, 55, 25],
+[22, 45, 15, 41, 46, 16],
+[6, 151, 121, 14, 152, 122],
+[6, 75, 47, 34, 76, 48],
+[46, 54, 24, 10, 55, 25],
+[2, 45, 15, 64, 46, 16],
+[17, 152, 122, 4, 153, 123],
+[29, 74, 46, 14, 75, 47],
+[49, 54, 24, 10, 55, 25],
+[24, 45, 15, 46, 46, 16],
+[4, 152, 122, 18, 153, 123],
+[13, 74, 46, 32, 75, 47],
+[48, 54, 24, 14, 55, 25],
+[42, 45, 15, 32, 46, 16],
+[20, 147, 117, 4, 148, 118],
+[40, 75, 47, 7, 76, 48],
+[43, 54, 24, 22, 55, 25],
+[10, 45, 15, 67, 46, 16],
+[19, 148, 118, 6, 149, 119],
+[18, 75, 47, 31, 76, 48],
+[34, 54, 24, 34, 55, 25],
+[20, 45, 15, 61, 46, 16]
+];
+var qrRSBlock = function(totalCount, dataCount) {
+var _this = {};
+_this.totalCount = totalCount;
+_this.dataCount = dataCount;
+return _this;
+};
+var _this = {};
+var getRsBlockTable = function(typeNumber, errorCorrectionLevel) {
+switch(errorCorrectionLevel) {
+case QRErrorCorrectionLevel.L :
+return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+case QRErrorCorrectionLevel.M :
+return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+case QRErrorCorrectionLevel.Q :
+return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+case QRErrorCorrectionLevel.H :
+return RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+default :
+return undefined;
+}
+};
+_this.getRSBlocks = function(typeNumber, errorCorrectionLevel) {
+var rsBlock = getRsBlockTable(typeNumber, errorCorrectionLevel);
+if (typeof rsBlock == 'undefined') {
+throw 'bad rs block @ typeNumber:' + typeNumber +
+'/errorCorrectionLevel:' + errorCorrectionLevel;
+}
+var length = rsBlock.length / 3;
+var list = [];
+for (var i = 0; i < length; i += 1) {
+var count = rsBlock[i * 3 + 0];
+var totalCount = rsBlock[i * 3 + 1];
+var dataCount = rsBlock[i * 3 + 2];
+for (var j = 0; j < count; j += 1) {
+list.push(qrRSBlock(totalCount, dataCount) );
+}
+}
+return list;
+};
+return _this;
+}();
+var qrBitBuffer = function() {
+var _buffer = [];
+var _length = 0;
+var _this = {};
+_this.getBuffer = function() {
+return _buffer;
+};
+_this.getAt = function(index) {
+var bufIndex = Math.floor(index / 8);
+return ( (_buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+};
+_this.put = function(num, length) {
+for (var i = 0; i < length; i += 1) {
+_this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+}
+};
+_this.getLengthInBits = function() {
+return _length;
+};
+_this.putBit = function(bit) {
+var bufIndex = Math.floor(_length / 8);
+if (_buffer.length <= bufIndex) {
+_buffer.push(0);
+}
+if (bit) {
+_buffer[bufIndex] |= (0x80 >>> (_length % 8) );
+}
+_length += 1;
+};
+return _this;
+};
+var qrNumber = function(data) {
+var _mode = QRMode.MODE_NUMBER;
+var _data = data;
+var _this = {};
+_this.getMode = function() {
+return _mode;
+};
+_this.getLength = function(buffer) {
+return _data.length;
+};
+_this.write = function(buffer) {
+var data = _data;
+var i = 0;
+while (i + 2 < data.length) {
+buffer.put(strToNum(data.substring(i, i + 3) ), 10);
+i += 3;
+}
+if (i < data.length) {
+if (data.length - i == 1) {
+buffer.put(strToNum(data.substring(i, i + 1) ), 4);
+} else if (data.length - i == 2) {
+buffer.put(strToNum(data.substring(i, i + 2) ), 7);
+}
+}
+};
+var strToNum = function(s) {
+var num = 0;
+for (var i = 0; i < s.length; i += 1) {
+num = num * 10 + chatToNum(s.charAt(i) );
+}
+return num;
+};
+var chatToNum = function(c) {
+if ('0' <= c && c <= '9') {
+return c.charCodeAt(0) - '0'.charCodeAt(0);
+}
+throw 'illegal char :' + c;
+};
+return _this;
+};
+var qrAlphaNum = function(data) {
+var _mode = QRMode.MODE_ALPHA_NUM;
+var _data = data;
+var _this = {};
+_this.getMode = function() {
+return _mode;
+};
+_this.getLength = function(buffer) {
+return _data.length;
+};
+_this.write = function(buffer) {
+var s = _data;
+var i = 0;
+while (i + 1 < s.length) {
+buffer.put(
+getCode(s.charAt(i) ) * 45 +
+getCode(s.charAt(i + 1) ), 11);
+i += 2;
+}
+if (i < s.length) {
+buffer.put(getCode(s.charAt(i) ), 6);
+}
+};
+var getCode = function(c) {
+if ('0' <= c && c <= '9') {
+return c.charCodeAt(0) - '0'.charCodeAt(0);
+} else if ('A' <= c && c <= 'Z') {
+return c.charCodeAt(0) - 'A'.charCodeAt(0) + 10;
+} else {
+switch (c) {
+case ' ' : return 36;
+case '$' : return 37;
+case '%' : return 38;
+case '*' : return 39;
+case '+' : return 40;
+case '-' : return 41;
+case '.' : return 42;
+case '/' : return 43;
+case ':' : return 44;
+default :
+throw 'illegal char :' + c;
+}
+}
+};
+return _this;
+};
+var qr8BitByte = function(data) {
+var _mode = QRMode.MODE_8BIT_BYTE;
+var _data = data;
+var _bytes = qrcode.stringToBytes(data);
+var _this = {};
+_this.getMode = function() {
+return _mode;
+};
+_this.getLength = function(buffer) {
+return _bytes.length;
+};
+_this.write = function(buffer) {
+for (var i = 0; i < _bytes.length; i += 1) {
+buffer.put(_bytes[i], 8);
+}
+};
+return _this;
+};
+var qrKanji = function(data) {
+var _mode = QRMode.MODE_KANJI;
+var _data = data;
+var stringToBytes = qrcode.stringToBytesFuncs['SJIS'];
+if (!stringToBytes) {
+throw 'sjis not supported.';
+}
+!function(c, code) {
+var test = stringToBytes(c);
+if (test.length != 2 || ( (test[0] << 8) | test[1]) != code) {
+throw 'sjis not supported.';
+}
+}('\u53cb', 0x9746);
+var _bytes = stringToBytes(data);
+var _this = {};
+_this.getMode = function() {
+return _mode;
+};
+_this.getLength = function(buffer) {
+return ~~(_bytes.length / 2);
+};
+_this.write = function(buffer) {
+var data = _bytes;
+var i = 0;
+while (i + 1 < data.length) {
+var c = ( (0xff & data[i]) << 8) | (0xff & data[i + 1]);
+if (0x8140 <= c && c <= 0x9FFC) {
+c -= 0x8140;
+} else if (0xE040 <= c && c <= 0xEBBF) {
+c -= 0xC140;
+} else {
+throw 'illegal char at ' + (i + 1) + '/' + c;
+}
+c = ( (c >>> 8) & 0xff) * 0xC0 + (c & 0xff);
+buffer.put(c, 13);
+i += 2;
+}
+if (i < data.length) {
+throw 'illegal char at ' + (i + 1);
+}
+};
+return _this;
+};
+var byteArrayOutputStream = function() {
+var _bytes = [];
+var _this = {};
+_this.writeByte = function(b) {
+_bytes.push(b & 0xff);
+};
+_this.writeShort = function(i) {
+_this.writeByte(i);
+_this.writeByte(i >>> 8);
+};
+_this.writeBytes = function(b, off, len) {
+off = off || 0;
+len = len || b.length;
+for (var i = 0; i < len; i += 1) {
+_this.writeByte(b[i + off]);
+}
+};
+_this.writeString = function(s) {
+for (var i = 0; i < s.length; i += 1) {
+_this.writeByte(s.charCodeAt(i) );
+}
+};
+_this.toByteArray = function() {
+return _bytes;
+};
+_this.toString = function() {
+var s = '';
+s += '[';
+for (var i = 0; i < _bytes.length; i += 1) {
+if (i > 0) {
+s += ',';
+}
+s += _bytes[i];
+}
+s += ']';
+return s;
+};
+return _this;
+};
+var base64EncodeOutputStream = function() {
+var _buffer = 0;
+var _buflen = 0;
+var _length = 0;
+var _base64 = '';
+var _this = {};
+var writeEncoded = function(b) {
+_base64 += String.fromCharCode(encode(b & 0x3f) );
+};
+var encode = function(n) {
+if (n < 0) {
+} else if (n < 26) {
+return 0x41 + n;
+} else if (n < 52) {
+return 0x61 + (n - 26);
+} else if (n < 62) {
+return 0x30 + (n - 52);
+} else if (n == 62) {
+return 0x2b;
+} else if (n == 63) {
+return 0x2f;
+}
+throw 'n:' + n;
+};
+_this.writeByte = function(n) {
+_buffer = (_buffer << 8) | (n & 0xff);
+_buflen += 8;
+_length += 1;
+while (_buflen >= 6) {
+writeEncoded(_buffer >>> (_buflen - 6) );
+_buflen -= 6;
+}
+};
+_this.flush = function() {
+if (_buflen > 0) {
+writeEncoded(_buffer << (6 - _buflen) );
+_buffer = 0;
+_buflen = 0;
+}
+if (_length % 3 != 0) {
+var padlen = 3 - _length % 3;
+for (var i = 0; i < padlen; i += 1) {
+_base64 += '=';
+}
+}
+};
+_this.toString = function() {
+return _base64;
+};
+return _this;
+};
+var base64DecodeInputStream = function(str) {
+var _str = str;
+var _pos = 0;
+var _buffer = 0;
+var _buflen = 0;
+var _this = {};
+_this.read = function() {
+while (_buflen < 8) {
+if (_pos >= _str.length) {
+if (_buflen == 0) {
+return -1;
+}
+throw 'unexpected end of file./' + _buflen;
+}
+var c = _str.charAt(_pos);
+_pos += 1;
+if (c == '=') {
+_buflen = 0;
+return -1;
+} else if (c.match(/^\s$/) ) {
+continue;
+}
+_buffer = (_buffer << 6) | decode(c.charCodeAt(0) );
+_buflen += 6;
+}
+var n = (_buffer >>> (_buflen - 8) ) & 0xff;
+_buflen -= 8;
+return n;
+};
+var decode = function(c) {
+if (0x41 <= c && c <= 0x5a) {
+return c - 0x41;
+} else if (0x61 <= c && c <= 0x7a) {
+return c - 0x61 + 26;
+} else if (0x30 <= c && c <= 0x39) {
+return c - 0x30 + 52;
+} else if (c == 0x2b) {
+return 62;
+} else if (c == 0x2f) {
+return 63;
+} else {
+throw 'c:' + c;
+}
+};
+return _this;
+};
+var gifImage = function(width, height) {
+var _width = width;
+var _height = height;
+var _data = new Array(width * height);
+var _this = {};
+_this.setPixel = function(x, y, pixel) {
+_data[y * _width + x] = pixel;
+};
+_this.write = function(out) {
+out.writeString('GIF87a');
+out.writeShort(_width);
+out.writeShort(_height);
+out.writeByte(0x80); // 2bit
+out.writeByte(0);
+out.writeByte(0);
+out.writeByte(0x00);
+out.writeByte(0x00);
+out.writeByte(0x00);
+out.writeByte(0xff);
+out.writeByte(0xff);
+out.writeByte(0xff);
+out.writeString(',');
+out.writeShort(0);
+out.writeShort(0);
+out.writeShort(_width);
+out.writeShort(_height);
+out.writeByte(0);
+var lzwMinCodeSize = 2;
+var raster = getLZWRaster(lzwMinCodeSize);
+out.writeByte(lzwMinCodeSize);
+var offset = 0;
+while (raster.length - offset > 255) {
+out.writeByte(255);
+out.writeBytes(raster, offset, 255);
+offset += 255;
+}
+out.writeByte(raster.length - offset);
+out.writeBytes(raster, offset, raster.length - offset);
+out.writeByte(0x00);
+out.writeString(';');
+};
+var bitOutputStream = function(out) {
+var _out = out;
+var _bitLength = 0;
+var _bitBuffer = 0;
+var _this = {};
+_this.write = function(data, length) {
+if ( (data >>> length) != 0) {
+throw 'length over';
+}
+while (_bitLength + length >= 8) {
+_out.writeByte(0xff & ( (data << _bitLength) | _bitBuffer) );
+length -= (8 - _bitLength);
+data >>>= (8 - _bitLength);
+_bitBuffer = 0;
+_bitLength = 0;
+}
+_bitBuffer = (data << _bitLength) | _bitBuffer;
+_bitLength = _bitLength + length;
+};
+_this.flush = function() {
+if (_bitLength > 0) {
+_out.writeByte(_bitBuffer);
+}
+};
+return _this;
+};
+var getLZWRaster = function(lzwMinCodeSize) {
+var clearCode = 1 << lzwMinCodeSize;
+var endCode = (1 << lzwMinCodeSize) + 1;
+var bitLength = lzwMinCodeSize + 1;
+var table = lzwTable();
+for (var i = 0; i < clearCode; i += 1) {
+table.add(String.fromCharCode(i) );
+}
+table.add(String.fromCharCode(clearCode) );
+table.add(String.fromCharCode(endCode) );
+var byteOut = byteArrayOutputStream();
+var bitOut = bitOutputStream(byteOut);
+bitOut.write(clearCode, bitLength);
+var dataIndex = 0;
+var s = String.fromCharCode(_data[dataIndex]);
+dataIndex += 1;
+while (dataIndex < _data.length) {
+var c = String.fromCharCode(_data[dataIndex]);
+dataIndex += 1;
+if (table.contains(s + c) ) {
+s = s + c;
+} else {
+bitOut.write(table.indexOf(s), bitLength);
+if (table.size() < 0xfff) {
+if (table.size() == (1 << bitLength) ) {
+bitLength += 1;
+}
+table.add(s + c);
+}
+s = c;
+}
+}
+bitOut.write(table.indexOf(s), bitLength);
+bitOut.write(endCode, bitLength);
+bitOut.flush();
+return byteOut.toByteArray();
+};
+var lzwTable = function() {
+var _map = {};
+var _size = 0;
+var _this = {};
+_this.add = function(key) {
+if (_this.contains(key) ) {
+throw 'dup key:' + key;
+}
+_map[key] = _size;
+_size += 1;
+};
+_this.size = function() {
+return _size;
+};
+_this.indexOf = function(key) {
+return _map[key];
+};
+_this.contains = function(key) {
+return typeof _map[key] != 'undefined';
+};
+return _this;
+};
+return _this;
+};
+var createDataURL = function(width, height, getPixel) {
+var gif = gifImage(width, height);
+for (var y = 0; y < height; y += 1) {
+for (var x = 0; x < width; x += 1) {
+gif.setPixel(x, y, getPixel(x, y) );
+}
+}
+var b = byteArrayOutputStream();
+gif.write(b);
+var base64 = base64EncodeOutputStream();
+var bytes = b.toByteArray();
+for (var i = 0; i < bytes.length; i += 1) {
+base64.writeByte(bytes[i]);
+}
+base64.flush();
+return 'data:image/gif;base64,' + base64;
+};
+return qrcode;
+}();
+!function() {
+qrcode.stringToBytesFuncs['UTF-8'] = function(s) {
+function toUTF8Array(str) {
+var utf8 = [];
+for (var i=0; i < str.length; i++) {
+var charcode = str.charCodeAt(i);
+if (charcode < 0x80) utf8.push(charcode);
+else if (charcode < 0x800) {
+utf8.push(0xc0 | (charcode >> 6),
+0x80 | (charcode & 0x3f));
+}
+else if (charcode < 0xd800 || charcode >= 0xe000) {
+utf8.push(0xe0 | (charcode >> 12),
+0x80 | ((charcode>>6) & 0x3f),
+0x80 | (charcode & 0x3f));
+}
+else {
+i++;
+charcode = 0x10000 + (((charcode & 0x3ff)<<10)
+| (str.charCodeAt(i) & 0x3ff));
+utf8.push(0xf0 | (charcode >>18),
+0x80 | ((charcode>>12) & 0x3f),
+0x80 | ((charcode>>6) & 0x3f),
+0x80 | (charcode & 0x3f));
+}
+}
+return utf8;
+}
+return toUTF8Array(s);
+};
+}();
+
+return qrcode})();
+/* ---- account: server ---- */
+const AC_E={EMAIL_EXISTS:'This email already has an account. Sign in instead.',INVALID_LOGIN_CREDENTIALS:'Email or password is wrong.',INVALID_PASSWORD:'Email or password is wrong.',EMAIL_NOT_FOUND:'Email or password is wrong.',INVALID_EMAIL:'This is not a valid email.',WEAK_PASSWORD:'Use at least 8 characters for the password.',USER_DISABLED:'This account is closed.',TOO_MANY_ATTEMPTS_TRY_LATER:'Too many tries. Wait a few minutes.',CREDENTIAL_TOO_OLD_LOGIN_AGAIN:'Sign in again first, then delete the account.'};
+let acTok=null,acBusy=false,acMsg='',acErr='',acMode='new',acView='',acWhy='',acPl='ultimate',acLen='y',acCk=null;
+async function acCall(u,o={}){const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);try{let r;try{r=await fetch(u,{...o,signal:c.signal,credentials:'omit'})}catch(e){const x=new Error('The login server cannot be reached. Check the internet and try again.');x.net=true;throw x}const j=await r.json().catch(()=>({}));if(!r.ok){const m=String(j.error?.message||j[0]?.error?.message||r.status),k=m.split(/[ :]/)[0],x=new Error(AC_E[k]||'The server answered: '+m.slice(0,90));x.k=k;x.st=j.error?.status||j[0]?.error?.status;x.net=r.status>=500;throw x}return j}finally{clearTimeout(t)}}
+const acAuth=(m,b)=>acCall(ACF.au+m+'?key='+ACF.key,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}),
+acDoc=p=>`projects/${ACF.pid}/databases/(default)/documents/${p}`,
+acFs=async(m,b)=>acCall(ACF.fs+`projects/${ACF.pid}/databases/(default)/documents${m}`,{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer '+await acId()},body:JSON.stringify(b)});
+function acTake(j){acTok={t:j.idToken||j.id_token,x:Date.now()+(+(j.expiresIn||j.expires_in)-120)*1e3};acS.rt=j.refreshToken||j.refresh_token}
+async function acId(fresh){const me=acS;if(!fresh&&acTok&&Date.now()<acTok.x)return acTok.t;if(!acS.rt)throw new Error('Sign in first.');try{const j=await acCall(ACF.tk+'?key='+ACF.key,{method:'POST',body:new URLSearchParams({grant_type:'refresh_token',refresh_token:me.rt})});acSame(me);acTake(j)}catch(e){if(acS.em===me.em){if(/USER_NOT_FOUND|USER_DISABLED/.test(e.k||''))acOut('Please sign in again.');else if(/TOKEN_EXPIRED|INVALID_REFRESH_TOKEN/.test(e.k||'')){acS.rt='';acTok=null;acSave();acUI()}}throw e}acSave();return acTok.t}
+/* a record only the server can date: the app never sends the time itself */
+const acNew=(path,f,when)=>acFs(':commit',{writes:[{update:{name:acDoc(path),fields:f},updateTransforms:[{fieldPath:when,setToServerValue:'REQUEST_TIME'}],currentDocument:{exists:false}}]}),
+acKey=()=>[...crypto.getRandomValues(new Uint8Array(12))].map(x=>x.toString(36).padStart(2,'0')).join('');
+/* an answer for an account that was signed out in the meantime is thrown away */
+function acSame(me){if(acS.em!==me.em||!acS.rt)throw new Error('Signed out.')}
+async function acSync(){const me=acS,P=['people/','plans/'].map(x=>acDoc(x+acS.em)),get=async()=>{const r=await acFs(':batchGet',{documents:P}),o={t:+new Date(r[0].readTime)};for(const x of r)if(x.found)o[x.found.name.includes('/people/')?'p':'q']=x.found.fields;return o};
+ if(!acS.ok){const u=(await acAuth('lookup',{idToken:await acId()})).users[0];if(!u.emailVerified)return false;await acId(true);acSame(me);acS.ok=1}
+ let r=await get();if(!r.p){try{await acNew('people/'+acS.em,{},'start')}catch(e){if(!/ALREADY_EXISTS|ABORTED|PERMISSION_DENIED|FAILED_PRECONDITION/.test(e.st||''))throw e}r=await get()}
+ acSame(me);acS.start=r.p?+new Date(r.p.start.timestampValue):0;acS.plan=r.q?.plan?.stringValue||'';acS.until=r.q?.until?+new Date(r.q.until.timestampValue):0;acS.chk=acS.seen=r.t;acS.dt=r.t-Date.now();acSave();acTick();return true}
+function acOut(m){const g=acS.g;acS={g};acTok=null;acSave();acErr=m||'';acMode='in';acView='';acTick();acUI()}
+/* ---- account: what is open ---- */
+const acBotLv=()=>bot.where!=='paper'||bot.strat!=='ema'?2:1;
+/* The plan ended while the bot runs: no new trades, but every open trade keeps its stop and target until it is closed. */
+let acHold=0,acAsk=-1e9;
+/* Over is only what the server said, or a device that could not ask for 7 days and then not for half an hour more. Until then the bot waits, it does not stop. */
+const acAt=t=>Math.max(acS.start&&t<acTry()?2:0,acPaid(t)),acOver=()=>!acS.ok||acS.chk&&acAt(acS.chk)<acBotLv()||acNow()-(acS.chk||0)>AC_OFF*AC_D&&acHold&&performance.now()-acHold>18e5,acWait=()=>!!ACF.key&&acLv()<acBotLv();
+function acTick(){if(!ACF.key)return;const c=acLv();if(acS.rt){const t=acNow();if(t-(acS.seen||0)>6e5){acS.seen=t;acSave()}}if(c!==acC){acC=c;dirty=true;cache.key='';try{libUI?.()}catch(e){}splitUI();acLook();acUI()}if(acS.g&&!acS.ok&&!acGrace()&&!acS.gx){acS.gx=1;acS.nl=0;acSave();acUI()}if(bot.on&&c<acBotLv()){if(acOver()){const x='Your plan does not cover this any more, so the bot opens no new trades. Open trades are still watched.';botStop(x);autoUI();tell('Auto trade stopped. '+x,0,'t')}else{const n=performance.now();if(!acHold)acHold=n;if(acS.rt&&n-acAsk>6e4){acAsk=n;acSync().catch(()=>{})}}}else acHold=0;if(c<2&&pn.see)piOff()}
+function acNeed(l,what){if(acC>=l)return false;if(acGuest())return gsAsk(what);acWhy=what;acView='plan';acPl=l===1?'pro':'ultimate';acErr=acMsg='';acUI();return true}
+const AC_T=[['#mx-b,#mx-o,[data-p=mx]',1,'The multi chart'],['[data-p=flow]',1,'Order flow'],['[data-sp2]:not([data-sp2=""])',1,'The second chart'],['#pi-b,#pi-go,#pi-p,#pi-f,#pn-many,#pn-see,#pn-f,#pn-ck,[data-pil],#b-cs',2,'Using your own scripts'],['#pn-go',()=>!pnRun&&2,'Testing your own scripts'],['#k-go,#k-cb,#q-cam,#q-pic',()=>bot.open.some(o=>o.where&&o.where!=='paper')?0:2,'Connecting Binance'],['#p-markets [data-s=y]',1,'The coin screener'],['#p-markets [data-s=x]',2,'The S23-R signals'],['#mt-b,#mt-s,#mt-ago',()=>$('mt-w').querySelector('[data-v=x]')?.getAttribute('aria-pressed')==='true'?2:0,'Real orders'],['#b-go',()=>bot.on?0:$('b-w').value!=='paper'||$('b-s').value!=='ema'?2:1,'This auto trade'],['#b-bt',()=>acBtLv(),'This backtest'],['#al-add',()=>st.alerts.length>=3?1:0,'More than 3 alerts'],['#inds [data-n]',e=>has(e.dataset.n)?0:AC_IN[e.dataset.n]||0,'This indicator'],['#zx-b,#sm-b,#t4-b,#so-b,#ph-b,#fv-b,#s3-b,#s9-b',2,'This indicator']];
+const acBtLv=()=>$('t-st').value!=='ema'||+$('b-d').value>730?2:1;
+document.addEventListener('click',e=>{if(!ACF.key||acC>1||!(e.target instanceof Element)||e.target.closest('#acc'))return;for(const[s,l,n]of AC_T){const b=e.target.closest(s);if(!b)continue;const v=typeof l==='function'?l(b):l;if(v&&acC<v){e.preventDefault();e.stopImmediatePropagation();acNeed(v,n);return}}},true);
+document.addEventListener('change',e=>{if(!ACF.key||acC>1)return;if((e.target.id==='b-d'||e.target.id==='pn-d')&&+e.target.value>730&&acC<2){e.target.value='730';acNeed(2,'A backtest longer than 2 years')}},true);
+/* the same doors for shortcuts and for code that does not go through a button */
+{const w=(f,l,n)=>(...a)=>acNeed(l,n)?undefined:f(...a);mxOpen=w(mxOpen,1,'The multi chart');libAdd=w(libAdd,1,'The indicator library');piAdd=w(piAdd,2,'Using your own scripts');piShow=w(piShow,2,'Using your own scripts');
+ const b0=begin;begin=()=>{if(acNeed(acBotLv(),'This auto trade'))return;if(!has('bot'))onPut('bot');b0()}}
+function acLook(){for(const b of document.querySelectorAll('#inds [data-n]'))b.classList.toggle('lk',!acIn(b.dataset.n));const B=document.body.classList;B.toggle('ac0',acC<1);B.toggle('ac1',acC<2)}
+/* ---- account: what you see ---- */
+const AC_P={pro:{n:'Pro',m:99,y:899,f:['Order flow, heatmap, funding and open interest','Indicator library, multi chart, second chart','Coin screener, more alerts and layouts','EMA cross backtest, up to 2 years','Auto trade with paper money, EMA cross']},ultimate:{n:'Ultimate',m:199,y:1499,f:['Everything in Pro','The whole SMC folder','S23-R, Photon, S19 and every other Sohlex strategy','Your own Pine scripts','Backtests up to 4 years','Binance connection and real auto trade']}};
+const acE=document.createElement('div');acE.id='acc';acE.hidden=true;acE.setAttribute('role','dialog');acE.setAttribute('aria-modal','true');acE.setAttribute('aria-label','Account');document.body.append(acE);
+const acCard=document.createElement('div');acCard.className='card';acCard.id='acard';if(ACF.key)$('p-tools').prepend(acCard);
+const rs=n=>'₹'+n.toLocaleString('en-IN'),acDt=t=>new Date(t).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}),acLeft=t=>{const d=Math.ceil((t-acNow())/AC_D);return d<=1?'1 day left':d+' days left'},
+acNote=()=>`<p class="ace" role="alert"${acErr?'':' hidden'}>${esc(acErr)}</p><p class="acm" role="status"${acMsg?'':' hidden'}>${esc(acMsg)}</p>`;
+function acStat(){const p=acPaid(),t=acS.start&&acNow()<acTry();if(acS.chk&&acNow()-acS.chk>AC_OFF*AC_D)return['Not checked','Connect to the internet once, so the app can read your plan.'];return p===2||p===1&&!t?[AC_N[p],'Until '+acDt(acS.until)]:t?['Ultimate, free trial',acLeft(acTry())+', until '+acDt(acTry())]:['Free',acS.start?'Your free trial has ended.':'']}
+const acPay=()=>{const p=AC_P[acPl],n=p[acLen];return{n,u:`upi://pay?pa=${encodeURIComponent(ACF.upi||'')}&pn=${encodeURIComponent(ACF.upn||'Sohlex')}&am=${n}&cu=INR&tn=${encodeURIComponent('Sohlex '+p.n+(acLen==='y'?' 1 year':' 1 month'))}`}},
+acQr=t=>{const q=qrcode(0,'M');q.addData(t);q.make();const n=q.getModuleCount();let d='';for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(q.isDark(y,x))d+=`M${x+4} ${y+4}h1v1h-1z`;return`<svg class="acq" viewBox="0 0 ${n+8} ${n+8}" role="img" aria-label="QR code for the payment"><rect width="100%" height="100%" fill="#fff"/><path d="${d}" fill="#000"/></svg>`};
+function acHtml(){const L='<div class="ach"><i class="aclg"></i><b>Sohlex</b></div>',X='<button class="acx" data-ac="close" aria-label="Close">×</button>',dis=acBusy?' disabled':'';
+ if(acView==='plan'||acView==='pay'){const Y=acLen==='y';if(acView==='pay'){const p=AC_P[acPl],q=acPay();return`${X}<h2>${p.n}, ${Y?'1 year':'1 month'}: ${rs(q.n)}</h2>${ACF.upi?`<p>${DESK?'Scan with any UPI app, or pay to the UPI ID below.':'Copy the UPI ID and pay in your UPI app. Or scan the code from another phone.'}</p>${acQr(q.u)}<div class="acu"><code>${esc(ACF.upi)}</code><button data-ac="copy">Copy</button></div><label>UPI reference number of the payment<input id="ac-ref" inputmode="numeric" maxlength="40" autocomplete="off" placeholder="12 digits, in the payment details"></label>${acNote()}<button class="wide go" data-ac="paid"${dis}>I have paid</button><p class="m">The payment is checked by a person. Your plan starts after that and then shows here.</p>`:`${acNote()}<p>Payments open soon. Send a message in Tools if you want the plan now.</p>`}<button class="wide" data-ac="plan">Back to the plans</button>`}
+  const s=acStat();return`${X}<h2>${acWhy?esc(acWhy)+' is part of '+(acPl==='pro'&&acWhy?'Pro':AC_P[acPl].n):'Choose your plan'}</h2><p class="m">Now: ${s[0]}. ${s[1]}</p><div class="thb acs" role="group" aria-label="How long"><button data-al="m" aria-pressed="${!Y}">Monthly</button><button data-al="y" aria-pressed="${Y}">Yearly</button></div><div class="acp">${Object.entries(AC_P).map(([k,p])=>`<section class="${k===acPl?'on':''}"><h3>${p.n}</h3><p class="acpr">${Y?`<s>${rs(p.m*12)}</s> `:''}<b>${rs(p[acLen])}</b> ${Y?'a year':'a month'}</p>${Y?`<p class="acsv">${Math.round((1-p.y/p.m/12)*100)}% less than 12 single months</p>`:''}<ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><button class="wide${k==='ultimate'?' go':''}" data-ab="${k}">Choose ${p.n}</button></section>`).join('')}</div>${acNote()}<p class="m">Free stays free: clean chart, bar replay, drawing tools, EMA, RSI, MACD, Bollinger Bands, 3 alerts and paper trading by hand. Plans do not renew by themselves. No plan promises a profit.</p>`}
+ if(acS.rt&&!acS.ok)return`${L}${X}<h2>Confirm your email</h2><p>We sent a link to <b>${esc(acS.em)}</b>. Open it, then come back here. Look in the spam folder too.</p>${acNote()}<button class="wide go" data-ac="ver"${dis}>I have confirmed it</button><button class="wide" data-ac="again"${dis}>Send the link again</button><button class="aclk" data-ac="out">Use another email</button>`;
+ const N=acMode==='new',F=acMode==='pw';return`${X}${L}<h2>${F?'New password':N?acWhy?esc(acWhy)+' needs an account':'15 days of everything, free':'Welcome back'}</h2><p>${F?'We send you a link to set a new password.':N?acWhy==='A second indicator'?'Guests can use one indicator at a time. Create a free account for more, and Ultimate opens for 15 days. No payment details are needed.':'Create an account and Ultimate opens for 15 days. No payment details are needed.':'Sign in to open your plan.'}</p><form id="ac-f"><label>Email<input id="ac-e" type="email" autocomplete="email" autocapitalize="off" spellcheck="false" required value="${esc(acS.le||'')}"></label>${F?'':`<label>Password<input id="ac-p" type="password" autocomplete="${N?'new':'current'}-password" minlength="${N?8:1}"${N?' placeholder="At least 8 characters"':''} required></label>`}${acNote()}<button class="wide go"${dis}>${acBusy?'One moment':F?'Send the link':N?'Create account':'Sign in'}</button></form><button class="aclk" data-am="${N?'in':'new'}">${N?'I already have an account':'Create a new account'}</button>${N||F?'':'<button class="aclk" data-am="pw">Forgot the password</button>'}${acWhy||F?'':'<button class="wide" data-ac="close" style="margin-top:10px">Continue as guest</button><p class="m">As a guest you get the chart with one indicator, bar replay and paper trading.</p>'}<p class="m">This is a new account for Sohlex only. Never type a Binance password here. <a href="privacy.html" target="_blank" rel="noopener">Privacy</a> and <a href="terms.html" target="_blank" rel="noopener">terms</a></p>`}
+function acUI(){if(!ACF.key||BG)return;const need=!acView&&!acS.ok&&!acS.nl,show=need||!!acView,e=$('ac-e')?.value,p=$('ac-p')?.value,q=$('ac-ref')?.value,nt=$('ac-n')?.value;acE.hidden=!show;if(show){acE.innerHTML=`<div class="acb${acView==='plan'?' w':''}">${acHtml()}</div>`;if(e!==undefined&&$('ac-e'))$('ac-e').value=e;if(p!==undefined&&$('ac-p'))$('ac-p').value=p;if(q!==undefined&&$('ac-ref'))$('ac-ref').value=q}
+ const s=acStat();html('acard',acS.ok?`<h2>${s[0]}</h2><p class="m" style="margin:0">${s[1]}</p><p class="m">${esc(acS.em)}</p>${acS.rt?'':'<p class="ace">Your password was changed or the login ran out. Sign in again within 7 days of the last check.</p><button class="wide go" data-ac="relog">Sign in again</button>'}<div class="row"><button class="go" data-ac="plans" style="flex:1">See plans</button><button data-ac="sync" style="flex:1"${acBusy?' disabled':''}>Check again</button></div><details class="pd"><summary>Send a message</summary><label>What is missing, or what does not work?<textarea id="ac-n" rows="4" maxlength="2000" placeholder="Never write keys or passwords here"></textarea></label><button class="wide" data-ac="note">Send</button></details><details class="pd"><summary>Sign out or delete the account</summary><p class="m">Signing out keeps your charts on this device. Deleting removes the login. The day your trial began is kept, so a trial can be used only once.</p><div class="row"><button data-ac="out" style="flex:1">Sign out</button><button data-ac="del" style="flex:1">Delete account</button></div></details>${acView?'':acNote()}`:`<h2>Account</h2><p class="m">${acGrace()?'You used Sohlex before there were accounts, so everything stays open until '+acDt(acS.g+3*AC_D)+'. Create an account before that day.':''}</p>${acGuest()?'<p class="m">You are a guest: one indicator at a time, and everything stays on this device. With a free account you get more indicators, your drawings on every device, and Ultimate for 15 days.</p>':''}<button class="wide go" data-ac="login">Create account or sign in</button>`);if(nt&&$('ac-n')&&!$('ac-n').value&&!acMsg){$('ac-n').value=nt;$('ac-n').closest('details').open=true}}
+async function acDo(f){if(acBusy)return;acBusy=true;acErr=acMsg='';acUI();try{await f()}catch(e){acErr=e.message}acBusy=false;acUI()}
+async function acAct(a){if(a!=='del'||Date.now()-(acAct.at||0)>8e3)acAct.sure='';if(a==='relog'){acS.le=acS.em;acMode='in';acErr=acMsg='';acView='login';return acUI()}if(a==='close'){acView='';acWhy=acErr=acMsg='';if(!acS.ok){acS.nl=1;acSave()}return acUI()}if(a==='login'){acWhy='';acMode='new';acView='login';return acUI()}if(a==='plans'||a==='plan'){if(a==='plans')acWhy='';acErr=acMsg='';acView='plan';return acUI()}
+ if(a==='copy'){try{await navigator.clipboard.writeText(ACF.upi);acMsg='Copied'}catch(e){acMsg='Hold your finger on the ID to copy it'}return acUI()}
+ if(a==='out'){if(acS.ok&&(bot.on||bot.open.length)){acErr=bot.on?'Stop auto trade first.':'Close the open trades first.';return acUI()}return acOut()}
+ if(a==='ver')return acDo(async()=>{if(!await acSync())acErr='Not confirmed yet. Tap the link in the email first.';else{status('Welcome. Ultimate is open for 15 days');acGo()}});
+ if(a==='again')return acDo(async()=>{await acAuth('sendOobCode',{requestType:'VERIFY_EMAIL',idToken:await acId()});acMsg='Sent again.'});
+ if(a==='sync')return acDo(async()=>{await acSync();acMsg='Your plan is up to date.'});
+ if(a==='paid'){const r=$('ac-ref').value.replace(/\s/g,'');if(!/^[A-Za-z0-9]{6,40}$/.test(r)){acErr='Enter the reference number of the payment.';return acUI()}return acDo(async()=>{const s=v=>({stringValue:v});await acNew('pays/'+r.toUpperCase(),{email:s(acS.em),plan:s(acPl),len:s(acLen),ref:s(r)},'at').catch(e=>{throw/ALREADY_EXISTS|PERMISSION_DENIED|FAILED_PRECONDITION/.test(e.st||'')?new Error('This reference number was already sent.'):e});acMsg='Thank you. The payment is being checked.'})}
+ if(a==='note'){const t=$('ac-n').value.trim();if(!t){acErr='Write a message first.';return acUI()}return acDo(async()=>{const s=v=>({stringValue:v});await acNew('notes/'+acKey(),{email:s(acS.em),text:s(t),ver:s('12.5')},'at');acMsg='Thank you. Your message was sent.'})}
+ if(a==='del'){if(bot.on||bot.open.length){acErr='Stop auto trade and close the open trades first.';return acUI()}if(acAct.sure!==acS.em){acAct.sure=acS.em;acAct.at=Date.now();acErr='Press Delete account once more to delete it for good.';return acUI()}return acDo(async()=>{await acFs(':commit',{writes:[{delete:acDoc('sync/'+acS.em)}]});await acAuth('delete',{idToken:await acId()});acAct.sure='';acOut('The account is deleted.')})}}
+const acClick=e=>{const d=e.target.closest('button')?.dataset;if(!d)return;if(d.ac)acAct(d.ac);else if(d.al){acLen=d.al;acUI()}else if(d.ab){acPl=d.ab;acView='pay';acErr=acMsg='';acUI()}else if(d.am){acMode=d.am;acErr=acMsg='';acUI()}};acE.onclick=acClick;acCard.onclick=acClick;
+acE.addEventListener('submit',e=>{e.preventDefault();const em=$('ac-e').value.trim().toLowerCase(),pw=$('ac-p')?.value;acS.le=em;if(acMode==='new'&&/\+.*@/.test(em)){acErr='Use your email without a + part.';return acUI()}acDo(async()=>{if(acMode==='pw'){await acAuth('sendOobCode',{requestType:'PASSWORD_RESET',email:em}).catch(x=>{if(x.k!=='EMAIL_NOT_FOUND')throw x});acMode='in';acMsg='If this email has an account, the link is on its way.';return}
+ if(acMode==='new'&&pw.length<8)throw new Error(AC_E.WEAK_PASSWORD);const B={email:em,password:pw,returnSecureToken:true},j=await(acMode==='new'?acAuth('signUp',B).catch(x=>{if(x.k!=='EMAIL_EXISTS')throw x;acMode='in';return acAuth('signInWithPassword',B)}):acAuth('signInWithPassword',B));acTake(j);{const n=String(j.email||em).toLowerCase();if(acS.em!==n){if(acS.em)acS={g:acS.g,le:acS.le,rt:acS.rt};acS.em=n;acS.ok=0}}if(acView==='login'){acView='';acWhy='';acS.nl=0}acSave();$('ac-p').value='';if(acMode==='new')await acAuth('sendOobCode',{requestType:'VERIFY_EMAIL',idToken:j.idToken});else if(await acSync())acGo()})});
+acE.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Escape'&&acView)acAct('close')});{const h=window.hcBack;window.hcBack=()=>{if(!acE.hidden&&true){acAct('close');return true}return h?.()}}
+/* the website opens a plan or the login directly: #plan-ultimate-y, #login */
+const acGo=()=>{const m=/^#plan-(pro|ultimate)-(m|y)$/.exec(location.hash);if(m){acPl=m[1];acLen=m[2];if(acS.ok)acView='pay';else acS.nl=0}else if(location.hash==='#login'){acS.nl=0;acMode='in'}else return;if(acS.ok||!m)window.history.replaceState(null,'',location.pathname+location.search);acUI()};addEventListener('hashchange',acGo);
+if(ACF.key){acLook();acUI();acGo();const go=()=>{if(acS.rt&&acS.ok&&(!acCk||Date.now()-acCk>36e5*(acC<2?1:6))){acCk=Date.now();acSync().then(()=>{if(!acView)acUI()}).catch(e=>{if(e.net)acCk=Date.now()-36e5*6+3e5})}};setTimeout(go,BG?4000:800);const ld=()=>{if(acBusy)return;try{const o=JSON.parse(localStorage.sxacc||'{}');if(o.rt!==acS.rt||o.chk>(acS.chk||0)){acS=o;acTok=null;acUI()}}catch(x){}};setInterval(()=>{ld();acTick();go()},2e4);document.addEventListener('visibilitychange',()=>{if(!document.hidden){acTick();go()}});addEventListener('storage',e=>{if(e.key==='sxacc'){try{acS=JSON.parse(localStorage.sxacc)||{}}catch(x){}acTick();acUI()}})}
+/* ALERT ON A LINE: the level moves with the line, as on the big chart sites. The alert follows the drawing when it is moved and goes when it is deleted. */
+const lnOk=d=>['trend','ray','ext','arrow','h'].includes(d?.k)&&d.pts.length>=(d.k==='h'?1:2);
+{const b=document.createElement('button');b.id='db-a';b.textContent='Alert';b.hidden=true;$('db-l').after(b);const o=dBar;dBar=()=>{o();b.hidden=!!tool||!lnOk(pk)||demo;if(!b.hidden)b.setAttribute('aria-pressed',st.alerts.some(a=>a.k==='l'&&a.ai===pk.ai&&pk.ai))};
+ b.onclick=e=>{e.stopPropagation();if(!pk)return;const i=pk.ai?st.alerts.findIndex(a=>a.k==='l'&&a.ai===pk.ai):-1;if(i>=0){st.alerts.splice(i,1);status('Alert on this line removed')}else{if(ACF.key&&st.alerts.length>=3&&acNeed(1,'More than 3 alerts'))return;const n=Date.now()+(skew||0),p=pk.pts.slice(0,2).map(({t,p})=>({t,p})),v=lnAt({pts:p},n);if(!(last>0)||!(v>0))return status('Wait for a live price');pk.ai=acKey().slice(0,8);st.alerts.push({k:'l',v,ai:pk.ai,pts:p,sym:st.sym,side:v>last?1:-1,at:n,tf:st.tf});alAdded();status('Alert is on: it tells you when the price reaches this line')}save();listAlerts();dBar();dirty=true}}
+setInterval(()=>{if(BG||!st.alerts.some(a=>a.k==='l'))return;let ch=false;st.alerts=st.alerts.filter(a=>{if(a.k!=='l')return true;const d=(st.draws[a.sym]||[]).find(d=>d.ai===a.ai);if(!d){ch=true;return false}const p=d.pts.slice(0,2).map(({t,p})=>({t,p}));if(JSON.stringify(p)!==JSON.stringify(a.pts)){const n=Date.now()+(skew||0);a.pts=p;a.at=n;delete a.seen;if(a.sym===st.sym&&last>0)a.side=lnAt(a,n)>last?1:-1;ch=true}return true});if(ch){save();listAlerts()}},2000);
+/* SAVED LAYOUTS: indicators with their settings, timeframe, candle type and colours under one name */
+const LAYK=['cmp','on','hid','lib','ics','type','look','lookW','ahead','sm','t4','so','ph','fv','s23','s19','zx'];
+const layE=document.createElement('div');layE.id='lay';$('l-q').before(layE);
+function layUI(){html('lay',`<h3>My layouts</h3><div class="chips">${st.lay.map((x,i)=>`<span class="lyc"><button data-ly="${i}">${esc(x.n)}</button><button data-lx1="${i}" aria-label="Delete layout ${esc(x.n)}">×</button></span>`).join('')}<button id="ly-s">Save this chart</button></div><form id="ly-f" hidden><input id="ly-n" maxlength="24" placeholder="Name of the layout" aria-label="Name of the layout" autocomplete="off"><button class="go">Save</button></form>`)}
+function layGo(i){const x=st.lay[i];if(!x)return;for(const k of LAYK)if(x.s[k]!==undefined)st[k]=structuredClone(x.s[k]);st.lib=st.lib.filter(q=>LIB[q.id]);fvLoad();$('type').value=st.type;$('ty').textContent=TYPES[st.type];for(const b of $('inds').querySelectorAll('[data-n]'))b.setAttribute('aria-pressed',has(b.dataset.n));if(x.tf!==st.tf)setTf(x.tf);cache.key='';try{libUI()}catch(e){}lookSet();acLook();botPanel();save();dirty=true;status(`Layout ${x.n} is on`)}
+layE.addEventListener('click',e=>{const d=e.target.dataset;if(e.target.id==='ly-s'){if(ACF.key&&st.lay.length>=2&&acNeed(1,'More than 2 layouts'))return;if(st.lay.length>=20)return status('20 layouts are saved. Delete one first.');$('ly-f').hidden=false;$('ly-n').focus()}else if(d.ly)layGo(+d.ly);else if(d.lx1){const x=st.lay.splice(+d.lx1,1)[0];save();layUI();status(`Layout ${x.n} deleted`)}});
+layE.addEventListener('submit',e=>{e.preventDefault();const n=$('ly-n').value.trim();if(!n)return;const x={n,tf:st.tf,s:structuredClone(Object.fromEntries(LAYK.map(k=>[k,st[k]])))},i=st.lay.findIndex(y=>y.n===n);if(i>=0)st.lay[i]=x;else st.lay.push(x);save();layUI();status(`Layout ${n} saved`)});layUI();
+/* MONTH CALENDAR in the journal */
+let calM=0;const calE=document.createElement('div');calE.className='card';calE.id='jcal';$('j-s').closest('.card').after(calE);
+function calUI(){const d=new Date();d.setDate(1);d.setHours(0,0,0,0);d.setMonth(d.getMonth()+calM);const m=d.getMonth(),D={};for(const x of jnAll())if(!x.op){const t=new Date(x.t);if(t.getMonth()===m&&t.getFullYear()===d.getFullYear()){const q=D[t.getDate()]??={v:0,n:0,w:0};q.v+=x.v;q.n++;q.w+=x.v>0}}
+ const n=new Date(d.getFullYear(),m+1,0).getDate(),o=(d.getDay()+6)%7,L=Object.values(D),mx=Math.max(1e-9,...L.map(x=>Math.abs(x.v))),sh=v=>Math.abs(v)>=1e4?(v/1e3).toFixed(0)+'k':Math.abs(v)>=100?v.toFixed(0):v.toFixed(1),g=L.filter(x=>x.v>0).length;
+ html('jcal',`<div class="jhd"><h2>${d.toLocaleDateString('en-GB',{month:'long',year:'numeric'})}</h2><div class="chips"><button data-cm="-1" aria-label="Month before">‹</button><button data-cm="1" aria-label="Next month"${calM>=0?' disabled':''}>›</button></div></div><div class="cal">${['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].map(x=>`<small>${x}</small>`).join('')}${'<i></i>'.repeat(o)}${Array.from({length:n},(_,i)=>{const q=D[i+1];return q?`<div class="${q.v<0?'cs':'cb'}" style="--k:${(14+Math.abs(q.v)/mx*34).toFixed(0)}%" title="${q.n} trades, ${q.w} won"><span>${i+1}</span><b>${q.v>0?'+':''}${sh(q.v)}</b></div>`:`<div><span>${i+1}</span></div>`}).join('')}</div><p class="m">${L.length?`${g} of ${L.length} trading days were green.`:'No closed trades in this month.'}</p>`)}
+calE.onclick=e=>{const c=e.target.dataset.cm;if(c){calM=Math.min(0,calM+ +c);calUI()}};{const o=jnUI;jnUI=()=>{o();if(!BG&&!$('p-auto').hidden&&aView==='j')calUI()}}
+/* FUTURES DATA: funding, open interest, long and short accounts. Public numbers of Binance */
+const fdE=document.createElement('div');fdE.id='fd';$('q-flow').prepend(fdE);let fdK='',fdT=0,fdB=false;
+const fdL=(a,c)=>{const lo=Math.min(...a),hi=Math.max(...a),y=v=>(21-(v-lo)/(hi-lo||1)*18).toFixed(1);return a.length>1?`<svg viewBox="0 0 90 24" preserveAspectRatio="none" aria-hidden="true"><path d="M${a.map((v,i)=>(i/(a.length-1)*90).toFixed(1)+' '+y(v)).join('L')}" stroke="var(--${c})"/></svg>`:''};
+async function fdTick(){if(BG||document.hidden||panel!=='flow'||demo||isY(st.sym)||fdB||fdK===st.sym&&Date.now()-fdT<6e4)return;fdB=true;const s=st.sym,q=encodeURIComponent(s),G=p=>http(LIVE+p).catch(()=>null);if(fdK!==s)html('fd','<p class="m">Reading futures data</p>');
+ try{const[f,o,l]=await Promise.all([G(`/fapi/v1/premiumIndex?symbol=${q}`),G(`/futures/data/openInterestHist?symbol=${q}&period=1h&limit=25`),G(`/futures/data/globalLongShortAccountRatio?symbol=${q}&period=1h&limit=25`)]);if(st.sym!==s)return;const R=[];
+ if(f&&isFinite(f.lastFundingRate)){const r=f.lastFundingRate*100,h=Math.max(0,f.nextFundingTime-Date.now()-(skew||0));R.push(['Funding',`${r>0?'+':''}${r.toFixed(4)}%`,`${r>0?'Longs pay shorts':r<0?'Shorts pay longs':'Nobody pays'}, in ${Math.floor(h/36e5)}h ${Math.floor(h%36e5/6e4)}m`,r>0?'b':r<0?'s':'',''])}
+ if(Array.isArray(o)&&o.length>1){const a=o.map(x=>+x.sumOpenInterestValue),z=a.at(-1),c=(z/a[0]-1)*100;R.push(['Open interest','$'+(z>=1e9?(z/1e9).toFixed(2)+'B':(z/1e6).toFixed(1)+'M'),`${c>0?'+':''}${c.toFixed(1)}% in 24 h. ${c>0?'New positions open':'Positions close'}`,'',fdL(a,c>0?'up':'dn')])}
+ if(Array.isArray(l)&&l.length){const a=l.map(x=>+x.longAccount*100),z=a.at(-1);R.push(['Long accounts',z.toFixed(1)+'%',`${(100-z).toFixed(1)}% of the accounts are short`,'',fdL(a,a.at(-1)>=a[0]?'up':'dn')])}
+ fdK=s;fdT=Date.now();html('fd',R.length?`<div class="fdg">${R.map(([a,b,c,k,g])=>`<div><small>${a}</small><b class="${k}">${b}</b>${g}<small>${c}</small></div>`).join('')}</div>`:'<p class="m">Futures data is not available here.</p>')}finally{fdB=false}}
+setInterval(fdTick,1500);
+/* THE SAME DRAWINGS ON EVERY DEVICE: for each coin the newer side wins. No keys, no trades, no scripts are sent. */
+let sy=null,syB=false,syT=0,syBad=0;const SYK=['favs','lay'];try{sy=JSON.parse(localStorage.sxsync||'null')}catch(e){}if(!sy||typeof sy!=='object')sy={t:{},h:{},u:''};
+const syH=x=>{const s=JSON.stringify(x);let h=s.length;for(let i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))|0;return h},sySave=()=>{try{localStorage.sxsync=JSON.stringify(sy)}catch(e){}},
+syAll=()=>({...Object.fromEntries(Object.entries(st.draws).map(([k,v])=>['d:'+k,v])),...Object.fromEntries(SYK.map(k=>['k:'+k,st[k]]))});
+/* what changed here since the last look gets the time of now */
+function syLook(){const A=syAll(),n=acNow();let c=false;for(const k in A){const h=syH(A[k]);if(sy.h[k]===h)continue;const first=sy.h[k]===undefined;sy.h[k]=h;if(first&&(k[0]==='k'||!A[k].length))sy.t[k]??=0;else{sy.t[k]=Math.max(n,(sy.t[k]||0)+1);c=true}}if(c)sySave();return c}
+function syPut(k,v){if(k[0]==='d'){const s=k.slice(2);if(!Array.isArray(v)||s===st.sym&&(tool||fg||pts.length))return false;st.draws[s]=v.filter(d=>d&&TOOLS[d.k]&&Array.isArray(d.pts));if(s===st.sym){pk=null;dBar()}}else if(Array.isArray(v)&&SYK.includes(k.slice(2)))st[k.slice(2)]=k==='k:favs'?v.filter(x=>typeof x==='string'):v.filter(x=>x&&typeof x.n==='string'&&x.s&&MS[x.tf]);sy.h[k]=syH(syAll()[k]);return true}
+async function sySync(){if(syB||BG||!ACF.key||!acS.ok||acC<0||fg)return;if(sy.u!==acS.em){sy={t:{},h:sy.u?{}:sy.h,u:acS.em};sySave()}syLook();syB=true;syT=Date.now();try{const r=(await acFs(':batchGet',{documents:[acDoc('sync/'+acS.em)]}))[0];let R={t:{},d:{}};if(r.found)try{R=JSON.parse(r.found.fields.data.stringValue)}catch(e){}
+ let got=false;for(const k in R.d)if((R.t[k]||0)>(sy.t[k]||0)&&syPut(k,R.d[k])){sy.t[k]=R.t[k];got=true}if(got){save();layUI();listAlerts();cache.key='';dirty=true;try{mkUI?.()}catch(e){}}
+ const A=syAll(),o={t:{...R.t},d:{...R.d}};let push=false;for(const k in A)if((sy.t[k]||0)>(R.t[k]||0)){o.t[k]=sy.t[k];o.d[k]=A[k];push=true}
+ if(push){const s=JSON.stringify(o);if(s.length>78e4)throw new Error('Too many drawings to sync.');await acFs(':commit',{writes:[{update:{name:acDoc('sync/'+acS.em),fields:{data:{stringValue:s}}},updateTransforms:[{fieldPath:'at',setToServerValue:'REQUEST_TIME'}],currentDocument:r.found?{updateTime:r.found.updateTime}:{exists:false}}]})}
+ sySave();syBad=0}catch(e){syBad++}finally{syB=false}}
+if(!BG&&ACF.key){let w=false;setInterval(()=>{if(document.hidden||!acS.ok||fg)return;w=syLook()||w;const q=Date.now()-syT;if(w&&q>2e4*(1+syBad)||q>3e5){w=false;sySync().then(()=>{if(syBad)w=true})}},4000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-syT>3e4)sySync()});setTimeout(sySync,3500)}
+/* MARKET HEATMAP: the size is the traded volume of the day, the colour is the change */
+function hmBox(a,x,y,w,h,o){/* squarified treemap: rows are filled along the short side as long as the boxes get squarer */
+ let i=0;const bad=(r,s,q)=>Math.max(...r.map(v=>Math.max(s*s*v/(q*q),q*q/(s*s*v))));while(i<a.length){const s=Math.min(w,h),r=[a[i].z];let q=r[0],j=i+1;while(j<a.length){const n=[...r,a[j].z],m=q+a[j].z;if(bad(n,s,m)>bad(r,s,q))break;r.push(a[j].z);q=m;j++}const d=q/s;let p=0;for(let k=i;k<j;k++){const l=a[k].z/d;o.push(w<h?{x:a[k].x,l:x+p,t:y,w:l,h:d}:{x:a[k].x,l:x,t:y+p,w:d,h:l});p+=l}if(w<h){y+=d;h-=d}else{x+=d;w-=d}i=j}return o}
+/* on a computer the map gets the whole room of the chart, a coin or another list closes it */
+const hmOff=()=>document.body.classList.remove('hmw');
+function hmShow(){document.body.classList.toggle('hmw',DESK);const W=Math.max(280,$('m-l').clientWidth||360),q=clean($('m-q').value),N=DESK?70:36,a=mk.filter(x=>x.s.includes(q)).sort((x,y)=>y.v-x.v).slice(0,N),H=Math.round(DESK?Math.max(360,$('p-markets').clientHeight-$('m-l').offsetTop-24):Math.max(460,innerHeight-290)),z=a.map(x=>x.v**.6),f=W*H/(z.reduce((p,c)=>p+c,0)||1);
+ html('m-n',`${a.length} biggest by volume today. Big box, much traded. Colour: change in 24 hours.`);html('m-l',a.length?`<div class="hm" style="height:${H}px">${hmBox(a.map((x,i)=>({x,z:z[i]*f})),0,0,W,H,[]).map(({x,l,t,w,h})=>{const n=x.s.replace(/USD[TC]$/,''),s=Math.min(22,w/Math.max(3.4,n.length*.72),h/2.6);return`<button data-m="${esc(x.s)}" class="${x.g>=0?'u':'d'}" style="left:${(l/W*100).toFixed(2)}%;top:${t.toFixed(1)}px;width:${(w/W*100).toFixed(2)}%;height:${h.toFixed(1)}px;--k:${Math.round(18+Math.min(62,Math.abs(x.g)*9))}%" aria-label="${esc(n)} ${x.g.toFixed(2)} percent">${s>=8?`<b style="font-size:${s.toFixed(1)}px">${esc(n)}</b>${h>34&&w>40?`<small style="font-size:${Math.max(10,s*.68).toFixed(1)}px">${x.g>0?'+':''}${x.g.toFixed(2)}%</small>`:''}`:''}</button>`}).join('')}</div>`:'<p class="m">No markets match</p>')}
+{const o=pick;pick=s=>{if(DESK&&ms==='h'){hmOff();ms='v';listM()}o(s)};document.addEventListener('click',e=>{if(DESK&&ms==='h'&&document.body.classList.contains('hmw')&&e.target instanceof Element&&e.target.closest('[data-g],#m-g button,#sym')){hmOff();ms='v';listM()}},true);const b=document.createElement('button');b.dataset.s='h';b.textContent='Heatmap';$('m-s').querySelector('[data-s=f]').after(b);let t=0;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(()=>{if(ms==='h'&&!yG&&!$('p-markets').hidden)listM()},200)})}
+/* COMPARE: a second coin as a line, both start together at the left edge of the chart */
+let cmK=[],cmS='',cmT=0,cmB=false;const CMC='#f59e0b';
+async function cmLoad(a,b,ms){const key=st.cmp+st.tf;if(cmB||Date.now()-cmT<1500)return;cmB=true;cmT=Date.now();try{const r=toK(await quick(`klines?symbol=${encodeURIComponent(st.cmp)}&interval=${st.tf}&limit=1000&endTime=${Math.round(b+ms-1)}`));if(key!==st.cmp+st.tf)return;if(cmS!==key){cmK=[];cmS=key}const m=new Map(cmK.map(k=>[k.t,k]));for(const k of r)m.set(k.t,k);cmK=[...m.values()].sort((x,y)=>x.t-y.t).slice(-12e3);dirty=true}catch(e){}finally{cmB=false}}
+function cmDraw(path,V,i0,i1,ms,w,X,Y,PW){cmDraw.lab=null;if(!st.cmp||st.cmp===st.sym||!acIn('cmp')||i1-i0<2)return;const key=st.cmp+st.tf,a=V[Math.max(0,i0)].t,b=V[i1-1].t,z=cmS===key?cmK:[],end=z.at(-1)?.t;
+ if(!z.length||b>end&&!(rt===null&&b-end<=ms*2&&Date.now()-cmT<15e3)||a<z[0].t&&!cmDraw.no)cmLoad(a,z.length&&a<z[0].t?Math.max(a+900*ms,z[0].t):b,ms);if(!z.length)return;
+ const M=cmDraw.m?.z===z?cmDraw.m.m:(cmDraw.m={z,m:new Map(z.map(k=>[k.t,k.c]))}).m;let f=null,i=Math.max(0,i0);for(;i<i1;i++)if(M.has(V[i].t)){f=V[i].c/M.get(V[i].t);break}if(f===null)return;const d=[];for(let j=Math.max(0,i-1);j<i1;j++){const c=M.get(V[j].t);if(c)d[j]=c*f}path(d,CMC,Y,2);
+ const l=d.length-1;if(d[l]===undefined)return;const c0=V[i].c,g1=(d[l]/c0-1)*100,g0=(V[l].c/c0-1)*100,p=v=>(v>0?'+':'')+v.toFixed(2)+'%',s=`${st.cmp.replace(/USD[TC]$/,'')} ${p(g1)}`,s2=`${nm(st.sym).replace(/USD[TC](\.P)?$/,'')} ${p(g0)}`;cmDraw.lab=()=>{g.save();g.font='600 12px system-ui,sans-serif';g.textBaseline='middle';g.textAlign='left';const m=Math.max(g.measureText(s).width,g.measureText(s2).width)+16,x=Math.max(4,Math.min(PW-m-6,X(l)+w-m)),y=Math.max(50,Math.min(view.PH-50,Y(d[l])))-26;g.fillStyle=LKB+'e8';g.beginPath();g.roundRect(x,y-20,m,40,8);g.fill();g.fillStyle=CMC;g.fillText(s,x+8,y-8);g.fillStyle=ink();g.fillText(s2,x+8,y+9);g.restore()}}
+const cmE=document.createElement('div');cmE.id='cmp';$('lay').after(cmE);
+function cmUI(){const q=['BTCUSDT','ETHUSDT','SOLUSDT'].filter(x=>x!==st.sym);if(st.cmp&&!q.includes(st.cmp))q.unshift(st.cmp);html('cmp',`<h3>Compare with another coin</h3><form class="chips" id="cm-f">${q.map(s=>`<button type="button" data-cm1="${esc(s)}" aria-pressed="${s===st.cmp}">${esc(s.replace(/USD[TC]$/,''))}</button>`).join('')}<input id="cm-i" placeholder="Other coin" aria-label="Coin to compare" autocomplete="off" autocapitalize="characters" spellcheck="false"></form>`)}
+function cmSet(s){if(s&&s!==st.cmp&&acGuest()&&gsCount()&&gsAsk('A second indicator'))return;st.cmp=s===st.cmp?'':s;cmT=0;save();cmUI();dirty=true;if(st.cmp)status(`${st.cmp.replace(/USD[TC]$/,'')} is the orange line. Both start at the left edge.`)}
+cmE.addEventListener('click',e=>{const s=e.target.dataset.cm1;if(s)cmSet(s)});cmE.addEventListener('submit',e=>{e.preventDefault();const s=resolve($('cm-i').value);if(!mk.some(x=>x.s===s))return status('This coin was not found');if(s===st.sym)return status('This coin is already on the chart');if(s!==st.cmp)cmSet(s);$('cm-i').value='';cmUI()});cmUI();
+/* PRACTICE RESULT of the replay, and what works in the journal */
+const stN=J=>{const w=J.filter(x=>x.v>0),l=J.filter(x=>x.v<0),W=w.reduce((a,x)=>a+x.v,0),L=-l.reduce((a,x)=>a+x.v,0);let s=0,m=0,c=0,p=0,d=0;for(const x of J){s=x.v<0?s+1:0;m=Math.max(m,s);c+=x.v;p=Math.max(p,c);d=Math.max(d,p-c)}return{n:J.length,w:w.length,v:W-L,pf:L?W/L:0,m,d}};
+const stTile=(a,b,c='')=>`<div><small>${a}</small><b class="${c}">${b}</b></div>`;
+function rpRep(){const J=rpJ().filter(x=>isFinite(x.v)).sort((a,b)=>a.t-b.t);if(!J.length)return'';const s=stN(J);let c=0;const C=[0,...J.map(x=>c+=x.v)];return`<h3>Practice result</h3><div class="fdg">${stTile('Trades won',`${s.w} of ${s.n}`)}${stTile('Win rate',Math.round(s.w/s.n*100)+'%')}${stTile('Result',sgU(s.v),s.v>=0?'b':'s')}${stTile('Profit for each $1 lost',s.pf?'$'+s.pf.toFixed(2):'No loss yet')}${stTile('Losses in a row',s.m)}${stTile('Deepest fall',usd(s.d))}</div>${J.length>2?`<div class="rpc">${fdL(C,s.v>=0?'up':'dn')}</div>`:''}<p class="m">${s.n<30?`${30-s.n} more trades until this says something about your method.`:'30 trades and more: now the numbers begin to mean something.'}</p>`}
+const wkE=document.createElement('div');wkE.className='card';wkE.id='jwk';calE.after(wkE);
+function wkUI(){const J=jnAll().filter(x=>!x.op&&isFinite(x.v));if(J.length<10){html('jwk',`<h2>What works</h2><p class="m">After 10 closed trades you see here which coin, which time of day and which side earn or lose the most. ${J.length} so far.</p>`);return}
+ const G=f=>{const m=new Map();for(const x of J){const k=f(x);m.set(k,[...(m.get(k)||[]),x])}return[...m].map(([k,L])=>({k,n:L.length,w:L.filter(x=>x.v>0).length,v:L.reduce((a,x)=>a+x.v,0)})).sort((a,b)=>b.v-a.v)},H=x=>{const h=Math.floor(new Date(x.t0||x.t).getHours()/4)*4,p=v=>String(v%24).padStart(2,'0');return`${p(h)}:00 to ${p(h+4)}:00`},R=(t,L)=>{const mx=Math.max(1e-9,...L.map(x=>Math.abs(x.v))),S=L.length>5?[...L.slice(0,3),...L.slice(-2)]:L;return`<h3>${t}</h3>${S.map(x=>`<div class="wkr"><span>${esc(x.k)}<small>${x.w} of ${x.n} won</small></span><i class="${x.v<0?'l':''}" style="width:${Math.max(3,Math.abs(x.v)/mx*100).toFixed(0)}%"></i><b class="${jnCl(x.v)}">${jnU(x.v)}</b></div>`).join('')}`};
+ html('jwk',`<h2>What works</h2>${R('Coin',G(x=>x.sym.replace(/USD[TC]$/,'')))}${R('Time you entered',G(H))}${R('Side',G(x=>x.s>0?'Buy':'Sell'))}<p class="m">Past trades only. A row with few trades can be luck.</p>`)}
+{const o=calUI;calUI=()=>{o();wkUI()}}
+/* GUEST: no login, one indicator at a time */
+const gsCount=()=>st.on.filter(k=>k!=='bot'&&acC>=(AC_IN[k]||0)).length+(st.cmp&&st.cmp!==st.sym?1:0);
+function gsAsk(what){acWhy=what;acMode='new';acErr=acMsg='';acView='login';acUI();return true}
+document.addEventListener('click',e=>{if(!acGuest()||!(e.target instanceof Element))return;const b=e.target.closest('#inds [data-n]');if(b&&b.dataset.n!=='bot'&&!has(b.dataset.n)&&gsCount()>=1){e.preventDefault();e.stopImmediatePropagation();gsAsk('A second indicator')}},true);
+
 /* THE LEFT MENU can be hidden on a computer: the button stays next to the logo, Ctrl + B does the same */
 {const b=document.createElement('button');b.id='nvb';b.type='button';b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="3"/><path d="M9.5 5v14"/></svg>';document.querySelector('header>.lg').append(b);
  const ui=()=>{const o=!!st.nvo;document.body.classList.toggle('nvo',o);const t=o?'Show the menu':'Hide the menu';b.title=t+' (Ctrl + B)';b.setAttribute('aria-label',t);b.setAttribute('aria-expanded',!o);dirty=true};
