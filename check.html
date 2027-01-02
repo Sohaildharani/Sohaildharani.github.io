@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Network check, Sohlex</title><style>
+body{margin:0;background:#f1f3f6;color:#14181f;font:15px/1.4 system-ui,sans-serif}main{max-width:560px;margin:0 auto;padding:20px 16px 40px}h1{font-size:22px;margin:0 0 4px}p{margin:0 0 14px;color:#5b6472}ul{list-style:none;margin:0;padding:0;background:#fff;border-radius:14px;overflow:hidden}li{display:flex;justify-content:space-between;gap:12px;padding:9px 14px;border-bottom:1px solid #eef0f4}li b{white-space:nowrap}.ok{color:#087354}.no{color:#c22f43}.mid{color:#8a5a00}#e{font-weight:600;color:#14181f}</style></head><body><main><h1>Network check</h1><p>It tests which price sources your network lets through. No login, nothing is saved.</p><p id="e" role="status">Testing. Please wait about 15 seconds.</p><ul id="l"></ul><p style="margin-top:16px"><a href="./" style="color:inherit;font-weight:600">Open Sohlex</a></p></main><script>
+const S=(Date.now()/1e3|0),R=[
+['Sohlex page is the new one','./',0,t=>/data-api\.binance\.vision/.test(t)],
+['Binance futures','https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=1m&limit=2'],
+['Binance spot 1','https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=2'],
+['Binance spot 2','https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=2'],
+['Binance spot 3','https://api-gcp.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=2'],
+['Bybit 1','https://api.bybit.com/v5/market/kline?category=linear&symbol=BTCUSDT&interval=1&limit=2'],
+['Bybit 2','https://api.bytick.com/v5/market/kline?category=linear&symbol=BTCUSDT&interval=1&limit=2'],
+['Delta India','https://api.india.delta.exchange/v2/history/candles?resolution=1m&symbol=BTCUSD&start='+(S-600)+'&end='+S],
+['CoinDCX','https://public.coindcx.com/market_data/candles?pair=B-BTC_USDT&interval=1m&limit=2'],
+['Coinbase','https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=60'],
+['OKX','https://www.okx.com/api/v5/market/candles?instId=BTC-USDT-SWAP&bar=1m&limit=2'],
+['Bitget','https://api.bitget.com/api/v2/mix/market/candles?symbol=BTCUSDT&productType=usdt-futures&granularity=1m&limit=2'],
+['Hyperliquid','https://api.hyperliquid.xyz/info',{method:'POST',headers:{'Content-Type':'application/json'},body:'{"type":"candleSnapshot","req":{"coin":"BTC","interval":"1m","startTime":'+(S-600)*1e3+',"endTime":'+S*1e3+'}}'}],
+['Login server','https://identitytoolkit.googleapis.com/v1/projects?key=x',0,()=>true,1]],
+W=[['Live: Binance futures','wss://fstream.binance.com/market/stream?streams=btcusdt@aggTrade'],['Live: Binance spot','wss://data-stream.binance.vision/stream?streams=btcusdt@trade'],['Live: Bybit','wss://stream.bybit.com/v5/public/linear','{"op":"subscribe","args":["publicTrade.BTCUSDT"]}'],['Live: Delta India','wss://socket.india.delta.exchange','{"type":"subscribe","payload":{"channels":[{"name":"v2/ticker","symbols":["BTCUSD"]}]}}'],['Live: Coinbase','wss://ws-feed.exchange.coinbase.com','{"type":"subscribe","product_ids":["BTC-USD"],"channels":["ticker"]}'],['Live: OKX','wss://ws.okx.com:8443/ws/v5/public','{"op":"subscribe","args":[{"channel":"trades","instId":"BTC-USDT-SWAP"}]}'],['Live: Hyperliquid','wss://api.hyperliquid.xyz/ws','{"method":"subscribe","subscription":{"type":"trades","coin":"BTC"}}']];
+const row=n=>{const l=document.createElement('li'),a=document.createElement('span'),b=document.createElement('b');a.textContent=n;b.textContent='...';l.append(a,b);document.getElementById('l').append(l);return(t,c)=>{b.textContent=t;b.className=c}},
+go=(u,o)=>{const c=new AbortController,t=setTimeout(()=>c.abort(),10000);return fetch(u,{cache:'reload',credentials:'omit',...o,signal:c.signal}).finally(()=>clearTimeout(t))};
+const rest=async([n,u,o,f,any])=>{const s=row(n),t=Date.now();try{const r=await go(u,o||{}),x=await r.text();if(!r.ok&&!any)return s('Error '+r.status,'mid');if(f&&!f(x))return s('No','no');s('OK '+(Date.now()-t)+' ms','ok')}catch(e){try{await go(u,{mode:'no-cors'});s('Closed to browsers','mid')}catch(x){s(Date.now()-t>9000?'Blocked, no answer':'Blocked','no')}}},
+live=([n,u,m])=>new Promise(d=>{const s=row(n);let k=0,w;const t=setTimeout(()=>{s(k?'Open, no data':'Blocked','no');try{w.close()}catch(e){}d()},12000);try{w=new WebSocket(u)}catch(e){clearTimeout(t);s('Blocked','no');return d()}w.onopen=()=>{k=1;if(m)w.send(m)};w.onmessage=e=>{if(typeof e.data==='string'&&/"(p|price|px|mark_price)"/.test(e.data)){clearTimeout(t);s('OK','ok');w.close();d()}};w.onerror=()=>{clearTimeout(t);s('Blocked','no');d()}});
+Promise.all([...R.map(rest),...W.map(live)]).then(()=>{document.getElementById('e').textContent='Finished. Take a photo of the whole list and send it.'});
+</script></body></html>
